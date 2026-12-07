@@ -50,6 +50,9 @@ class ProgressService extends ChangeNotifier {
   static const continueMovesPrice = 120;
   static const startCoins = 300;
 
+  /// Boosters of each kind a new player starts with.
+  static const startBoosters = 3;
+
   /// The 7-day login calendar.
   static const dailyRewards = <Reward>[
     Reward(coins: 50),
@@ -97,7 +100,7 @@ class ProgressService extends ChangeNotifier {
   int _coins = startCoins;
   int _lives = maxLives;
   int _lifeTimerMs = 0;
-  final Map<Booster, int> _boosters = {for (final b in Booster.values) b: 1};
+  final Map<Booster, int> _boosters = {for (final b in Booster.values) b: startBoosters};
   int _dailyIndex = 0;
   String _lastDaily = '';
   String _lastFreeSpin = '';
@@ -360,7 +363,7 @@ class ProgressService extends ChangeNotifier {
     _lives = maxLives;
     _lifeTimerMs = now.millisecondsSinceEpoch;
     for (final b in Booster.values) {
-      _boosters[b] = 1;
+      _boosters[b] = startBoosters;
     }
     _dailyIndex = 0;
     _lastDaily = '';

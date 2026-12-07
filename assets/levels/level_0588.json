@@ -1,0 +1,29 @@
+{
+  "id": 588,
+  "kind": "normal",
+  "moves": 49,
+  "sweets": [
+    "toffee",
+    "cupcake",
+    "macaron",
+    "lollipop"
+  ],
+  "goals": [
+    {
+      "type": "caramel"
+    }
+  ],
+  "stars": [11500, 30000, 33000],
+  "board": [
+    "ccccccccc",
+    "cCCCCCCCc",
+    "#CCCCCCC#",
+    "##CCCCC##",
+    "###CCC###",
+    "##CCCCC##",
+    "#CCCCCCC#",
+    "cCCCCCCCc",
+    "ccccccccc"
+  ],
+  "seed": 886419579
+}

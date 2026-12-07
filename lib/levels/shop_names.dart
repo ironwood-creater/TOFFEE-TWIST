@@ -26,6 +26,11 @@ const List<String> shopNames = [
   'Sugarplum Square',
   'Biscuit Boulevard',
   'Cinnamon Cottage',
+  'Marshmallow Mountain',
+  'Licorice Lighthouse',
+  'Jellybean Jetty',
+  'Sorbet Summit',
+  'Toffee Apple Orchard',
   'Golden Twist Palace',
 ];
 

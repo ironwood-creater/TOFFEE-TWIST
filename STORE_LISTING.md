@@ -10,13 +10,13 @@ Toffee Twist: Sweet Match 3
 
 ## Short description (max 80 characters)
 ```
-Swap sweets, fire striped toffees and clear 500 cozy match-3 levels!
+Swap sweets, fire striped toffees and clear 600 cozy match-3 levels!
 ```
 (68 characters)
 
 ## Full description (max 4000 characters)
 ```
-Welcome to Toffee Twist, a cozy sweet-shop puzzle game! Swap neighbouring sweets, line up three or more of a kind and watch them pop. Plan your moves, set off delicious chain reactions and travel through 25 charming sweet shops - from the Toffee Kitchen to the Golden Twist Palace.
+Welcome to Toffee Twist, a cozy sweet-shop puzzle game! Swap neighbouring sweets, line up three or more of a kind and watch them pop. Plan your moves, set off delicious chain reactions and travel through 30 charming sweet shops - from the Toffee Kitchen to the Golden Twist Palace.
 
 SWEET AND SIMPLE TO PLAY
 • Swipe or tap two neighbouring sweets to swap them
@@ -30,7 +30,7 @@ POWERFUL SPECIAL SWEETS
 • Match 5 in a line to make a Toffee Swirl that clears every sweet of one kind
 • Swap two specials together for giant combos - even a full-board sweep!
 
-500 HAND-TUNED LEVELS
+600 HAND-TUNED LEVELS
 • Collect sweets, reach target scores and earn up to 3 stars per level
 • Melt away caramel tiles, break wooden crates and bring golden nuts to the bottom
 • Boards in all kinds of shapes - hearts, diamonds, arches and more

@@ -1,12 +1,11 @@
 {
   "id": 9,
   "kind": "tutorial",
-  "moves": 20,
+  "moves": 30,
   "sweets": [
     "toffee",
     "cupcake",
     "donut",
-    "macaron",
     "lollipop"
   ],
   "goals": [

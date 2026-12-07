@@ -35,7 +35,7 @@ class BoardComponent extends PositionComponent with DragCallbacks, TapCallbacks
   final double pixelRatio;
 
   static const double tickTime = 0.055;
-  static const double hintDelay = 5;
+  static const double hintDelay = 3;
 
   double tile = 40;
   SpriteCache? _sprites;

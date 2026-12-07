@@ -5,6 +5,7 @@ import 'package:toffeetwist/screens/dialogs/meta_dialogs.dart';
 import 'package:toffeetwist/screens/game_screen.dart';
 import 'package:toffeetwist/screens/home_screen.dart';
 import 'package:toffeetwist/screens/map_screen.dart';
+import 'package:toffeetwist/services/progress_service.dart' show ProgressService;
 import 'package:toffeetwist/services/services.dart';
 
 Future<void> pumpFor(WidgetTester tester, double seconds) async {
@@ -57,7 +58,7 @@ void main() {
     await tester.tap(find.text('Play').last);
     await pumpFor(tester, 2);
     expect(find.byType(GameScreen), findsOneWidget);
-    expect(Services.progress.boosterCount(Booster.extraMoves), 0);
+    expect(Services.progress.boosterCount(Booster.extraMoves), ProgressService.startBoosters - 1);
     final session = GameScreen.debugLastSession!;
     expect(session.engine.movesLeft, session.level.moves + 3);
     // Level 1 has a tutorial popup.

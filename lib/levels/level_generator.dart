@@ -3,14 +3,17 @@ import 'dart:math' as math;
 import '../game/logic/level.dart';
 import '../game/logic/rng.dart';
 
-/// Deterministic level generator for levels 31-500.
+/// Deterministic level generator for levels 31-600.
 ///
 /// The same (level id, attempt) always produces the same level, on every
 /// platform. Moves and star scores are placeholders here; the build tool sets
 /// them from bot simulations (see `tool/build_levels.dart`).
 class LevelGenerator {
   static const int firstGenerated = 31;
-  static const int lastLevel = 500;
+  static const int lastLevel = 600;
+
+  /// Difficulty grows until this level and then stays at its maximum.
+  static const int fullDifficultyLevel = 500;
 
   /// Every 10th level is hard, the one after it is an easier "relief" level.
   static LevelKind kindFor(int id) {
@@ -19,9 +22,9 @@ class LevelGenerator {
     return LevelKind.normal;
   }
 
-  /// 0 at level 31, 1 at level 500.
+  /// 0 at level 31, 1 from level 500 on.
   static double difficulty(int id) =>
-      ((id - firstGenerated) / (lastLevel - firstGenerated)).clamp(0.0, 1.0);
+      ((id - firstGenerated) / (fullDifficultyLevel - firstGenerated)).clamp(0.0, 1.0);
 
   /// Allowed bot win-rate band for a level kind.
   static (double, double) band(LevelKind kind) =>

@@ -1,0 +1,34 @@
+{
+  "id": 575,
+  "kind": "normal",
+  "moves": 32,
+  "sweets": [
+    "toffee",
+    "cupcake",
+    "donut",
+    "macaron",
+    "lollipop"
+  ],
+  "goals": [
+    {
+      "type": "crates"
+    },
+    {
+      "type": "collect",
+      "sweet": "donut",
+      "count": 27
+    }
+  ],
+  "stars": [3100, 9500, 12000],
+  "board": [
+    "#......#",
+    "...11...",
+    "1..22..1",
+    "..1..1..",
+    "........",
+    "........",
+    "........",
+    "#......#"
+  ],
+  "seed": 1336325197
+}

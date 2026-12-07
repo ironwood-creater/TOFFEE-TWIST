@@ -16,13 +16,13 @@ void main() {
     now = DateTime(2026, 3, 10, 12);
   });
 
-  test('new players start with full lives, coins and one of each booster', () async {
+  test('new players start with full lives, coins and a few of each booster', () async {
     final p = await fresh();
     expect(p.lives, ProgressService.maxLives);
     expect(p.coins, ProgressService.startCoins);
     expect(p.currentLevel, 1);
     for (final b in Booster.values) {
-      expect(p.boosterCount(b), 1);
+      expect(p.boosterCount(b), ProgressService.startBoosters);
     }
   });
 
@@ -79,7 +79,9 @@ void main() {
 
   test('boosters can be bought with coins and used', () async {
     final p = await fresh();
-    expect(p.useBooster(Booster.rollingPin), isTrue);
+    for (var i = 0; i < ProgressService.startBoosters; i++) {
+      expect(p.useBooster(Booster.rollingPin), isTrue);
+    }
     expect(p.useBooster(Booster.rollingPin), isFalse);
     expect(p.buyBooster(Booster.rollingPin), isTrue);
     expect(p.coins, ProgressService.startCoins - Booster.rollingPin.price);

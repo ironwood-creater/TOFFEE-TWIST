@@ -1,13 +1,12 @@
 {
   "id": 196,
   "kind": "normal",
-  "moves": 41,
+  "moves": 51,
   "sweets": [
     "cupcake",
     "donut",
     "macaron",
-    "lollipop",
-    "chocolate"
+    "lollipop"
   ],
   "goals": [
     {

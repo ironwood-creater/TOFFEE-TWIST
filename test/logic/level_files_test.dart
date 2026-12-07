@@ -6,7 +6,7 @@ import 'package:toffeetwist/game/logic/level.dart';
 import 'package:toffeetwist/game/logic/match_finder.dart';
 import 'package:toffeetwist/levels/level_generator.dart';
 import 'package:toffeetwist/levels/level_repository.dart';
-import 'package:toffeetwist/levels/shop_names.dart';
+import 'package:toffeetwist/levels/shops.dart';
 import 'package:toffeetwist/levels/simulator.dart';
 
 void main() {
@@ -15,8 +15,8 @@ void main() {
       LevelDef.parse(File('assets/levels/${LevelDef.fileName(id)}').readAsStringSync()),
   ];
 
-  test('all 500 level files load and have the right ids', () {
-    expect(levels, hasLength(500));
+  test('all 600 level files load and have the right ids', () {
+    expect(levels, hasLength(600));
     for (var i = 0; i < levels.length; i++) {
       expect(levels[i].id, i + 1);
     }
@@ -50,7 +50,7 @@ void main() {
 
   test('the generator is deterministic', () {
     final g = LevelGenerator();
-    for (final id in [31, 77, 250, 500]) {
+    for (final id in [31, 77, 250, 500, 555]) {
       expect(g.generate(id, 0).toPrettyJson(), g.generate(id, 0).toPrettyJson());
       expect(g.generate(id, 0).toPrettyJson(), isNot(g.generate(id, 1).toPrettyJson()));
     }
@@ -63,10 +63,14 @@ void main() {
     expect(stars[0] < stars[1] && stars[1] < stars[2], isTrue);
   });
 
-  test('there are 25 shops of 20 levels', () {
-    expect(shopNames, hasLength(25));
+  test('there are 30 shops of 20 levels', () {
+    expect(shopNames, hasLength(30));
+    expect(shops, hasLength(30));
+    for (var i = 0; i < shops.length; i++) {
+      expect(shops[i].name, shopNames[i]);
+    }
     expect(shopNameForLevel(1), 'Toffee Kitchen');
     expect(shopNameForLevel(21), 'Cupcake Café');
-    expect(shopNameForLevel(500), 'Golden Twist Palace');
+    expect(shopNameForLevel(600), 'Golden Twist Palace');
   });
 }

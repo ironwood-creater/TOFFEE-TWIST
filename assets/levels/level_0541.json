@@ -1,0 +1,29 @@
+{
+  "id": 541,
+  "kind": "relief",
+  "moves": 45,
+  "sweets": [
+    "cupcake",
+    "donut",
+    "macaron",
+    "lollipop"
+  ],
+  "goals": [
+    {
+      "type": "caramel"
+    }
+  ],
+  "stars": [7000, 18500, 22000],
+  "board": [
+    ".........",
+    ".........",
+    ".........",
+    "..#...#..",
+    "..#...#..",
+    "cc#ccc#cc",
+    "ccccccccc",
+    "ccccccccc",
+    "ccccccccc"
+  ],
+  "seed": 1624070648
+}

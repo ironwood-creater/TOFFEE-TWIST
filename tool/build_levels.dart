@@ -1,9 +1,10 @@
 // Level building tool for Toffee Twist.
 //
 //   dart run tool/build_levels.dart tune-hand        # levels 1-30: set moves + stars
-//   dart run tool/build_levels.dart generate [a] [b]  # make levels 31-500 (or a..b)
+//   dart run tool/build_levels.dart generate [a] [b]  # make levels 31-600 (or a..b)
+//   dart run tool/build_levels.dart easier [a] [b]    # ONE TIME per level: +10 moves, 1 sweet fewer
 //   dart run tool/build_levels.dart report           # bot-test all levels -> levels_report.csv
-//   dart run tool/build_levels.dart all              # everything above
+//   dart run tool/build_levels.dart all              # tune-hand + generate + easier + report
 //
 // The greedy bot plays every level 50 times. Moves are tuned so normal levels
 // have a 60-85% bot win rate and hard levels 30-50%; generated levels the bot
@@ -42,11 +43,16 @@ Future<void> main(List<String> args) async {
       final from = args.length > 1 ? int.parse(args[1]) : LevelGenerator.firstGenerated;
       final to = args.length > 2 ? int.parse(args[2]) : LevelGenerator.lastLevel;
       await generate(from, to);
+    case 'easier':
+      final from = args.length > 1 ? int.parse(args[1]) : 1;
+      final to = args.length > 2 ? int.parse(args[2]) : LevelGenerator.lastLevel;
+      makeEasier(from, to);
     case 'report':
       await report();
     case 'all':
       await tuneHand();
       await generate(LevelGenerator.firstGenerated, LevelGenerator.lastLevel);
+      makeEasier(1, LevelGenerator.lastLevel);
       await report();
     default:
       stderr.writeln('Unknown command $cmd');
@@ -102,7 +108,7 @@ Future<void> tuneHand() async {
 }
 
 // -----------------------------------------------------------------------------
-// Generated levels 31-500
+// Generated levels 31-600
 // -----------------------------------------------------------------------------
 
 class GenResult {
@@ -159,6 +165,49 @@ Future<void> generate(int from, int to) async {
 }
 
 // -----------------------------------------------------------------------------
+// Easier levels (already applied to all shipped levels 1-600 - run it only for
+// newly generated levels, or levels would get +10 moves again)
+// -----------------------------------------------------------------------------
+
+/// How easy shipped levels must be for the bot (after [easierLevel]).
+(double, double) shippedBand(LevelKind kind) => kind == LevelKind.hard ? (0.55, 1.0) : (0.80, 1.0);
+
+/// Extra moves every level gets on top of its bot-tuned moves.
+const extraMoves = 10;
+
+/// [extraMoves] more moves and, on levels with 5 or 6 kinds of sweets, one
+/// kind fewer: more matches, more chain reactions and more special pieces.
+/// Sweets that a goal needs or that appear in the fixed starting layout stay.
+LevelDef easierLevel(LevelDef l) {
+  var colors = l.colors;
+  if (colors.length >= 5) {
+    final keep = <int>{
+      for (final g in l.goals)
+        if (g.type == GoalType.collect) g.color,
+      for (final row in l.preset ?? const <String>[])
+        for (final ch in row.split(''))
+          if (Sweet.fromCode(ch) case final s?) s.index,
+    };
+    final removable = colors.where((c) => !keep.contains(c)).toList();
+    if (removable.isNotEmpty) colors = [...colors]..remove(removable.last);
+  }
+  return l.copyWith(moves: l.moves + extraMoves, colors: colors);
+}
+
+void makeEasier(int from, int to) {
+  stdout.writeln('Making levels $from-$to easier ...');
+  var fewerSweets = 0;
+  for (var id = from; id <= to; id++) {
+    final level = loadLevel(id);
+    final easier = easierLevel(level);
+    if (easier.colors.length < level.colors.length) fewerSweets++;
+    File(fileFor(id)).writeAsStringSync(easier.toPrettyJson());
+  }
+  stdout.writeln('  ${to - from + 1} levels: +$extraMoves moves each, '
+      '$fewerSweets with one kind of sweet fewer');
+}
+
+// -----------------------------------------------------------------------------
 // Report
 // -----------------------------------------------------------------------------
 
@@ -188,9 +237,7 @@ ReportRow reportOne(int id) {
   final cells = l.board.join().replaceAll('#', '').length;
   final caramel = l.board.join().replaceAll(RegExp('[^cC]'), '').length;
   final crates = l.board.join().replaceAll(RegExp('[^123]'), '').length;
-  final (lo, hi) = l.kind == LevelKind.tutorial
-      ? (0.0, 1.0)
-      : LevelGenerator.band(l.kind == LevelKind.hard ? LevelKind.hard : LevelKind.normal);
+  final (lo, hi) = l.kind == LevelKind.tutorial ? (0.0, 1.0) : shippedBand(l.kind);
   final cols = [
     '$id',
     l.kind.name,

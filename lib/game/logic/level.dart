@@ -162,11 +162,11 @@ class LevelDef {
   GoalDef? goalOf(GoalType type) =>
       goals.where((g) => g.type == type).firstOrNull;
 
-  LevelDef copyWith({int? moves, List<int>? stars, List<GoalDef>? goals}) =>
+  LevelDef copyWith({int? moves, List<int>? stars, List<GoalDef>? goals, List<int>? colors}) =>
       LevelDef(
         id: id,
         moves: moves ?? this.moves,
-        colors: colors,
+        colors: colors ?? this.colors,
         board: board,
         goals: goals ?? this.goals,
         stars: stars ?? this.stars,

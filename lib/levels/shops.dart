@@ -37,6 +37,11 @@ const List<Shop> shops = [
   Shop('Sugarplum Square', Color(0xFFE7CDEF), Color(0xFF9A4CB0)),
   Shop('Biscuit Boulevard', Color(0xFFF3DDB8), Color(0xFFA06A2C)),
   Shop('Cinnamon Cottage', Color(0xFFEFC8A8), Color(0xFFA0461E)),
+  Shop('Marshmallow Mountain', Color(0xFFF6E7F0), Color(0xFFC86A9A)),
+  Shop('Licorice Lighthouse', Color(0xFFE2D4E8), Color(0xFF5A2E6E)),
+  Shop('Jellybean Jetty', Color(0xFFD2F0C8), Color(0xFF3E9A3A)),
+  Shop('Sorbet Summit', Color(0xFFFFD6D0), Color(0xFFE0524A)),
+  Shop('Toffee Apple Orchard', Color(0xFFF8D0A8), Color(0xFFB0401E)),
   Shop('Golden Twist Palace', Color(0xFFFFE8A0), Color(0xFFD49A00)),
 ];
 

@@ -7,7 +7,7 @@ class LevelRepository {
   LevelRepository({AssetBundle? bundle}) : _bundle = bundle ?? rootBundle;
 
   /// Number of levels shipped with the game.
-  static const int totalLevels = 500;
+  static const int totalLevels = 600;
 
   final AssetBundle _bundle;
   final Map<int, LevelDef> _cache = {};
