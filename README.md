@@ -46,7 +46,8 @@ flutter test
 ```
 
 ## Things you will edit before publishing
-1. `lib/config/ads_config.dart` - your real AdMob IDs, then `useTestAds = false`
+1. `lib/config/ads_config.dart` - your real AdMob IDs (done: release builds show real ads,
+   debug builds always show test ads)
 2. `lib/config/iap_config.dart` - product IDs (must match Play Console)
 3. `lib/config/app_config.dart` - your privacy policy URL and support e-mail
 4. `docs/privacy_policy.md` / `.html` - replace `[YOUR EMAIL]`

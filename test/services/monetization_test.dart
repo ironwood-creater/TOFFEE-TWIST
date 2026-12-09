@@ -1,3 +1,5 @@
+import 'dart:io';
+
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:toffeetwist/config/ads_config.dart';
@@ -47,11 +49,29 @@ void main() {
 
   group('ad and product config', () {
     test('test ad IDs are Google\'s official test IDs', () {
-      expect(AdsConfig.useTestAds, isTrue, reason: 'switch only when publishing');
       expect(AdsConfig.testAppId, startsWith('ca-app-pub-3940256099942544~'));
       for (final id in [AdsConfig.testBannerId, AdsConfig.testInterstitialId, AdsConfig.testRewardedId]) {
         expect(id, startsWith('ca-app-pub-3940256099942544/'));
       }
+    });
+
+    test('real ad IDs are complete and come from one AdMob account', () {
+      final pub = RegExp(r'^ca-app-pub-(\d{16})~\d{10}$').firstMatch(AdsConfig.realAppId)?.group(1);
+      expect(pub, isNotNull, reason: 'realAppId must look like ca-app-pub-<16 digits>~<10 digits>');
+      for (final id in [AdsConfig.realBannerId, AdsConfig.realInterstitialId, AdsConfig.realRewardedId]) {
+        expect(id, matches(RegExp('^ca-app-pub-$pub/\\d{10}\$')));
+      }
+      expect({AdsConfig.realBannerId, AdsConfig.realInterstitialId, AdsConfig.realRewardedId}, hasLength(3));
+      // AdMob checks that the website lists the same publisher ID.
+      final appAds = File('website/app-ads.txt').readAsStringSync();
+      expect(appAds, contains('google.com, pub-$pub, DIRECT, f08c47fec0942fa0'));
+    });
+
+    test('debug builds (and tests) always use test ads', () {
+      expect(AdsConfig.usingTestAds, isTrue);
+      expect(AdsConfig.bannerId, AdsConfig.testBannerId);
+      expect(AdsConfig.interstitialId, AdsConfig.testInterstitialId);
+      expect(AdsConfig.rewardedId, AdsConfig.testRewardedId);
     });
 
     test('shop shows 3 coin packs and Remove Ads', () {
