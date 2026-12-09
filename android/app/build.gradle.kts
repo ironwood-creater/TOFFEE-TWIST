@@ -19,10 +19,16 @@ if (keystorePropertiesFile.exists()) {
 // --- AdMob app ID -----------------------------------------------------------
 // Taken from lib/config/ads_config.dart so all ad IDs live in ONE file.
 val adsConfigText = rootProject.file("../lib/config/ads_config.dart").readText()
+// The patterns include "static const" so a comment that mentions a setting
+// is never mistaken for it (test/services/monetization_test.dart checks this).
 fun dartString(name: String): String =
-    Regex(name + """\s*=\s*'([^']*)'""").find(adsConfigText)?.groupValues?.get(1)
+    Regex("""static const String """ + name + """\s*=\s*'([^']*)'""").find(adsConfigText)?.groupValues?.get(1)
         ?: throw GradleException("$name not found in lib/config/ads_config.dart")
-val useTestAds = Regex("""useTestAds\s*=\s*(true|false)""").find(adsConfigText)?.groupValues?.get(1) != "false"
+val useTestAds = when (Regex("""static const bool useTestAds\s*=\s*(true|false)""").find(adsConfigText)?.groupValues?.get(1)) {
+    "true" -> true
+    "false" -> false
+    else -> throw GradleException("useTestAds not found in lib/config/ads_config.dart")
+}
 val admobAppId = if (useTestAds) dartString("testAppId") else dartString("realAppId")
 if (admobAppId.contains("XXXX")) {
     throw GradleException(

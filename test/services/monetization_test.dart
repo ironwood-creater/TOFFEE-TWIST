@@ -67,6 +67,21 @@ void main() {
       expect(appAds, contains('google.com, pub-$pub, DIRECT, f08c47fec0942fa0'));
     });
 
+    test('the Android build reads the same ad settings as the game', () {
+      // android/app/build.gradle.kts copies the app ID into AndroidManifest.xml
+      // using these exact patterns. A wrong app ID stops real ads.
+      final src = File('lib/config/ads_config.dart').readAsStringSync();
+      final testAds = RegExp(r'static const bool useTestAds\s*=\s*(true|false)').firstMatch(src)?.group(1);
+      expect(testAds, '${AdsConfig.useTestAds}');
+      String dartString(String name) =>
+          RegExp('static const String $name' r"\s*=\s*'([^']*)'").firstMatch(src)!.group(1)!;
+      expect(dartString('realAppId'), AdsConfig.realAppId);
+      expect(dartString('testAppId'), AdsConfig.testAppId);
+      final gradle = File('android/app/build.gradle.kts').readAsStringSync();
+      expect(gradle, contains('static const bool useTestAds'));
+      expect(gradle, contains('static const String '));
+    });
+
     test('debug builds (and tests) always use test ads', () {
       expect(AdsConfig.usingTestAds, isTrue);
       expect(AdsConfig.bannerId, AdsConfig.testBannerId);
