@@ -164,15 +164,13 @@ p {
 }
 .btn-store {
   background: var(--chocolate-dark);
-  cursor: default;
+  box-shadow: 0 5px 0 #1f0f08;
 }
-.btn-store:hover,
+.btn-store:hover {
+  box-shadow: 0 7px 0 #1f0f08;
+}
 .btn-store:active {
-  transform: none;
-  box-shadow: 0 5px 0 #1f0f08;
-}
-.btn-store {
-  box-shadow: 0 5px 0 #1f0f08;
+  box-shadow: 0 2px 0 #1f0f08;
 }
 .btn-light {
   background: var(--card);
@@ -235,6 +233,13 @@ p {
   font-weight: 800;
   font-size: 0.85rem;
   white-space: nowrap;
+}
+a.pill {
+  text-decoration: none;
+  transition: transform 0.12s ease;
+}
+a.pill:hover {
+  transform: translateY(-1px);
 }
 
 /* ---- Hero ------------------------------------------------------------ */
@@ -621,7 +626,7 @@ section {
   margin: 0 0 18px;
 }
 
-/* Coming soon band */
+/* "Out now" band at the bottom */
 .soon {
   text-align: center;
   background: radial-gradient(circle at 50% 0%, #fff1cf 0%, #f8c66e 60%, #e39a2f 100%);
