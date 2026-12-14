@@ -62,7 +62,7 @@ class AdmobAdsService extends AdsService {
   }
 
   // ---------------------------------------------------------------------------
-  // Rewarded videos: +5 moves, triple coins, extra spin, free life
+  // Rewarded videos: triple coins, extra spin, free life
   // ---------------------------------------------------------------------------
 
   @override

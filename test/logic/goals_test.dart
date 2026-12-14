@@ -60,17 +60,23 @@ void main() {
       expect(e.status, GameStatus.won);
     });
 
-    test('running out of moves loses; extra moves continue the game', () {
+    test('there is no move limit: playing past the move count never loses', () {
       final e = engineWith(matchBottom, moves: 1, goals: const [GoalDef.collect(4, 99)]);
       playBottomMatch(e);
-      expect(e.status, GameStatus.lost);
-      expect(e.stars, 0);
-      e.addMoves(5);
       expect(e.status, GameStatus.playing);
-      expect(e.movesLeft, 5);
+      expect(e.bonusMovesLeft, 0);
+      expect(e.stars, 0);
+      for (var i = 0; i < 40 && e.status == GameStatus.playing; i++) {
+        final m = e.possibleMoves().first;
+        expect(e.swap(m.a, m.b).valid, isTrue);
+        expect(e.status == GameStatus.won, e.goals.allDone, reason: 'only finishing the goals ends a level');
+      }
+      expect(e.movesUsed, greaterThan(1));
+      expect(e.bonusMovesLeft, 0, reason: 'the bonus count stops at 0');
+      expect(e.applyFinale(), 0, reason: 'no spare moves, no finale bonus');
     });
 
-    test('the finale adds a bonus for each unused move', () {
+    test('the finale adds a bonus for each spare move below the move count', () {
       final e = engineWith(matchBottom, moves: 10, goals: const [GoalDef.collect(4, 3)]);
       playBottomMatch(e);
       final before = e.score;

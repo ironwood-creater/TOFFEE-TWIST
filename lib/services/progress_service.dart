@@ -4,12 +4,12 @@ import 'dart:math' as math;
 import 'package:flutter/foundation.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
-/// The four boosters.
+/// The three boosters. (The old "+3 Moves" booster was removed when levels
+/// got unlimited moves; saved ones are turned into Free Swaps on load.)
 enum Booster {
   rollingPin('Rolling Pin', 'Smash any one piece.', 120),
   freeSwap('Free Swap', 'Swap two neighbours, no match needed.', 100),
-  startBox('Sweet Box Start', 'Start the level with a Sweet Box.', 150),
-  extraMoves('+3 Moves', 'Start the level with 3 extra moves.', 90);
+  startBox('Sweet Box Start', 'Start the level with a Sweet Box.', 150);
 
   const Booster(this.label, this.description, this.price);
   final String label;
@@ -47,7 +47,6 @@ class ProgressService extends ChangeNotifier {
   static const _key = 'toffee_twist_progress_v1';
   static const maxLives = 5;
   static const lifeRegen = Duration(minutes: 30);
-  static const continueMovesPrice = 120;
   static const startCoins = 300;
 
   /// Boosters of each kind a new player starts with.
@@ -60,7 +59,7 @@ class ProgressService extends ChangeNotifier {
     Reward(coins: 100),
     Reward(boosters: {Booster.freeSwap: 1}),
     Reward(coins: 150),
-    Reward(boosters: {Booster.startBox: 1, Booster.extraMoves: 1}),
+    Reward(boosters: {Booster.startBox: 1, Booster.freeSwap: 1}),
     Reward(coins: 300, boosters: {Booster.rollingPin: 1, Booster.freeSwap: 1}),
   ];
 
@@ -71,7 +70,7 @@ class ProgressService extends ChangeNotifier {
     (Reward(coins: 25), 22),
     (Reward(boosters: {Booster.rollingPin: 1}), 12),
     (Reward(coins: 50), 18),
-    (Reward(boosters: {Booster.extraMoves: 1}), 12),
+    (Reward(coins: 75), 12),
     (Reward(coins: 100), 12),
     (Reward(boosters: {Booster.freeSwap: 1}), 12),
     (Reward(coins: 250), 4),
@@ -394,6 +393,9 @@ class ProgressService extends ChangeNotifier {
       for (final b in Booster.values) {
         _boosters[b] = boosters[b.name] as int? ?? 0;
       }
+      // Version 1.0.3 removed the "+3 Moves" booster: keep its value for the
+      // player as Free Swaps (the next save drops the old key).
+      _boosters[Booster.freeSwap] = _boosters[Booster.freeSwap]! + (boosters['extraMoves'] as int? ?? 0);
       _dailyIndex = j['dailyIndex'] as int? ?? 0;
       _lastDaily = j['lastDaily'] as String? ?? '';
       _lastFreeSpin = j['lastFreeSpin'] as String? ?? '';

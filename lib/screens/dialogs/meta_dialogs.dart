@@ -113,7 +113,7 @@ class _PreLevelDialogState extends State<PreLevelDialog> {
               Row(
                 mainAxisAlignment: MainAxisAlignment.center,
                 children: [
-                  for (final b in const [Booster.startBox, Booster.extraMoves])
+                  for (final b in const [Booster.startBox])
                     Padding(
                       padding: const EdgeInsets.symmetric(horizontal: 8),
                       child: _BoosterToggle(

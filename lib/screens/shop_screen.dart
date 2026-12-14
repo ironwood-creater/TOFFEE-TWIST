@@ -127,7 +127,7 @@ class _ShopScreenState extends State<ShopScreen> {
                           ),
                         ),
                         Text(
-                          'Purchases are handled by Google Play. Coins only buy boosters and extra moves; '
+                          'Purchases are handled by Google Play. Coins only buy boosters and lives; '
                           'the daily spin can never be bought.',
                           textAlign: TextAlign.center,
                           style: AppText.label(12, color: AppColors.chocolateLight),

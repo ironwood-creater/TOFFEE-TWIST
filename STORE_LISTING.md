@@ -10,9 +10,9 @@ Toffee Twist: Sweet Match 3
 
 ## Short description (max 80 characters)
 ```
-Swap sweets, fire striped toffees and clear 600 cozy match-3 levels!
+No move limits! Swap sweets and clear 600 cozy match-3 levels at your own pace.
 ```
-(68 characters)
+(79 characters)
 
 ## Full description (max 4000 characters)
 ```
@@ -22,7 +22,7 @@ SWEET AND SIMPLE TO PLAY
 • Swipe or tap two neighbouring sweets to swap them
 • Match 3 or more toffees, cupcakes, donuts, macarons, lollipops or chocolates
 • Every sweet has its own shape and color, so they are easy to tell apart
-• Clear each level's goals before you run out of moves
+• No move limits - play every level at your own pace
 
 POWERFUL SPECIAL SWEETS
 • Match 4 in a line to make a Striped Toffee that clears a whole row or column
@@ -40,7 +40,7 @@ POWERFUL SPECIAL SWEETS
 HELPFUL BOOSTERS
 • Rolling Pin: smash any one piece
 • Free Swap: swap two neighbours without needing a match
-• Start with a Sweet Box or 3 extra moves
+• Start a level with a Sweet Box
 
 DAILY TREATS
 • A 7-day login calendar with bigger rewards every day

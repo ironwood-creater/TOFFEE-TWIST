@@ -139,6 +139,9 @@ class LevelDef {
   static const int maxSize = 9;
 
   final int id;
+
+  /// Par for the level. Players have unlimited moves; every move they have to
+  /// spare below this count becomes Sweet Finale bonus points.
   final int moves;
 
   /// Sweet indexes that can appear (4 to 6 of them).

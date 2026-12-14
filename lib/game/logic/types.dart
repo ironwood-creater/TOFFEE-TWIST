@@ -120,4 +120,5 @@ class Move {
   String toString() => 'Move($a<->$b)';
 }
 
-enum GameStatus { playing, won, lost }
+/// A level is played until every goal is done; there is no way to lose.
+enum GameStatus { playing, won }

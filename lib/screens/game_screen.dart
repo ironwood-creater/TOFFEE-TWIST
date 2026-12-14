@@ -62,7 +62,6 @@ class _GameScreenState extends State<GameScreen> with WidgetsBindingObserver {
     session = GameSession(
       level: widget.level,
       seed: widget.seed,
-      extraMoves: widget.startBoosters.contains(Booster.extraMoves) ? 3 : 0,
       startBox: widget.startBoosters.contains(Booster.startBox),
       consumeBooster: progress.useBooster,
     )..onFinished = _onFinished;
@@ -103,71 +102,26 @@ class _GameScreenState extends State<GameScreen> with WidgetsBindingObserver {
   // End of level
   // ---------------------------------------------------------------------------
 
+  /// The level is won (it cannot be lost: there is no move limit).
   Future<void> _onFinished(SessionPhase phase) async {
-    if (!mounted || _ended) return;
-    if (phase == SessionPhase.won) {
-      _ended = true;
-      final stars = session.stars;
-      final coins = progress.recordWin(widget.level.id, stars, session.engine.score);
-      final ads = Services.ads;
-      final triple = ads.rewardedReady ? () => ads.showRewarded(RewardedPurpose.tripleCoins) : null;
-      final tripled = await showPopup<bool>(
-        context,
-        WinDialog(
-          levelId: widget.level.id,
-          stars: stars,
-          score: session.engine.score,
-          coins: coins,
-          onTripleCoins: triple,
-        ),
-      );
-      if (tripled == true) progress.addCoins(coins * 2);
-      if (mounted) Navigator.of(context).pop(GameExit.next);
-    } else if (phase == SessionPhase.lost) {
-      await _outOfMoves();
-    }
-  }
-
-  Future<void> _outOfMoves() async {
-    const price = ProgressService.continueMovesPrice;
-    final choice = await showPopup<LoseChoice>(
+    if (!mounted || _ended || phase != SessionPhase.won) return;
+    _ended = true;
+    final stars = session.stars;
+    final coins = progress.recordWin(widget.level.id, stars, session.engine.score);
+    final ads = Services.ads;
+    final triple = ads.rewardedReady ? () => ads.showRewarded(RewardedPurpose.tripleCoins) : null;
+    final tripled = await showPopup<bool>(
       context,
-      OutOfMovesDialog(
-        level: widget.level,
-        goals: session.engine.goals,
-        price: price,
-        canAfford: progress.coins >= price,
-        adAvailable: Services.ads.rewardedReady,
+      WinDialog(
+        levelId: widget.level.id,
+        stars: stars,
+        score: session.engine.score,
+        coins: coins,
+        onTripleCoins: triple,
       ),
     );
-    if (!mounted) return;
-    switch (choice) {
-      case LoseChoice.buyMoves:
-        if (progress.spendCoins(price)) {
-          Services.audio.play(Sfx.coin);
-          session.continueWithMoves(5);
-          return;
-        }
-      case LoseChoice.adMoves:
-        final ok = await Services.ads.showRewarded(RewardedPurpose.extraMoves);
-        if (ok) {
-          session.continueWithMoves(5);
-          return;
-        }
-        if (mounted) await _outOfMoves();
-        return;
-      case LoseChoice.giveUp || null:
-        break;
-    }
-    if (!mounted) return;
-    _ended = true;
-    Services.audio.play(Sfx.lose);
-    progress.recordLoss();
-    final retry = await showPopup<bool>(
-      context,
-      LevelFailedDialog(levelId: widget.level.id, livesLeft: progress.lives),
-    );
-    if (mounted) Navigator.of(context).pop(retry == true ? GameExit.retry : GameExit.map);
+    if (tripled == true) progress.addCoins(coins * 2);
+    if (mounted) Navigator.of(context).pop(GameExit.next);
   }
 
   Future<void> _pause() async {
@@ -256,7 +210,6 @@ class _TopHud extends StatelessWidget {
   Widget build(BuildContext context) {
     final level = session.level;
     final goals = session.engine.goals.goals;
-    final lowMoves = session.moves <= 5 && session.phase == SessionPhase.playing;
     return Padding(
       padding: const EdgeInsets.fromLTRB(8, 6, 8, 0),
       child: Container(
@@ -271,23 +224,30 @@ class _TopHud extends StatelessWidget {
           children: [
             Row(
               children: [
-                // Moves
-                Container(
-                  width: 74,
-                  padding: const EdgeInsets.symmetric(vertical: 2),
-                  decoration: BoxDecoration(
-                    color: AppColors.chocolateDark,
-                    borderRadius: BorderRadius.circular(14),
-                  ),
-                  child: Column(
-                    children: [
-                      Text('MOVES', style: AppText.label(11, color: AppColors.goldLight, weight: FontWeight.w800)),
-                      AnimatedDefaultTextStyle(
-                        duration: const Duration(milliseconds: 200),
-                        style: AppText.title(32, color: lowMoves ? const Color(0xFFFF8A8A) : Colors.white),
-                        child: Text('${session.moves}'),
-                      ),
-                    ],
+                // Moves: unlimited
+                Semantics(
+                  label: 'Unlimited moves',
+                  excludeSemantics: true,
+                  child: Container(
+                    width: 74,
+                    height: 64,
+                    padding: const EdgeInsets.symmetric(vertical: 2),
+                    decoration: BoxDecoration(
+                      color: AppColors.chocolateDark,
+                      borderRadius: BorderRadius.circular(14),
+                    ),
+                    child: Column(
+                      mainAxisAlignment: MainAxisAlignment.center,
+                      children: [
+                        Text('MOVES', style: AppText.label(11, color: AppColors.goldLight, weight: FontWeight.w800)),
+                        const Icon(
+                          Icons.all_inclusive_rounded,
+                          size: 38,
+                          color: Colors.white,
+                          shadows: [Shadow(color: Color(0x88000000), offset: Offset(0, 2))],
+                        ),
+                      ],
+                    ),
                   ),
                 ),
                 const SizedBox(width: 8),

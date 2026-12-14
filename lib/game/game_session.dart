@@ -6,7 +6,7 @@ import 'logic/events.dart';
 import 'logic/level.dart';
 import 'logic/types.dart';
 
-enum SessionPhase { playing, finale, won, lost }
+enum SessionPhase { playing, finale, won }
 
 enum BoosterMode { none, rollingPin, freeSwap }
 
@@ -18,24 +18,21 @@ abstract interface class BoardView {
 }
 
 /// One attempt at one level. Owns the [GameEngine] and keeps the numbers the
-/// HUD shows in sync with the animations (score, moves, goals).
+/// HUD shows in sync with the animations (score, goals). There is no move
+/// limit, so an attempt only ends when the level is won (or the player quits).
 class GameSession extends ChangeNotifier {
   GameSession({
     required this.level,
     int? seed,
-    this.extraMoves = 0,
     this.startBox = false,
     this.consumeBooster,
   }) : seed = seed ?? (DateTime.now().microsecondsSinceEpoch & 0x7FFFFFFF) {
     engine = GameEngine(level, seed: this.seed);
-    if (extraMoves > 0) engine.addMoves(extraMoves);
-    moves = engine.movesLeft;
     goals = engine.goals.snapshot();
   }
 
   final LevelDef level;
   final int seed;
-  final int extraMoves;
   final bool startBox;
 
   /// Uses one booster from the inventory; returns false if there is none.
@@ -46,15 +43,13 @@ class GameSession extends ChangeNotifier {
 
   // Values shown in the HUD (they follow the animations).
   int score = 0;
-  int moves = 0;
   List<int> goals = [];
   SessionPhase phase = SessionPhase.playing;
   BoosterMode boosterMode = BoosterMode.none;
   bool busy = false;
   bool _started = false;
-  int continues = 0;
 
-  /// Called when the level is won or lost.
+  /// Called when the level is won.
   void Function(SessionPhase phase)? onFinished;
 
   int get stars => engine.stars;
@@ -87,7 +82,6 @@ class GameSession extends ChangeNotifier {
   /// Adds finale points to the HUD while the finale animation runs.
   void finaleTick(int points) {
     score += points;
-    if (moves > 0) moves--;
     notifyListeners();
   }
 
@@ -109,7 +103,6 @@ class GameSession extends ChangeNotifier {
       consumeBooster?.call(Booster.freeSwap);
       boosterMode = BoosterMode.none;
     }
-    if (result.valid) moves = engine.movesLeft;
     notifyListeners();
     await _play(result.events);
     if (result.valid) await _checkEnd();
@@ -127,26 +120,12 @@ class GameSession extends ChangeNotifier {
     await _checkEnd();
   }
 
-  /// Continue after running out of moves.
-  void continueWithMoves(int n) {
-    continues++;
-    engine.addMoves(n);
-    moves = engine.movesLeft;
-    phase = SessionPhase.playing;
-    notifyListeners();
-    // The last move can leave a board without any possible move (the engine
-    // only reshuffles while the game is still running).
-    final ev = engine.shuffleIfNeeded();
-    if (ev.isNotEmpty) _play(ev);
-  }
-
   Future<void> _play(List<BoardEvent> events) async {
     busy = true;
     try {
       await view?.play(events);
     } finally {
       busy = false;
-      moves = engine.movesLeft;
       score = engine.score;
       goals = engine.goals.snapshot();
       notifyListeners();
@@ -160,18 +139,13 @@ class GameSession extends ChangeNotifier {
       case GameStatus.won:
         phase = SessionPhase.finale;
         notifyListeners();
-        final left = engine.movesLeft;
+        final spare = engine.bonusMovesLeft;
         engine.applyFinale();
         busy = true;
-        await view?.playFinale(left);
+        await view?.playFinale(spare);
         busy = false;
         score = engine.score;
-        moves = 0;
         phase = SessionPhase.won;
-        notifyListeners();
-        onFinished?.call(phase);
-      case GameStatus.lost:
-        phase = SessionPhase.lost;
         notifyListeners();
         onFinished?.call(phase);
     }

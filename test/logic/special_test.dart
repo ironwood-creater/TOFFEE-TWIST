@@ -82,7 +82,7 @@ void main() {
       final boxId = e.board.pieces[cell(e, 2, 2)]!.id;
       final r = e.useRollingPin(cell(e, 2, 2));
       expect(r.valid, isTrue);
-      expect(e.movesLeft, 20, reason: 'boosters use no move');
+      expect(e.movesUsed, 0, reason: 'boosters use no move');
       final clears = r.events.whereType<ClearEvent>().toList();
       final first = clears.first;
       expect(first.armed.single.piece.id, boxId);
@@ -107,7 +107,7 @@ void main() {
       expect(sweets, hasLength(10));
       expect(sweets.every((c) => c.piece.color == Sweet.cupcake.index), isTrue);
       expect(clear.activations.first.kind, EffectKind.swirl);
-      expect(e.movesLeft, 19);
+      expect(e.movesUsed, 1);
     });
 
     test('Swirl + Swirl clears the whole board', () {
