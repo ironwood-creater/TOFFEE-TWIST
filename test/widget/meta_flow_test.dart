@@ -52,15 +52,15 @@ void main() {
     expect(find.byType(PreLevelDialog), findsOneWidget);
     expect(find.text('Score 8000 points'), findsOneWidget);
 
-    // Pick the Sweet Box start booster and start.
-    await tester.tap(find.text('Sweet Box Start'));
+    // Pick the +3 moves booster and start.
+    await tester.tap(find.text('+3 Moves'));
     await pumpFor(tester, 0.3);
     await tester.tap(find.text('Play').last);
     await pumpFor(tester, 2);
     expect(find.byType(GameScreen), findsOneWidget);
-    expect(Services.progress.boosterCount(Booster.startBox), ProgressService.startBoosters - 1);
+    expect(Services.progress.boosterCount(Booster.extraMoves), ProgressService.startBoosters - 1);
     final session = GameScreen.debugLastSession!;
-    expect(session.startBox, isTrue);
+    expect(session.engine.movesLeft, session.level.moves + 3);
     // Level 1 has a tutorial popup.
     expect(find.text("Let's go!"), findsOneWidget);
   });

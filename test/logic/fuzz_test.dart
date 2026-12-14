@@ -147,7 +147,7 @@ List<String> checkInvariants(GameEngine e) {
     out.add('board still has a match after the move');
   }
   if (e.status == GameStatus.playing && !hasPossibleMove(b)) out.add('no possible move left');
-  if (e.bonusMovesLeft < 0) out.add('negative bonus moves');
+  if (e.movesLeft < 0) out.add('negative moves');
   for (final g in e.goals.goals) {
     if (g.progress < 0) out.add('negative goal progress');
   }
@@ -179,10 +179,8 @@ void main() {
         if (seed == 2) shadow.apply(e.applyStartBox());
         shadow.apply(e.shuffleIfNeeded());
         var guard = 0;
-        // Play on past the level's move count: there is no move limit.
-        while (e.status == GameStatus.playing && guard++ < level.moves + 25) {
-          final usedBefore = e.movesUsed;
-          final bonusBefore = e.bonusMovesLeft;
+        while (e.status == GameStatus.playing && guard++ < 200) {
+          final movesBefore = e.movesLeft;
           final scoreBefore = e.score;
           final roll = rnd.nextDouble();
           MoveResult r;
@@ -221,11 +219,14 @@ void main() {
             failures.add('$tag: $inv');
             break;
           }
-          final bonusAfter = usesMove ? math.max(0, bonusBefore - 1) : bonusBefore;
-          if (e.movesUsed != usedBefore + (usesMove ? 1 : 0) || e.bonusMovesLeft != bonusAfter) {
-            failures.add('$tag: move count wrong (used ${e.movesUsed}, bonus ${e.bonusMovesLeft})');
-          }
+          if (usesMove && e.movesLeft != movesBefore - 1) failures.add('$tag: moves did not go down by 1');
+          if (!usesMove && e.movesLeft != movesBefore) failures.add('$tag: a booster used a move');
           if (e.score < scoreBefore) failures.add('$tag: score went down');
+          if (e.status == GameStatus.lost && seed == 1 && e.movesUsed < 60) {
+            // Continue once with +5 moves, as the game offers after losing.
+            e.addMoves(5);
+            shadow.apply(e.shuffleIfNeeded());
+          }
         }
       }
       if (failures.length > 20) break;

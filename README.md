@@ -74,10 +74,6 @@ this is already applied to all shipped levels, so run it only once, on newly
 generated levels (`easier 601 620`). `report` writes `levels_report.csv`.
 The shipped levels are won by the bot about 99% of the time.
 
-Since version 1.0.3 there is no move limit in the game: a level is played until
-its goals are done. A level's `moves` is now its par: every move to spare below
-it becomes Sweet Finale bonus points (so it still shapes the star scores).
-
 ## Other tools
 | Command | What it does |
 |---|---|

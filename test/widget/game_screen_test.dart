@@ -43,13 +43,14 @@ void main() {
       final moves = findPossibleMoves(session.engine.board);
       expect(moves, isNotEmpty);
       final m = moves.first;
-      final before = session.engine.movesUsed;
+      final before = session.engine.movesLeft;
       final from = cellPos(m.a);
       final to = cellPos(m.b);
       await tester.dragFrom(from, to - from);
       await pumpFor(tester, 4);
       expect(session.busy, isFalse, reason: 'move $move stuck in ${game.board.debugStage}');
-      expect(session.engine.movesUsed, before + 1, reason: 'move $move counted as a move');
+      expect(session.engine.movesLeft, before - 1, reason: 'move $move used a move');
+      expect(session.moves, session.engine.movesLeft);
     }
     expect(origin, isNotNull);
   });

@@ -1,7 +1,7 @@
 import 'package:flutter/widgets.dart';
 
 /// What a rewarded video gives.
-enum RewardedPurpose { tripleCoins, extraSpin, freeLife }
+enum RewardedPurpose { extraMoves, tripleCoins, extraSpin, freeLife }
 
 /// Ads used by the game. The real one (AdMob) is in admob_service.dart; this
 /// interface lets the web build and the tests run without ads.

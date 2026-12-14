@@ -88,7 +88,7 @@ level(1, CORNERS7, C4, [score(8000)],
       preset=with_rows(blank(7, 7), {2: '....d..', 3: '..ddt..'}))
 # 2 - collect goal
 level(2, full(7, 7), C4, [collect(D, 30)],
-      tutorial=tut('collect', 'Level goals', 'Goals are shown at the top. Collect the sweets shown to win. There is no move limit, so take your time!'))
+      tutorial=tut('collect', 'Level goals', 'Goals are shown at the top. Collect the sweets shown before you run out of moves!'))
 # 3 - two goals
 level(3, full(8, 7), C4, [collect(K, 45), collect(M, 45)])
 # 4 - striped toffee
@@ -122,7 +122,7 @@ level(11, overlay(CORNERS9, rect(4, 0, 4, 8, 'c') + rect(0, 4, 8, 4, 'c') + rect
       [caramel(), collect(M, 25)])
 # 12 - boosters
 level(12, full(9, 9), C5, [collect(T, 40), collect(D, 40)],
-      tutorial=tut('boosters', 'Boosters', 'Stuck? Tap the Rolling Pin to smash one piece, or Free Swap to swap any two neighbours.'))
+      tutorial=tut('boosters', 'Boosters', 'Stuck? Tap the Rolling Pin to smash one piece, or Free Swap to swap any two neighbours. They use no moves!'))
 # 13 - crates
 level(13, overlay(full(8, 8), rect(3, 1, 3, 6, '1') + rect(5, 1, 5, 6, '1')), C5, [crates(), collect(K, 20)],
       tutorial=tut('crate', 'Wooden crates', 'Crates block the way. Make matches right next to them to break them!'))

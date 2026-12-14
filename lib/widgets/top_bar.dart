@@ -115,9 +115,22 @@ class BoosterIcon extends StatelessWidget {
       Booster.rollingPin => (Icons.horizontal_rule_rounded, const Color(0xFFC98D4E)),
       Booster.freeSwap => (Icons.swap_horiz_rounded, AppColors.sky),
       Booster.startBox => (Icons.card_giftcard_rounded, AppColors.goldDark),
+      Booster.extraMoves => (Icons.add_circle_rounded, AppColors.mint),
     };
     if (booster == Booster.rollingPin) {
       return SizedBox(width: size, height: size, child: CustomPaint(painter: RollingPinPainter()));
+    }
+    if (booster == Booster.extraMoves) {
+      return SizedBox(
+        width: size,
+        height: size,
+        child: Container(
+          decoration: BoxDecoration(color: color, shape: BoxShape.circle,
+              border: Border.all(color: Colors.white, width: 2)),
+          alignment: Alignment.center,
+          child: Text('+3', style: AppText.title(size * 0.42)),
+        ),
+      );
     }
     return Icon(icon, size: size, color: color,
         shadows: const [Shadow(color: Color(0x66000000), offset: Offset(0, 1.5))]);

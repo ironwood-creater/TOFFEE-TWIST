@@ -86,13 +86,13 @@ class SimRun {
   final int score;
 }
 
-/// Plays a level with the greedy bot (up to [moveCap] moves; the game itself
-/// has no move limit). "Won within M moves" for any M is simply
-/// `movesUsed <= M` - one run answers every move budget.
+/// Plays a level with the greedy bot and no move limit (up to [moveCap]).
+/// Because the bot ignores the move counter, "won within M moves" for any
+/// M is simply `movesUsed <= M` - one run answers every move budget.
 SimRun simulateRun(LevelDef level, int seed, {int moveCap = 90}) {
-  final engine = GameEngine(level, seed: seed, recordEvents: false);
+  final engine = GameEngine(level.copyWith(moves: moveCap), seed: seed, recordEvents: false);
   final bot = GreedyBot(Rng(seed ^ 0x2545F491));
-  while (engine.status == GameStatus.playing && engine.movesUsed < moveCap) {
+  while (engine.status == GameStatus.playing) {
     final m = bot.choose(engine);
     if (m == null) break;
     engine.swap(m.a, m.b);

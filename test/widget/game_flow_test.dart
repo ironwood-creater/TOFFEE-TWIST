@@ -81,19 +81,30 @@ void main() {
     expect(Services.progress.coins, greaterThan(coinsBefore));
   });
 
-  testWidgets('there is no move limit: the level goes on past its move count', (tester) async {
-    await openGame(tester, simpleLevel(goals: const [GoalDef.collect(0, 500)], moves: 1));
-    expect(find.bySemanticsLabel('Unlimited moves'), findsOneWidget);
-    for (var i = 0; i < 6; i++) {
+  testWidgets('running out of moves offers +5 moves, giving up costs a life', (tester) async {
+    final result = await openGame(tester, simpleLevel(goals: const [GoalDef.collect(0, 500)], moves: 1));
+    await playOneMove(tester);
+    await pumpFor(tester, 2);
+    expect(find.text('Out of moves!'), findsOneWidget);
+    // Buy +5 moves with coins: the game continues.
+    await tester.tap(find.text('+5 Moves').first);
+    await pumpFor(tester, 1);
+    final session = GameScreen.debugLastSession!;
+    expect(session.phase, SessionPhase.playing);
+    expect(session.engine.movesLeft, 5);
+    // Use them up, then give up.
+    for (var i = 0; i < 5; i++) {
       await playOneMove(tester);
     }
     await pumpFor(tester, 2);
-    final session = GameScreen.debugLastSession!;
-    expect(session.engine.movesUsed, 6);
-    expect(session.phase, SessionPhase.playing);
-    expect(session.canAct, isTrue);
-    expect(find.textContaining('Out of moves'), findsNothing);
-    expect(Services.progress.lives, 5, reason: 'nothing was lost');
+    expect(find.text('Out of moves!'), findsOneWidget);
+    await tester.tap(find.text('Give up (lose a life)'));
+    await pumpFor(tester, 1);
+    expect(find.text('Level failed'), findsOneWidget);
+    expect(Services.progress.lives, 4);
+    await tester.tap(find.text('Map'));
+    await pumpFor(tester, 1);
+    expect(await result, GameExit.map);
   });
 
   testWidgets('rolling pin booster smashes a piece without using a move', (tester) async {
@@ -109,7 +120,7 @@ void main() {
     final c = game.board.position + game.board.cellCenter(27);
     await tester.tapAt(topLeft + Offset(c.x, c.y));
     await pumpFor(tester, 3);
-    expect(session.engine.movesUsed, 0);
+    expect(session.engine.movesLeft, 20);
     expect(session.score, greaterThan(0));
     expect(Services.progress.boosterCount(Booster.rollingPin), pins - 1);
     expect(session.boosterMode, BoosterMode.none);

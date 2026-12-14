@@ -26,24 +26,6 @@ void main() {
     }
   });
 
-  test('saved "+3 Moves" boosters (removed in 1.0.3) become Free Swaps, once', () async {
-    SharedPreferences.setMockInitialValues({
-      'toffee_twist_progress_v1': '{"coins": 500, "boosters": {"rollingPin": 1, "freeSwap": 2, "startBox": 0, "extraMoves": 4}}',
-    });
-    var p = await fresh();
-    expect(p.coins, 500);
-    expect(p.boosterCount(Booster.rollingPin), 1);
-    expect(p.boosterCount(Booster.freeSwap), 6);
-    expect(p.boosterCount(Booster.startBox), 0);
-    // Reading the save again (before and after the next save) adds nothing more.
-    p = ProgressService(prefs, clock: () => now);
-    expect(p.boosterCount(Booster.freeSwap), 6);
-    p.addCoins(1);
-    p = ProgressService(prefs, clock: () => now);
-    expect(p.boosterCount(Booster.freeSwap), 6);
-    expect(prefs.getString('toffee_twist_progress_v1'), isNot(contains('extraMoves')));
-  });
-
   test('a life comes back every 30 minutes, also while the app is closed', () async {
     var p = await fresh();
     p.loseLife();

@@ -16,8 +16,7 @@ abstract final class Scoring {
   static const crateHit = 60;
   static const nut = 400;
 
-  /// "Sweet Finale" bonus for every move the player had to spare when a level
-  /// is won (moves used below the level's `moves` count).
+  /// Bonus for every move left when a level is won ("Sweet Finale").
   static const finalePerMove = 250;
   static const maxMultiplier = 10;
 }
@@ -86,14 +85,12 @@ class _Step {
 ///
 /// Call [swap], [useRollingPin] or [freeSwap]; each returns the list of
 /// [BoardEvent]s that the animation layer plays. The engine state ([board],
-/// [score], [goals], [bonusMovesLeft], [status]) is already final when they return.
-///
-/// There is no move limit: a level is only won (all goals done), never lost.
+/// [score], [goals], [movesLeft], [status]) is already final when they return.
 class GameEngine {
   GameEngine(this.level, {required int seed, this.recordEvents = true})
       : rng = Rng(seed),
         board = Board.fromLevel(level),
-        bonusMovesLeft = level.moves {
+        movesLeft = level.moves {
     goals = GoalTracker.forLevel(level, board);
     _nutGoal = level.goalOf(GoalType.nuts);
     _fillInitial();
@@ -104,7 +101,7 @@ class GameEngine {
         rng = o.rng.copy(),
         board = o.board.clone(),
         recordEvents = false,
-        bonusMovesLeft = o.bonusMovesLeft {
+        movesLeft = o.movesLeft {
     goals = o.goals.copy();
     _nutGoal = o._nutGoal;
     _nextId = o._nextId;
@@ -124,9 +121,7 @@ class GameEngine {
   late GoalTracker goals;
   GoalDef? _nutGoal;
 
-  /// Moves left in the level's `moves` count. It stops at 0 and never ends
-  /// the game: it only decides the Sweet Finale bonus.
-  int bonusMovesLeft;
+  int movesLeft;
   int movesUsed = 0;
   int score = 0;
   int finaleBonus = 0;
@@ -184,7 +179,7 @@ class GameEngine {
       return MoveResult(false, [if (ev != null) SwapEvent(a, b, reverted: true)]);
     }
     if (!free) {
-      if (bonusMovesLeft > 0) bonusMovesLeft--;
+      movesLeft--;
       movesUsed++;
     }
     ev?.add(SwapEvent(a, b, reverted: false));
@@ -238,10 +233,16 @@ class GameEngine {
     return ev;
   }
 
-  /// Adds the bonus for spare moves once the level is won. Returns it.
+  /// Extra moves (+3 booster, +5 after losing). Continues a lost game.
+  void addMoves(int n) {
+    movesLeft += n;
+    if (status == GameStatus.lost && movesLeft > 0) status = GameStatus.playing;
+  }
+
+  /// Adds the bonus for unused moves once the level is won. Returns it.
   int applyFinale() {
     if (status != GameStatus.won || finaleBonus > 0) return 0;
-    finaleBonus = bonusMovesLeft * Scoring.finalePerMove;
+    finaleBonus = movesLeft * Scoring.finalePerMove;
     score += finaleBonus;
     goals.onScore(score);
     return finaleBonus;
@@ -479,6 +480,10 @@ class GameEngine {
   void _afterAction(List<BoardEvent>? ev) {
     if (goals.allDone) {
       status = GameStatus.won;
+      return;
+    }
+    if (movesLeft <= 0) {
+      status = GameStatus.lost;
       return;
     }
     if (!hasPossibleMove(board)) _shuffle(ev);

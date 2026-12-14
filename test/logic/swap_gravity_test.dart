@@ -13,7 +13,7 @@ void main() {
       final r = e.swap(cell(e, 0, 4), cell(e, 0, 5));
       expect(r.valid, isFalse);
       expect(r.events.single, isA<SwapEvent>().having((s) => s.reverted, 'reverted', true));
-      expect(e.movesUsed, 0);
+      expect(e.movesLeft, 20);
       expect([for (final p in e.board.pieces) p?.id], before);
     });
 
@@ -27,7 +27,7 @@ void main() {
       final e = engineWith(withRow(base6, 0, 'l l m l t k'));
       final r = e.swap(cell(e, 0, 3), cell(e, 0, 2));
       expect(r.valid, isTrue);
-      expect(e.movesUsed, 1);
+      expect(e.movesLeft, 19);
       expect(r.events.first, isA<SwapEvent>());
       final clear = r.events.whereType<ClearEvent>().first;
       expect(clear.cleared.map((c) => c.cell).toSet(), {0, 1, 2});
