@@ -6,9 +6,9 @@ the **Flame** game engine. Package name: `com.toffeetwist`.
 - 6 sweets with different shapes and colors (colorblind friendly), all drawn in code
 - Striped Toffee, Sweet Box and Toffee Swirl specials, plus special+special combos
 - Goals: score, collect, caramel (1-2 layers), wooden crates (1-3 hits), golden nuts
-- 1,100 levels: 30 hand-made tutorial levels + 1,070 generated and bot-tested levels
-- Map of 55 sweet shops, lives, coins, boosters, 7-day rewards, free daily spin
-- AdMob ads (test IDs), Google consent form (UMP), Google Play in-app purchases
+- 2,100 levels: 30 hand-made tutorial levels + 2,070 generated and bot-tested levels
+- Map of 105 sweet shops, lives, coins, boosters, 7-day rewards, free daily spin
+- AdMob ads (banner on the map, full-screen ads between levels, optional reward videos), Google consent form (UMP), Google Play in-app purchases
 - Works offline, no login; progress saved on the phone
 
 ## Folder structure
@@ -22,7 +22,7 @@ the **Flame** game engine. Package name: `com.toffeetwist`.
 | `lib/screens/` | Home, map, game, shop, settings screens and dialogs |
 | `lib/services/` | Saved progress, sounds, vibration, ads, in-app purchases |
 | `lib/config/` | **Settings you edit**: `ads_config.dart`, `iap_config.dart`, `app_config.dart` |
-| `assets/levels/` | `level_0001.json` ... `level_1100.json` |
+| `assets/levels/` | `level_0001.json` ... `level_2100.json` |
 | `assets/audio/` | Generated sound effects and music |
 | `test/` | Unit and widget tests |
 | `tool/` | Level builder, audio generator, icon/store-graphic renderers |
@@ -66,12 +66,12 @@ python3 tool/levels/hand_levels.py
 ```bash
 dart run tool/build_levels.dart all
 ```
-`tune-hand` tunes levels 1-30, `generate` makes levels 31-1100 (the bot plays
+`tune-hand` tunes levels 1-30, `generate` makes levels 31-2100 (the bot plays
 each 50 times; normal levels get a 60-85% bot win rate, hard levels 30-50%,
 unsolvable ones are regenerated). `easier` then gives a level 10 more moves
 and, if it uses 5-6 kinds of sweets, one kind fewer (more matches and combos):
 this is already applied to all shipped levels, so run it only once, on newly
-generated levels (`easier 1101 1120`). `report` writes `levels_report.csv`.
+generated levels (`easier 2101 2120`). `report` writes `levels_report.csv`.
 The shipped levels are won by the bot about 99% of the time.
 
 ## Other tools

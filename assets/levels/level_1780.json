@@ -1,0 +1,34 @@
+{
+  "id": 1780,
+  "kind": "hard",
+  "moves": 38,
+  "sweets": [
+    "toffee",
+    "donut",
+    "macaron",
+    "lollipop"
+  ],
+  "goals": [
+    {
+      "type": "caramel"
+    },
+    {
+      "type": "collect",
+      "sweet": "donut",
+      "count": 28
+    }
+  ],
+  "stars": [10500, 22000, 30000],
+  "board": [
+    "...c#c...",
+    ".CCC#CCC.",
+    ".CCC#CCC.",
+    "cCCC#CCCc",
+    "cCCC#CCCc",
+    "cCCC#CCCc",
+    ".CCC#CCC.",
+    ".CCC#CCC.",
+    "...c#c..."
+  ],
+  "seed": 264616374
+}

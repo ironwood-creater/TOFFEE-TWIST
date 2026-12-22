@@ -120,6 +120,7 @@ jobs:
           path: |
             logcat.txt
             emulator-screenshot.png
+            emulator-map.png
 
   publish:
     needs: [build, emulator-test]
@@ -146,6 +147,7 @@ jobs:
           cp artifact/bundle/release/app-release.aab toffee-twist.aab
           for d in emulator/emulator-test-api*; do
             cp "$d/emulator-screenshot.png" "emulator-${d##*-}.png"
+            cp "$d/emulator-map.png" "emulator-map-${d##*-}.png" || true
           done
           if [ "$SIGNED" = true ]; then
             SIGNING="The .aab is signed with your upload key and can be uploaded to Google Play."
@@ -153,6 +155,6 @@ jobs:
             SIGNING="Signed with a debug key: the .apk installs on a phone, but Google Play will not accept this .aab (see the top of .github/workflows/build-android.yml)."
           fi
           gh release delete latest-build --yes --cleanup-tag || true
-          gh release create latest-build toffee-twist.apk toffee-twist.aab emulator-api*.png \
+          gh release create latest-build toffee-twist.apk toffee-twist.aab emulator-*.png \
             --target "$GITHUB_SHA" --prerelease --title "Latest build" \
             --notes "Built automatically from commit $GITHUB_SHA and opened without crashing on Android 7, 9, 12, 14 and 16 emulators. $SIGNING"

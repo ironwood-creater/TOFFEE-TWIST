@@ -1,0 +1,36 @@
+{
+  "id": 1687,
+  "kind": "normal",
+  "moves": 36,
+  "sweets": [
+    "toffee",
+    "cupcake",
+    "donut",
+    "lollipop"
+  ],
+  "goals": [
+    {
+      "type": "nuts",
+      "count": 3,
+      "maxOnBoard": 2
+    },
+    {
+      "type": "collect",
+      "sweet": "toffee",
+      "count": 26
+    }
+  ],
+  "stars": [8000, 24000, 33000],
+  "board": [
+    "..n....n.",
+    ".........",
+    ".........",
+    ".........",
+    ".........",
+    ".........",
+    ".........",
+    ".........",
+    "........."
+  ],
+  "seed": 1433682727
+}

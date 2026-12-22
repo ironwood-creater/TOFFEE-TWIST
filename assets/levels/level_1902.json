@@ -1,0 +1,37 @@
+{
+  "id": 1902,
+  "kind": "normal",
+  "moves": 35,
+  "sweets": [
+    "toffee",
+    "donut",
+    "macaron",
+    "lollipop"
+  ],
+  "goals": [
+    {
+      "type": "caramel"
+    },
+    {
+      "type": "crates"
+    },
+    {
+      "type": "collect",
+      "sweet": "macaron",
+      "count": 27
+    }
+  ],
+  "stars": [7500, 19000, 24000],
+  "board": [
+    ".........",
+    ".1..1..1.",
+    ".........",
+    "###...###",
+    "###ccc###",
+    "ccccccccc",
+    "ccccccccc",
+    "ccccccccc",
+    "ccccccccc"
+  ],
+  "seed": 1045546708
+}

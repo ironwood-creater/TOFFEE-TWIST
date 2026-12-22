@@ -39,6 +39,29 @@ abstract final class AdsConfig {
 
   /// At most one interstitial every this many finished levels.
   static const int levelsBetweenInterstitials = 3;
+
+  /// From this level on, an optional "+5 moves" video is offered halfway
+  /// through a level.
+  ///
+  /// Keep it optional: Google Play and AdMob do not allow full-screen ads that
+  /// interrupt a level. Only videos the player chooses to watch are allowed
+  /// during play.
+  static const int firstMidLevelVideo = 5;
+}
+
+/// When the optional "+5 moves" video button is shown during a level.
+abstract final class MidLevelVideoPolicy {
+  static const int moves = 5;
+
+  /// Once per level, after half of the level's moves are used.
+  static bool shouldOffer({
+    required int level,
+    required int levelMoves,
+    required int movesUsed,
+    required bool alreadyUsed,
+    required bool videoReady,
+  }) =>
+      videoReady && !alreadyUsed && level >= AdsConfig.firstMidLevelVideo && movesUsed * 2 >= levelMoves;
 }
 
 /// When an interstitial may be shown (only ever called between levels).

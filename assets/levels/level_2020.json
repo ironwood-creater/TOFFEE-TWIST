@@ -1,0 +1,35 @@
+{
+  "id": 2020,
+  "kind": "hard",
+  "moves": 54,
+  "sweets": [
+    "toffee",
+    "cupcake",
+    "donut",
+    "macaron",
+    "lollipop"
+  ],
+  "goals": [
+    {
+      "type": "caramel"
+    },
+    {
+      "type": "collect",
+      "sweet": "macaron",
+      "count": 28
+    }
+  ],
+  "stars": [8500, 20000, 23000],
+  "board": [
+    "CCC###CCC",
+    "CCC###CCC",
+    "CCCCCCCCC",
+    "CCCCCCCCC",
+    "ccccccccc",
+    ".........",
+    ".........",
+    "...###...",
+    "...###..."
+  ],
+  "seed": 1256855329
+}

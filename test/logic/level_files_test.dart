@@ -4,6 +4,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:toffeetwist/game/logic/engine.dart';
 import 'package:toffeetwist/game/logic/level.dart';
 import 'package:toffeetwist/game/logic/match_finder.dart';
+import 'package:toffeetwist/game/logic/rng.dart';
 import 'package:toffeetwist/levels/level_generator.dart';
 import 'package:toffeetwist/levels/level_repository.dart';
 import 'package:toffeetwist/levels/shops.dart';
@@ -15,8 +16,8 @@ void main() {
       LevelDef.parse(File('assets/levels/${LevelDef.fileName(id)}').readAsStringSync()),
   ];
 
-  test('all 1100 level files load and have the right ids', () {
-    expect(levels, hasLength(1100));
+  test('all 2100 level files load and have the right ids', () {
+    expect(levels, hasLength(2100));
     for (var i = 0; i < levels.length; i++) {
       expect(levels[i].id, i + 1);
     }
@@ -48,9 +49,22 @@ void main() {
     expect(levels[40].kind, LevelKind.relief);
   });
 
+  test('generator changes never touch shipped levels', () {
+    // Each file must still be what the generator makes for its seed (moves,
+    // stars and the number of sweets are tuned afterwards).
+    final g = LevelGenerator();
+    for (final l in levels.where((l) => l.id > 30)) {
+      final attempt = [for (var a = 0; a < 40; a++) a].firstWhere((a) => mixSeed(l.id, a, 7919) == l.seed);
+      final made = g.generate(l.id, attempt);
+      expect(l.board, made.board, reason: 'level ${l.id}');
+      expect([for (final x in l.goals) x.toJson()], [for (final x in made.goals) x.toJson()], reason: 'level ${l.id}');
+      expect(made.colors, containsAll(l.colors), reason: 'level ${l.id}');
+    }
+  });
+
   test('the generator is deterministic', () {
     final g = LevelGenerator();
-    for (final id in [31, 77, 250, 500, 555, 601, 1100]) {
+    for (final id in [31, 77, 250, 500, 555, 601, 1100, 1101, 2100]) {
       expect(g.generate(id, 0).toPrettyJson(), g.generate(id, 0).toPrettyJson());
       expect(g.generate(id, 0).toPrettyJson(), isNot(g.generate(id, 1).toPrettyJson()));
     }
@@ -63,15 +77,16 @@ void main() {
     expect(stars[0] < stars[1] && stars[1] < stars[2], isTrue);
   });
 
-  test('there are 55 shops of 20 levels', () {
-    expect(shopNames, hasLength(55));
-    expect(shops, hasLength(55));
+  test('there are 105 shops of 20 levels', () {
+    expect(shopNames, hasLength(105));
+    expect(shops, hasLength(105));
     for (var i = 0; i < shops.length; i++) {
       expect(shops[i].name, shopNames[i]);
     }
     expect(shopNameForLevel(1), 'Toffee Kitchen');
     expect(shopNameForLevel(21), 'Cupcake Café');
     expect(shopNameForLevel(600), 'Pancake Parlor');
-    expect(shopNameForLevel(1100), 'Golden Twist Palace');
+    expect(shopNameForLevel(1100), 'Blueberry Brook');
+    expect(shopNameForLevel(2100), 'Golden Twist Palace');
   });
 }

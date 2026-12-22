@@ -13,5 +13,5 @@ abstract final class AppConfig {
 
   /// Shown in Settings. Must match "version:" in pubspec.yaml (a test checks
   /// this).
-  static const version = '1.0.5';
+  static const version = '1.0.6';
 }

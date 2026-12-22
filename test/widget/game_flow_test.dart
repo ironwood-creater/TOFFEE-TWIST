@@ -5,6 +5,8 @@ import 'package:toffeetwist/game/game_session.dart';
 import 'package:toffeetwist/game/logic/level.dart';
 import 'package:toffeetwist/game/logic/match_finder.dart';
 import 'package:toffeetwist/screens/game_screen.dart';
+import 'package:toffeetwist/screens/map_screen.dart';
+import 'package:toffeetwist/services/ads_service.dart';
 import 'package:toffeetwist/services/services.dart';
 
 Future<void> pumpFor(WidgetTester tester, double seconds) async {
@@ -61,6 +63,25 @@ Future<void> playOneMove(WidgetTester tester) async {
 
   await tester.dragFrom(pos(m.a), pos(m.b) - pos(m.a));
   await pumpFor(tester, 4);
+}
+
+/// Ads that are always ready, and count the videos shown.
+class FakeAds extends NoAdsService {
+  FakeAds({this.earns = true});
+  final bool earns;
+  int videos = 0;
+
+  @override
+  bool get rewardedReady => true;
+
+  @override
+  Future<bool> showRewarded(RewardedPurpose purpose) async {
+    videos++;
+    return earns;
+  }
+
+  @override
+  Widget? banner() => const SizedBox(key: ValueKey('banner'), height: 60, width: double.infinity);
 }
 
 void main() {
@@ -124,5 +145,61 @@ void main() {
     expect(session.score, greaterThan(0));
     expect(Services.progress.boosterCount(Booster.rollingPin), pins - 1);
     expect(session.boosterMode, BoosterMode.none);
+  });
+
+  testWidgets('halfway through a level a video is offered once, only if the player wants it', (tester) async {
+    await openGame(tester, simpleLevel(id: 5, goals: const [GoalDef.collect(0, 500)], moves: 4));
+    final ads = FakeAds();
+    Services.ads = ads;
+    final session = GameScreen.debugLastSession!;
+    await playOneMove(tester);
+    expect(find.text('Watch a video'), findsNothing);
+    await playOneMove(tester);
+    expect(find.text('Watch a video'), findsOneWidget);
+    // Nothing plays by itself, and saying no changes nothing.
+    expect(ads.videos, 0);
+    await tester.tap(find.text('Watch a video'));
+    await pumpFor(tester, 0.5);
+    await tester.tap(find.text('No thanks'));
+    await pumpFor(tester, 0.5);
+    expect(ads.videos, 0);
+    expect(session.moves, 2);
+    // Watching adds 5 moves, once per level, and play goes on.
+    await tester.tap(find.text('Watch a video'));
+    await pumpFor(tester, 0.5);
+    await tester.tap(find.text('Watch a short video'));
+    await pumpFor(tester, 0.5);
+    expect(ads.videos, 1);
+    expect(session.moves, 7);
+    expect(find.text('Watch a video'), findsNothing);
+    await playOneMove(tester);
+    expect(session.moves, 6);
+    expect(find.text('Watch a video'), findsNothing);
+  });
+
+  testWidgets('closing the video early gives no moves', (tester) async {
+    await openGame(tester, simpleLevel(id: 5, goals: const [GoalDef.collect(0, 500)], moves: 2));
+    final ads = FakeAds(earns: false);
+    Services.ads = ads;
+    await playOneMove(tester);
+    await tester.tap(find.text('Watch a video'));
+    await pumpFor(tester, 0.5);
+    await tester.tap(find.text('Watch a short video'));
+    await pumpFor(tester, 0.5);
+    expect(ads.videos, 1);
+    expect(GameScreen.debugLastSession!.moves, 1);
+  });
+
+  testWidgets('the level map shows the banner at the bottom, below the play button', (tester) async {
+    tester.view.physicalSize = const Size(360 * 2, 640 * 2);
+    tester.view.devicePixelRatio = 2;
+    addTearDown(tester.view.reset);
+    await tester.runAsync(() => Services.init());
+    Services.ads = FakeAds();
+    await tester.pumpWidget(const MaterialApp(home: MapScreen()));
+    await pumpFor(tester, 0.5);
+    final banner = tester.getRect(find.byKey(const ValueKey('banner')));
+    expect(banner.bottom, 640);
+    expect(tester.getRect(find.text('Level 1')).bottom, lessThan(banner.top));
   });
 }

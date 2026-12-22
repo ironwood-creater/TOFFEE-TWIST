@@ -9,7 +9,8 @@ abstract class AdsService extends ChangeNotifier {
   /// True when a rewarded video can be shown right now.
   bool get rewardedReady;
 
-  /// Shows a rewarded video. Returns true if the player earned the reward.
+  /// Shows a rewarded video the player chose to watch. Returns true if the
+  /// player earned the reward.
   Future<bool> showRewarded(RewardedPurpose purpose);
 
   /// Called between levels (never during play). Shows an interstitial only

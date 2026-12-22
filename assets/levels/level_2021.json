@@ -1,0 +1,36 @@
+{
+  "id": 2021,
+  "kind": "relief",
+  "moves": 23,
+  "sweets": [
+    "toffee",
+    "donut",
+    "macaron",
+    "lollipop"
+  ],
+  "goals": [
+    {
+      "type": "collect",
+      "sweet": "toffee",
+      "count": 22
+    },
+    {
+      "type": "collect",
+      "sweet": "lollipop",
+      "count": 22
+    }
+  ],
+  "stars": [2100, 8500, 10500],
+  "board": [
+    "####.####",
+    "###...###",
+    "##.....##",
+    "#.......#",
+    ".........",
+    ".........",
+    ".........",
+    ".........",
+    "........."
+  ],
+  "seed": 11482544
+}

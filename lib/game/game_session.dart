@@ -127,6 +127,14 @@ class GameSession extends ChangeNotifier {
     await _checkEnd();
   }
 
+  /// More moves during play (the mid-level video).
+  void addBonusMoves(int n) {
+    if (phase != SessionPhase.playing) return;
+    engine.addMoves(n);
+    moves = engine.movesLeft;
+    notifyListeners();
+  }
+
   /// Continue after running out of moves.
   void continueWithMoves(int n) {
     continues++;

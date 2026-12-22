@@ -4,6 +4,7 @@ import 'package:flutter/material.dart';
 import 'package:google_mobile_ads/google_mobile_ads.dart';
 
 import '../config/ads_config.dart';
+import '../theme.dart';
 import 'ads_service.dart';
 import 'audio_service.dart';
 import 'progress_service.dart';
@@ -201,6 +202,9 @@ class AdmobAdsService extends AdsService {
   }
 }
 
+/// The banner at the bottom of the level map. Its space is reserved while it
+/// loads, so the map does not jump under the player's finger, and it is set
+/// apart from the buttons above it. If no ad comes, it tries again later.
 class _MapBanner extends StatefulWidget {
   const _MapBanner();
 
@@ -209,32 +213,55 @@ class _MapBanner extends StatefulWidget {
 }
 
 class _MapBannerState extends State<_MapBanner> {
+  static const double _gap = 10;
+
   BannerAd? _ad;
+  AdSize? _size;
   bool _loaded = false;
   bool _requested = false;
+  int _failures = 0;
+  Timer? _retry;
 
   @override
   void didChangeDependencies() {
     super.didChangeDependencies();
     if (_requested) return;
     _requested = true;
-    _load(MediaQuery.sizeOf(context).width.truncate());
+    _load();
   }
 
-  Future<void> _load(int width) async {
-    final size = await AdSize.getLargeAnchoredAdaptiveBannerAdSize(width);
+  Future<void> _load() async {
+    final size = await AdSize.getLargeAnchoredAdaptiveBannerAdSize(MediaQuery.sizeOf(context).width.truncate());
     if (size == null || !mounted) return;
+    if (_failures == 0) setState(() => _size = size);
     final ad = BannerAd(
       adUnitId: AdsConfig.bannerId,
       size: size,
       request: const AdRequest(),
       listener: BannerAdListener(
         onAdLoaded: (_) {
-          if (mounted) setState(() => _loaded = true);
+          _failures = 0;
+          if (mounted) {
+            setState(() {
+              _size = size;
+              _loaded = true;
+            });
+          }
         },
         onAdFailedToLoad: (ad, error) {
+          debugPrint('Banner: ${error.message}');
+          // Once a banner is showing, AdMob keeps it and refreshes it itself.
+          if (_loaded) return;
           ad.dispose();
-          if (mounted) setState(() => _ad = null);
+          if (!mounted) return;
+          _failures++;
+          setState(() {
+            _ad = null;
+            _size = null;
+          });
+          _retry = Timer(Duration(seconds: (20 * _failures).clamp(20, 120)), () {
+            if (mounted) _load();
+          });
         },
       ),
     );
@@ -244,18 +271,25 @@ class _MapBannerState extends State<_MapBanner> {
 
   @override
   void dispose() {
+    _retry?.cancel();
     _ad?.dispose();
     super.dispose();
   }
 
   @override
   Widget build(BuildContext context) {
+    final size = _size;
+    if (size == null) return const SizedBox.shrink();
     final ad = _ad;
-    if (ad == null || !_loaded) return const SizedBox.shrink();
-    return SizedBox(
-      width: ad.size.width.toDouble(),
-      height: ad.size.height.toDouble(),
-      child: AdWidget(ad: ad),
+    return Container(
+      width: double.infinity,
+      color: AppColors.chocolate,
+      padding: const EdgeInsets.only(top: _gap),
+      alignment: Alignment.center,
+      height: size.height + _gap,
+      child: _loaded && ad != null
+          ? SizedBox(width: size.width.toDouble(), height: size.height.toDouble(), child: AdWidget(ad: ad))
+          : null,
     );
   }
 }

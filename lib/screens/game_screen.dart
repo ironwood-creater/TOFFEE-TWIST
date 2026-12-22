@@ -4,6 +4,7 @@ import 'dart:math' as math;
 import 'package:flame/game.dart';
 import 'package:flutter/material.dart';
 
+import '../config/ads_config.dart';
 import '../game/flame/twist_game.dart';
 import '../game/game_session.dart';
 import '../game/logic/level.dart';
@@ -51,6 +52,7 @@ class _GameScreenState extends State<GameScreen> with WidgetsBindingObserver {
   late GameSession session;
   late TwistGame game;
   bool _ended = false;
+  bool _midVideoUsed = false;
 
   ProgressService get progress => Services.progress;
 
@@ -188,6 +190,34 @@ class _GameScreenState extends State<GameScreen> with WidgetsBindingObserver {
   }
 
   // ---------------------------------------------------------------------------
+  // Optional mid-level video
+  // ---------------------------------------------------------------------------
+
+  bool get _offerMidVideo =>
+      session.phase == SessionPhase.playing &&
+      MidLevelVideoPolicy.shouldOffer(
+        level: widget.level.id,
+        levelMoves: widget.level.moves,
+        movesUsed: session.engine.movesUsed,
+        alreadyUsed: _midVideoUsed,
+        videoReady: Services.ads.rewardedReady,
+      );
+
+  Future<void> _midVideo() async {
+    if (!session.canAct || _ended) return;
+    const moves = MidLevelVideoPolicy.moves;
+    game.pauseEngine();
+    final watch = await showPopup<bool>(context, const MidLevelVideoDialog(moves: moves), dismissible: true);
+    final earned = watch == true && await Services.ads.showRewarded(RewardedPurpose.extraMoves);
+    if (!mounted) return;
+    game.resumeEngine();
+    if (!earned) return;
+    setState(() => _midVideoUsed = true);
+    Services.audio.play(Sfx.coin);
+    session.addBonusMoves(moves);
+  }
+
+  // ---------------------------------------------------------------------------
   // Boosters
   // ---------------------------------------------------------------------------
 
@@ -222,7 +252,7 @@ class _GameScreenState extends State<GameScreen> with WidgetsBindingObserver {
           colors: const [Color(0xFFFFE9C4), Color(0xFFF5C988), Color(0xFFE9A94F)],
           child: SafeArea(
             child: ListenableBuilder(
-              listenable: Listenable.merge([session, progress]),
+              listenable: Listenable.merge([session, progress, Services.ads]),
               builder: (context, _) => Column(
                 children: [
                   _TopHud(session: session, onPause: _pause),
@@ -236,6 +266,7 @@ class _GameScreenState extends State<GameScreen> with WidgetsBindingObserver {
                     session: session,
                     onRollingPin: () => _boosterTap(Booster.rollingPin, BoosterMode.rollingPin),
                     onFreeSwap: () => _boosterTap(Booster.freeSwap, BoosterMode.freeSwap),
+                    onVideo: _offerMidVideo ? _midVideo : null,
                   ),
                 ],
               ),
@@ -405,10 +436,18 @@ class _ScoreBar extends StatelessWidget {
 }
 
 class _BottomBar extends StatelessWidget {
-  const _BottomBar({required this.session, required this.onRollingPin, required this.onFreeSwap});
+  const _BottomBar({
+    required this.session,
+    required this.onRollingPin,
+    required this.onFreeSwap,
+    required this.onVideo,
+  });
   final GameSession session;
   final VoidCallback onRollingPin;
   final VoidCallback onFreeSwap;
+
+  /// Opens the "+5 moves" video offer (null hides the button).
+  final VoidCallback? onVideo;
 
   @override
   Widget build(BuildContext context) {
@@ -444,7 +483,21 @@ class _BottomBar extends StatelessWidget {
             child: AnimatedSwitcher(
               duration: const Duration(milliseconds: 200),
               child: hint == null
-                  ? const SizedBox.shrink()
+                  ? (onVideo == null
+                      ? const SizedBox.shrink()
+                      : Align(
+                          alignment: Alignment.centerRight,
+                          child: GoldButton(
+                            label: '+${MidLevelVideoPolicy.moves} Moves',
+                            subtitle: 'Watch a video',
+                            icon: const Icon(Icons.play_circle_fill_rounded, color: Colors.white, size: 26),
+                            color: GoldButtonColor.pink,
+                            width: 168,
+                            height: 54,
+                            fontSize: 18,
+                            onPressed: onVideo,
+                          ),
+                        ))
                   : Container(
                       key: ValueKey(hint),
                       padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 8),

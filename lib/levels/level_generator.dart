@@ -3,18 +3,21 @@ import 'dart:math' as math;
 import '../game/logic/level.dart';
 import '../game/logic/rng.dart';
 
-/// Deterministic level generator for levels 31-1100.
+/// Deterministic level generator for levels 31-2100.
 ///
 /// The same (level id, attempt) always produces the same level, on every
 /// platform. Moves and star scores are placeholders here; the build tool sets
 /// them from bot simulations (see `tool/build_levels.dart`).
 class LevelGenerator {
   static const int firstGenerated = 31;
-  static const int lastLevel = 1100;
+  static const int lastLevel = 2100;
 
   /// Levels after this one also use the extra board shapes and goal mixes
   /// below. Earlier levels never change.
   static const int lastClassicLevel = 600;
+
+  /// Levels after this one also use [_newestShapes].
+  static const int lastMoreShapesLevel = 1100;
 
   /// Difficulty grows until this level and then stays at its maximum.
   static const int fullDifficultyLevel = 500;
@@ -219,8 +222,30 @@ class LevelGenerator {
     ['..#...#..', '..#...#..', '..#...#..', '.........', '.........', '.........', '..#...#..', '..#...#..', '..#...#..'],
   ];
 
+  /// Even more shapes, only after [lastMoreShapesLevel].
+  static const _newestShapes = <List<String>>[
+    ['..#...#..', '.........', '.........', '#.......#', '#.......#', '#.......#', '.........', '.........', '..#...#..'],
+    ['.........', '.........', '.........', '....#....', '...#.#...', '....#....', '.........', '.........', '.........'],
+    ['...###...', '...###...', '.........', '.........', '.........', '.........', '.........', '...###...', '...###...'],
+    ['.......##', '.......##', '.........', '.........', '.........', '.........', '.........', '##.......', '##.......'],
+    ['#...#...#', '.........', '.........', '.........', '.........', '.........', '.........', '.........', '#...#...#'],
+    ['.........', '#........', '.........', '........#', '.........', '#........', '.........', '........#', '.........'],
+    ['###......', '###......', '###......', '.........', '.........', '.........', '......###', '......###', '......###'],
+    ['.........', '.........', '.##...##.', '.........', '.........', '.........', '.##...##.', '.........', '.........'],
+    ['.........', '.........', '.........', '##.....##', '##.....##', '##.....##', '.........', '.........', '.........'],
+    ['....#....', '...###...', '....#....', '.........', '.........', '.........', '.........', '.........', '.........'],
+    ['#.......#', '.........', '...#.#...', '.........', '.........', '.........', '...#.#...', '.........', '#.......#'],
+    ['........', '........', '..#..#..', '........', '........', '..#..#..', '........', '........'],
+    ['##....##', '#......#', '........', '........', '........', '........', '#......#', '##....##'],
+    ['.........', '.........', '..#####..', '.........', '.........', '.........', '..#####..', '.........', '.........'],
+  ];
+
   List<String> _shape(int id, Rng rng, double effort) {
-    final shapes = id > lastClassicLevel ? [..._shapes, ..._moreShapes] : _shapes;
+    final shapes = [
+      ..._shapes,
+      if (id > lastClassicLevel) ..._moreShapes,
+      if (id > lastMoreShapesLevel) ..._newestShapes,
+    ];
     var rows = [for (final r in rng.pick(shapes)) r.split('')];
     if (rng.chance(0.3)) rows = rows.reversed.toList();
     // Optional symmetric notches at the edges.

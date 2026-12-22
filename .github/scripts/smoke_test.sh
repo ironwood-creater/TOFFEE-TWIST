@@ -38,5 +38,43 @@ if [ $RESULT -eq 1 ] && grep -qE "Killing [0-9]+:$PKG/.*depends on provider" log
   check
   RESULT=$?
 fi
+
+# Taps the button whose label starts with $1 (tries a few times).
+tap() {
+  for _ in 1 2 3 4; do
+    adb shell uiautomator dump /sdcard/ui.xml > /dev/null 2>&1
+    B=$(adb shell cat /sdcard/ui.xml | sed 's/>/>\n/g' | grep -m1 -E "(content-desc|text)=\"$1" \
+      | sed -nE 's/.*bounds="\[([0-9]+),([0-9]+)\]\[([0-9]+),([0-9]+)\]".*/\1 \2 \3 \4/p')
+    if [ -n "$B" ]; then
+      set -- "$1" $B
+      echo "Tapping '$1' at $((($2 + $4) / 2)),$((($3 + $5) / 2))"
+      adb shell input tap $((($2 + $4) / 2)) $((($3 + $5) / 2))
+      sleep 3
+      return 0
+    fi
+    sleep 2
+  done
+  echo "No '$1' button found"
+  return 1
+}
+
+# Opens the level map and saves a picture of it (with the banner ad; emulators
+# always get test ads). Only a crash of the game fails the test here.
+if [ $RESULT -eq 0 ]; then
+  tap Claim && tap Yummy
+  if tap Play; then
+    adb shell input keyevent BACK # close the level's start popup
+    sleep 20
+    adb exec-out screencap -p > emulator-map.png
+  fi
+  adb logcat -d -v threadtime > logcat.txt
+  echo "---- ads ----"
+  grep -E "Banner:|Ads   " logcat.txt | tail -30
+  if grep -A 3 "FATAL EXCEPTION" logcat.txt | grep -q "Process: $PKG"; then
+    echo "The game crashed on the level map"
+    grep -A 60 "FATAL EXCEPTION" logcat.txt | head -120
+    RESULT=2
+  fi
+fi
 echo "Game on screen and no crash: $([ $RESULT -eq 0 ] && echo yes || echo no)"
 exit $RESULT

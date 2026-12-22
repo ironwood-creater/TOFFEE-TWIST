@@ -1,0 +1,32 @@
+{
+  "id": 1928,
+  "kind": "normal",
+  "moves": 47,
+  "sweets": [
+    "cupcake",
+    "donut",
+    "macaron",
+    "lollipop"
+  ],
+  "goals": [
+    {
+      "type": "caramel"
+    },
+    {
+      "type": "crates"
+    }
+  ],
+  "stars": [8500, 19000, 24000],
+  "board": [
+    "CCCCCCCCC",
+    "CCCCCCCCC",
+    "CC#####CC",
+    "CCCCCCCCC",
+    "ccccccccc",
+    ".........",
+    ".2#####2.",
+    ".........",
+    "........."
+  ],
+  "seed": 1800430112
+}

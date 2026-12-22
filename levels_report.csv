@@ -1079,23 +1079,1023 @@ level,kind,shop,goals,goal_types,sweets,board,cells,caramel_tiles,crates,moves,b
 1078,normal,"Cheesecake Chateau","crates",crates,5,9x9,75,0,7,35,100,100,12.7,3500,9000,12500,80-100%,yes
 1079,normal,"Cheesecake Chateau","caramel + collect 27 donut",caramel+collect,4,9x9,77,43,0,38,100,100,8.5,9500,28000,32000,80-100%,yes
 1080,hard,"Cheesecake Chateau","nuts 3 + crates",nuts+crates,5,9x9,55,0,6,46,96,100,26.3,5500,15500,18000,55-100%,yes
-1081,relief,"Golden Twist Palace","collect 31 donut",collect,4,9x9,69,0,0,24,100,100,5.0,3600,11000,14500,80-100%,yes
-1082,normal,"Golden Twist Palace","crates + collect 28 lollipop",crates+collect,4,8x8,64,0,10,24,100,100,6.9,3800,12000,17000,80-100%,yes
-1083,normal,"Golden Twist Palace","nuts 3 + crates + collect 30 donut",nuts+crates+collect,4,9x9,75,0,11,52,100,100,15.7,9000,24000,29000,80-100%,yes
-1084,normal,"Golden Twist Palace","caramel",caramel,4,9x9,73,39,0,49,100,100,12.6,8000,25000,30000,80-100%,yes
-1085,normal,"Golden Twist Palace","caramel + crates",caramel+crates,5,8x9,65,41,1,47,100,100,17.4,6000,14000,20000,80-100%,yes
-1086,normal,"Golden Twist Palace","caramel + crates + collect 30 lollipop",caramel+crates+collect,5,9x9,81,32,2,51,100,100,21.1,7000,22000,24000,80-100%,yes
-1087,normal,"Golden Twist Palace","caramel + collect 30 lollipop",caramel+collect,4,9x9,69,39,0,45,100,100,16.2,7000,17500,23000,80-100%,yes
-1088,normal,"Golden Twist Palace","crates",crates,4,9x9,61,0,7,25,100,100,7.3,3400,10000,13000,80-100%,yes
-1089,normal,"Golden Twist Palace","score 15500 + collect 30 chocolate",score+collect,4,9x9,69,0,0,28,100,100,6.0,15500,18000,19500,80-100%,yes
-1090,hard,"Golden Twist Palace","caramel + crates",caramel+crates,5,8x9,72,45,3,45,98,100,24.8,8500,20000,23000,55-100%,yes
-1091,relief,"Golden Twist Palace","score 10000",score,4,9x9,77,0,0,22,100,100,3.9,10000,12500,15000,80-100%,yes
-1092,normal,"Golden Twist Palace","caramel",caramel,4,9x9,73,41,0,39,100,100,9.4,7000,21000,25000,80-100%,yes
-1093,normal,"Golden Twist Palace","nuts 3 + crates + collect 30 macaron",nuts+crates+collect,4,9x9,57,0,8,37,100,100,12.7,6500,16500,21000,80-100%,yes
-1094,normal,"Golden Twist Palace","caramel + crates + collect 29 donut",caramel+crates+collect,5,9x9,61,41,4,48,100,100,19.1,6000,16500,19500,80-100%,yes
-1095,normal,"Golden Twist Palace","nuts 3 + crates",nuts+crates,4,9x9,57,0,10,39,100,100,12.8,6500,17000,21000,80-100%,yes
-1096,normal,"Golden Twist Palace","nuts 3 + caramel",nuts+caramel,4,9x9,75,38,0,49,100,100,15.3,9500,25000,34000,80-100%,yes
-1097,normal,"Golden Twist Palace","nuts 3 + crates + collect 30 lollipop",nuts+crates+collect,4,9x9,61,0,8,40,100,100,11.8,6000,22000,30000,80-100%,yes
-1098,normal,"Golden Twist Palace","score 15500",score,4,9x9,61,0,0,29,100,100,6.9,15500,17500,19000,80-100%,yes
-1099,normal,"Golden Twist Palace","collect 31 toffee + collect 29 donut",collect,5,8x9,68,0,0,35,100,100,13.5,4400,11500,15500,80-100%,yes
-1100,hard,"Golden Twist Palace","caramel + collect 29 donut",caramel+collect,4,8x9,66,66,0,32,100,100,12.1,12500,28000,33000,55-100%,yes
+1081,relief,"Blueberry Brook","collect 31 donut",collect,4,9x9,69,0,0,24,100,100,5.0,3600,11000,14500,80-100%,yes
+1082,normal,"Blueberry Brook","crates + collect 28 lollipop",crates+collect,4,8x8,64,0,10,24,100,100,6.9,3800,12000,17000,80-100%,yes
+1083,normal,"Blueberry Brook","nuts 3 + crates + collect 30 donut",nuts+crates+collect,4,9x9,75,0,11,52,100,100,15.7,9000,24000,29000,80-100%,yes
+1084,normal,"Blueberry Brook","caramel",caramel,4,9x9,73,39,0,49,100,100,12.6,8000,25000,30000,80-100%,yes
+1085,normal,"Blueberry Brook","caramel + crates",caramel+crates,5,8x9,65,41,1,47,100,100,17.4,6000,14000,20000,80-100%,yes
+1086,normal,"Blueberry Brook","caramel + crates + collect 30 lollipop",caramel+crates+collect,5,9x9,81,32,2,51,100,100,21.1,7000,22000,24000,80-100%,yes
+1087,normal,"Blueberry Brook","caramel + collect 30 lollipop",caramel+collect,4,9x9,69,39,0,45,100,100,16.2,7000,17500,23000,80-100%,yes
+1088,normal,"Blueberry Brook","crates",crates,4,9x9,61,0,7,25,100,100,7.3,3400,10000,13000,80-100%,yes
+1089,normal,"Blueberry Brook","score 15500 + collect 30 chocolate",score+collect,4,9x9,69,0,0,28,100,100,6.0,15500,18000,19500,80-100%,yes
+1090,hard,"Blueberry Brook","caramel + crates",caramel+crates,5,8x9,72,45,3,45,98,100,24.8,8500,20000,23000,55-100%,yes
+1091,relief,"Blueberry Brook","score 10000",score,4,9x9,77,0,0,22,100,100,3.9,10000,12500,15000,80-100%,yes
+1092,normal,"Blueberry Brook","caramel",caramel,4,9x9,73,41,0,39,100,100,9.4,7000,21000,25000,80-100%,yes
+1093,normal,"Blueberry Brook","nuts 3 + crates + collect 30 macaron",nuts+crates+collect,4,9x9,57,0,8,37,100,100,12.7,6500,16500,21000,80-100%,yes
+1094,normal,"Blueberry Brook","caramel + crates + collect 29 donut",caramel+crates+collect,5,9x9,61,41,4,48,100,100,19.1,6000,16500,19500,80-100%,yes
+1095,normal,"Blueberry Brook","nuts 3 + crates",nuts+crates,4,9x9,57,0,10,39,100,100,12.8,6500,17000,21000,80-100%,yes
+1096,normal,"Blueberry Brook","nuts 3 + caramel",nuts+caramel,4,9x9,75,38,0,49,100,100,15.3,9500,25000,34000,80-100%,yes
+1097,normal,"Blueberry Brook","nuts 3 + crates + collect 30 lollipop",nuts+crates+collect,4,9x9,61,0,8,40,100,100,11.8,6000,22000,30000,80-100%,yes
+1098,normal,"Blueberry Brook","score 15500",score,4,9x9,61,0,0,29,100,100,6.9,15500,17500,19000,80-100%,yes
+1099,normal,"Blueberry Brook","collect 31 toffee + collect 29 donut",collect,5,8x9,68,0,0,35,100,100,13.5,4400,11500,15500,80-100%,yes
+1100,hard,"Blueberry Brook","caramel + collect 29 donut",caramel+collect,4,8x9,66,66,0,32,100,100,12.1,12500,28000,33000,55-100%,yes
+1101,relief,"Strawberry Steps","nuts 3",nuts,4,8x9,66,0,0,44,100,100,9.2,8000,23000,31000,80-100%,yes
+1102,normal,"Strawberry Steps","nuts 3 + caramel + collect 29 toffee",nuts+caramel+collect,5,8x8,60,38,0,55,100,100,25.8,9000,21000,24000,80-100%,yes
+1103,normal,"Strawberry Steps","caramel + collect 27 cupcake",caramel+collect,5,9x9,63,45,0,48,98,100,19.6,6500,15000,19000,80-100%,yes
+1104,normal,"Strawberry Steps","crates",crates,4,8x8,64,0,10,29,100,100,9.8,3700,12500,21000,80-100%,yes
+1105,normal,"Strawberry Steps","score 15500 + collect 28 chocolate",score+collect,4,8x9,47,0,0,39,100,100,10.6,15500,18000,19500,80-100%,yes
+1106,normal,"Strawberry Steps","score 15500",score,4,8x9,64,0,0,28,100,100,5.9,15500,18000,21000,80-100%,yes
+1107,normal,"Strawberry Steps","collect 38 donut",collect,4,9x9,73,0,0,24,100,100,5.5,5000,13500,17000,80-100%,yes
+1108,normal,"Strawberry Steps","collect 33 macaron + collect 32 donut",collect,5,8x8,60,0,0,41,100,100,14.0,4600,12500,16500,80-100%,yes
+1109,normal,"Strawberry Steps","collect 29 chocolate + collect 32 lollipop",collect,5,9x9,72,0,0,47,100,100,18.3,3700,10000,14000,80-100%,yes
+1110,hard,"Strawberry Steps","nuts 3 + crates",nuts+crates,4,8x9,62,0,7,37,100,100,11.8,8000,21000,27000,55-100%,yes
+1111,relief,"Strawberry Steps","crates",crates,4,9x9,74,0,6,20,100,100,4.6,1500,4700,7000,80-100%,yes
+1112,normal,"Strawberry Steps","nuts 3 + caramel",nuts+caramel,4,9x9,61,45,0,40,100,100,10.7,7000,21000,25000,80-100%,yes
+1113,normal,"Strawberry Steps","nuts 3 + crates + collect 30 cupcake",nuts+crates+collect,4,9x9,75,0,7,51,100,100,17.4,8500,23000,30000,80-100%,yes
+1114,normal,"Strawberry Steps","crates + collect 27 chocolate",crates+collect,4,9x9,77,0,10,22,100,100,5.8,2400,12000,15500,80-100%,yes
+1115,normal,"Strawberry Steps","collect 32 donut + collect 31 toffee",collect,4,9x9,77,0,0,23,100,100,4.9,3800,13500,18000,80-100%,yes
+1116,normal,"Strawberry Steps","collect 38 lollipop",collect,4,9x9,57,0,0,29,100,100,7.6,3700,13500,17500,80-100%,yes
+1117,normal,"Strawberry Steps","nuts 3 + collect 27 chocolate",nuts+collect,4,9x9,64,0,0,51,100,100,16.0,7000,18000,23000,80-100%,yes
+1118,normal,"Strawberry Steps","nuts 3 + crates",nuts+crates,4,9x9,73,0,7,36,100,100,10.1,6500,20000,27000,80-100%,yes
+1119,normal,"Strawberry Steps","nuts 3 + collect 26 macaron",nuts+collect,4,9x9,59,0,0,34,100,100,11.2,5500,14500,20000,80-100%,yes
+1120,hard,"Strawberry Steps","caramel + collect 30 chocolate",caramel+collect,5,9x9,55,55,0,48,90,96,27.2,10000,21000,24000,55-100%,yes
+1121,relief,"Cherry Pie Harbor","collect 25 cupcake + collect 22 lollipop",collect,4,8x9,66,0,0,23,100,100,4.7,2900,9500,12000,80-100%,yes
+1122,normal,"Cherry Pie Harbor","crates + collect 26 chocolate",crates+collect,5,8x9,64,0,7,37,100,100,13.2,4600,10500,12000,80-100%,yes
+1123,normal,"Cherry Pie Harbor","nuts 3 + crates + collect 30 lollipop",nuts+crates+collect,4,9x9,71,0,11,50,100,100,16.7,9000,23000,28000,80-100%,yes
+1124,normal,"Cherry Pie Harbor","caramel",caramel,4,9x9,76,45,0,29,100,100,7.3,4700,16500,22000,80-100%,yes
+1125,normal,"Cherry Pie Harbor","caramel + crates",caramel+crates,4,9x9,69,39,1,36,100,100,10.6,8000,21000,32000,80-100%,yes
+1126,normal,"Cherry Pie Harbor","nuts 3 + crates",nuts+crates,4,9x9,71,0,7,42,100,100,10.0,6500,19500,29000,80-100%,yes
+1127,normal,"Cherry Pie Harbor","caramel",caramel,4,9x9,67,49,0,47,100,100,12.1,10500,26000,33000,80-100%,yes
+1128,normal,"Cherry Pie Harbor","caramel",caramel,4,8x9,66,39,0,42,100,100,10.9,9500,26000,34000,80-100%,yes
+1129,normal,"Cherry Pie Harbor","caramel",caramel,4,9x9,69,39,0,48,100,100,13.3,10000,25000,32000,80-100%,yes
+1130,hard,"Cherry Pie Harbor","nuts 3 + crates",nuts+crates,5,9x9,77,0,7,44,98,94,20.6,6000,16000,19500,55-100%,yes
+1131,relief,"Cherry Pie Harbor","collect 24 donut + collect 23 macaron",collect,4,9x9,63,0,0,25,100,100,5.6,2200,9500,14000,80-100%,yes
+1132,normal,"Cherry Pie Harbor","caramel",caramel,4,8x9,72,45,0,29,100,100,7.6,4700,16500,21000,80-100%,yes
+1133,normal,"Cherry Pie Harbor","caramel + collect 30 donut",caramel+collect,4,8x8,52,34,0,31,100,100,9.5,4200,13000,17000,80-100%,yes
+1134,normal,"Cherry Pie Harbor","caramel + crates + collect 26 chocolate",caramel+crates+collect,4,9x9,75,41,6,38,100,100,11.8,8000,19000,24000,80-100%,yes
+1135,normal,"Cherry Pie Harbor","caramel",caramel,4,9x9,69,69,0,46,100,100,13.2,12500,29000,34000,80-100%,yes
+1136,normal,"Cherry Pie Harbor","crates",crates,5,9x9,75,0,13,40,100,100,17.5,5000,14500,19500,80-100%,yes
+1137,normal,"Cherry Pie Harbor","nuts 3 + caramel + collect 29 cupcake",nuts+caramel+collect,4,9x9,72,39,0,43,100,100,12.7,9500,23000,28000,80-100%,yes
+1138,normal,"Cherry Pie Harbor","score 15500",score,4,9x9,61,0,0,43,100,100,10.7,15500,17500,19500,80-100%,yes
+1139,normal,"Cherry Pie Harbor","score 15500 + collect 26 lollipop",score+collect,4,9x9,61,0,0,37,100,100,9.6,15500,17500,20000,80-100%,yes
+1140,hard,"Cherry Pie Harbor","nuts 3 + caramel + crates",nuts+caramel+crates,5,9x9,77,37,9,46,98,100,23.6,8500,23000,26000,55-100%,yes
+1141,relief,"Lemon Tart Lane","score 10000",score,4,9x9,65,0,0,24,100,100,4.2,10000,12500,16000,80-100%,yes
+1142,normal,"Lemon Tart Lane","caramel",caramel,5,9x9,69,37,0,49,100,100,20.7,8500,17500,22000,80-100%,yes
+1143,normal,"Lemon Tart Lane","nuts 4",nuts,4,9x9,61,0,0,42,100,100,12.5,6000,21000,28000,80-100%,yes
+1144,normal,"Lemon Tart Lane","crates",crates,4,9x9,60,0,8,33,100,100,12.4,4000,10000,13000,80-100%,yes
+1145,normal,"Lemon Tart Lane","nuts 3 + caramel + collect 28 macaron",nuts+caramel+collect,4,9x9,64,33,0,48,100,100,18.8,7500,20000,25000,80-100%,yes
+1146,normal,"Lemon Tart Lane","score 15500",score,4,9x9,61,0,0,33,100,100,6.0,15500,18000,20000,80-100%,yes
+1147,normal,"Lemon Tart Lane","collect 30 chocolate + collect 31 toffee",collect,4,9x9,65,0,0,24,100,100,5.5,4500,12000,14500,80-100%,yes
+1148,normal,"Lemon Tart Lane","crates",crates,4,9x9,77,0,8,43,100,100,11.5,8000,32000,47000,80-100%,yes
+1149,normal,"Lemon Tart Lane","collect 29 macaron + collect 29 toffee",collect,4,9x9,77,0,0,23,100,100,4.9,3900,12500,16000,80-100%,yes
+1150,hard,"Lemon Tart Lane","nuts 3 + caramel + crates",nuts+caramel+crates,4,9x9,75,39,4,47,98,100,16.7,11000,25000,31000,55-100%,yes
+1151,relief,"Lemon Tart Lane","caramel",caramel,4,9x9,73,34,0,43,100,100,8.8,8000,22000,27000,80-100%,yes
+1152,normal,"Lemon Tart Lane","caramel + crates",caramel+crates,4,9x9,63,31,2,31,100,100,9.6,5500,14500,20000,80-100%,yes
+1153,normal,"Lemon Tart Lane","nuts 3 + caramel + collect 27 cupcake",nuts+caramel+collect,4,9x9,73,40,0,49,100,100,12.8,9000,25000,29000,80-100%,yes
+1154,normal,"Lemon Tart Lane","score 15500",score,4,9x9,69,0,0,36,100,100,8.1,15500,17500,19000,80-100%,yes
+1155,normal,"Lemon Tart Lane","crates",crates,4,9x9,75,0,10,30,100,100,9.6,3300,11500,15000,80-100%,yes
+1156,normal,"Lemon Tart Lane","crates",crates,5,8x9,70,0,10,46,100,100,19.0,6000,16000,18500,80-100%,yes
+1157,normal,"Lemon Tart Lane","crates + collect 28 toffee",crates+collect,4,8x8,58,0,8,30,100,100,8.7,3300,11500,15000,80-100%,yes
+1158,normal,"Lemon Tart Lane","collect 39 cupcake",collect,4,9x9,72,0,0,31,100,100,8.1,4600,11500,15000,80-100%,yes
+1159,normal,"Lemon Tart Lane","caramel",caramel,4,9x9,63,31,0,55,100,100,18.5,6500,15000,17000,80-100%,yes
+1160,hard,"Lemon Tart Lane","nuts 3 + caramel",nuts+caramel,4,9x9,79,77,0,38,100,100,11.3,14500,38000,42000,55-100%,yes
+1161,relief,"Apple Crumble Acres","nuts 3",nuts,4,9x9,69,0,0,20,100,100,8.1,1700,26000,53000,80-100%,yes
+1162,normal,"Apple Crumble Acres","caramel + collect 30 macaron",caramel+collect,4,9x9,63,33,0,38,100,100,9.4,7500,19000,25000,80-100%,yes
+1163,normal,"Apple Crumble Acres","collect 29 chocolate + collect 31 cupcake",collect,5,9x9,65,0,0,35,100,100,12.2,4200,11000,13500,80-100%,yes
+1164,normal,"Apple Crumble Acres","crates",crates,4,8x9,68,0,13,32,100,100,10.2,5500,16000,24000,80-100%,yes
+1165,normal,"Apple Crumble Acres","crates + collect 30 donut",crates+collect,4,9x9,67,0,7,27,100,100,8.8,3200,10000,16500,80-100%,yes
+1166,normal,"Apple Crumble Acres","nuts 3 + crates + collect 27 donut",nuts+crates+collect,5,9x9,77,0,8,54,100,100,24.5,9000,20000,25000,80-100%,yes
+1167,normal,"Apple Crumble Acres","caramel",caramel,4,9x9,71,71,0,49,100,100,13.1,11000,30000,40000,80-100%,yes
+1168,normal,"Apple Crumble Acres","nuts 3 + collect 26 cupcake",nuts+collect,4,9x9,67,0,0,50,100,100,15.1,8500,26000,36000,80-100%,yes
+1169,normal,"Apple Crumble Acres","nuts 3 + caramel + collect 29 donut",nuts+caramel+collect,4,8x8,50,32,0,40,100,100,12.9,8000,18500,22000,80-100%,yes
+1170,hard,"Apple Crumble Acres","caramel + collect 32 chocolate",caramel+collect,4,8x9,66,57,0,32,100,100,9.9,12500,26000,33000,55-100%,yes
+1171,relief,"Apple Crumble Acres","collect 31 lollipop",collect,4,8x9,47,0,0,29,100,100,7.1,2800,9000,11000,80-100%,yes
+1172,normal,"Apple Crumble Acres","collect 34 toffee + collect 31 donut",collect,4,9x9,57,0,0,26,100,100,6.5,4400,12000,16500,80-100%,yes
+1173,normal,"Apple Crumble Acres","crates + collect 27 toffee",crates+collect,5,9x9,59,0,8,43,100,100,18.6,4400,11500,14500,80-100%,yes
+1174,normal,"Apple Crumble Acres","collect 33 cupcake + collect 30 lollipop",collect,4,9x9,79,0,0,24,100,100,5.0,4900,12500,16500,80-100%,yes
+1175,normal,"Apple Crumble Acres","crates",crates,4,9x9,69,0,6,28,100,100,9.4,2500,7500,11500,80-100%,yes
+1176,normal,"Apple Crumble Acres","caramel + crates",caramel+crates,5,9x9,77,39,6,54,100,100,21.0,9000,21000,26000,80-100%,yes
+1177,normal,"Apple Crumble Acres","nuts 3 + caramel + collect 26 toffee",nuts+caramel+collect,4,8x9,70,68,0,42,100,100,13.2,10500,29000,34000,80-100%,yes
+1178,normal,"Apple Crumble Acres","caramel + collect 28 toffee",caramel+collect,4,9x9,69,35,0,32,100,100,9.6,8500,21000,28000,80-100%,yes
+1179,normal,"Apple Crumble Acres","crates",crates,4,8x8,52,0,8,29,100,100,9.7,3000,8500,13500,80-100%,yes
+1180,hard,"Apple Crumble Acres","crates + collect 32 donut",crates+collect,5,9x9,63,0,8,36,100,100,17.2,4000,11000,13500,55-100%,yes
+1181,relief,"Banana Split Beach","score 10000",score,4,9x9,57,0,0,26,100,100,4.7,10000,12500,15000,80-100%,yes
+1182,normal,"Banana Split Beach","caramel + crates",caramel+crates,4,9x9,81,45,4,36,100,100,10.4,10000,28000,36000,80-100%,yes
+1183,normal,"Banana Split Beach","crates",crates,5,9x9,75,0,9,31,98,98,11.9,2700,6000,9000,80-100%,yes
+1184,normal,"Banana Split Beach","score 15500",score,4,9x9,71,0,0,45,100,100,12.5,15500,18000,19500,80-100%,yes
+1185,normal,"Banana Split Beach","caramel",caramel,4,9x9,62,45,0,31,100,100,9.8,5000,17000,21000,80-100%,yes
+1186,normal,"Banana Split Beach","score 15500",score,4,9x9,67,0,0,50,100,100,13.5,15500,18000,21000,80-100%,yes
+1187,normal,"Banana Split Beach","crates + collect 29 toffee",crates+collect,4,9x9,63,0,9,30,100,100,11.2,3100,10000,12500,80-100%,yes
+1188,normal,"Banana Split Beach","nuts 3 + crates + collect 27 toffee",nuts+crates+collect,4,9x9,77,0,9,42,100,100,10.7,9000,29000,40000,80-100%,yes
+1189,normal,"Banana Split Beach","crates",crates,4,8x8,56,0,13,24,100,100,7.0,1900,6500,11000,80-100%,yes
+1190,hard,"Banana Split Beach","crates + collect 28 chocolate",crates+collect,4,9x9,57,0,6,29,98,100,13.0,3500,9500,11500,55-100%,yes
+1191,relief,"Banana Split Beach","caramel",caramel,4,8x8,64,32,0,28,100,100,7.9,3700,11500,15500,80-100%,yes
+1192,normal,"Banana Split Beach","nuts 3 + crates",nuts+crates,4,9x9,64,0,7,46,100,100,14.9,7000,17500,23000,80-100%,yes
+1193,normal,"Banana Split Beach","caramel",caramel,4,9x9,69,39,0,51,100,100,16.3,6500,18500,24000,80-100%,yes
+1194,normal,"Banana Split Beach","caramel + collect 29 lollipop",caramel+collect,4,9x9,75,41,0,39,100,100,12.4,6000,17500,22000,80-100%,yes
+1195,normal,"Banana Split Beach","crates + collect 29 macaron",crates+collect,4,9x9,72,0,6,31,100,98,9.0,3200,10000,12500,80-100%,yes
+1196,normal,"Banana Split Beach","score 15500 + collect 30 macaron",score+collect,5,9x9,71,0,0,49,100,100,17.6,15500,18000,19500,80-100%,yes
+1197,normal,"Banana Split Beach","score 15500",score,4,9x9,81,0,0,24,100,100,4.0,15500,18500,21000,80-100%,yes
+1198,normal,"Banana Split Beach","collect 41 cupcake",collect,4,9x9,69,0,0,33,100,100,10.2,4800,12500,14000,80-100%,yes
+1199,normal,"Banana Split Beach","collect 37 cupcake",collect,5,9x9,77,0,0,35,100,100,11.5,4400,12000,17000,80-100%,yes
+1200,hard,"Banana Split Beach","crates + collect 31 toffee",crates+collect,4,8x9,66,0,10,25,100,100,9.1,3800,10000,14000,55-100%,yes
+1201,relief,"Coconut Cabana","caramel",caramel,4,8x9,47,35,0,36,100,100,8.9,4800,13500,17500,80-100%,yes
+1202,normal,"Coconut Cabana","nuts 3 + collect 28 macaron",nuts+collect,4,8x9,45,0,0,41,100,100,13.4,5500,13000,16500,80-100%,yes
+1203,normal,"Coconut Cabana","nuts 3 + caramel",nuts+caramel,4,9x9,77,75,0,49,100,100,12.1,15000,35000,44000,80-100%,yes
+1204,normal,"Coconut Cabana","score 15500 + collect 27 lollipop",score+collect,4,9x9,76,0,0,30,100,100,6.6,15500,18000,19500,80-100%,yes
+1205,normal,"Coconut Cabana","score 15500",score,4,9x9,69,0,0,34,100,100,7.8,15500,18000,21000,80-100%,yes
+1206,normal,"Coconut Cabana","nuts 4",nuts,4,8x9,45,0,0,46,100,100,13.8,6500,14500,19500,80-100%,yes
+1207,normal,"Coconut Cabana","caramel",caramel,4,8x8,60,39,0,23,100,100,7.8,4700,13500,20000,80-100%,yes
+1208,normal,"Coconut Cabana","nuts 3 + collect 26 cupcake",nuts+collect,4,8x9,56,0,0,35,100,100,10.3,3900,15500,21000,80-100%,yes
+1209,normal,"Coconut Cabana","nuts 3 + crates",nuts+crates,4,9x9,57,0,7,33,100,100,11.0,5500,16000,22000,80-100%,yes
+1210,hard,"Coconut Cabana","crates + collect 31 toffee",crates+collect,4,9x9,63,0,9,27,100,100,10.5,4700,11500,17500,55-100%,yes
+1211,relief,"Coconut Cabana","nuts 3",nuts,4,9x9,61,0,0,40,100,100,10.2,6000,16000,22000,80-100%,yes
+1212,normal,"Coconut Cabana","score 15500 + collect 27 cupcake",score+collect,4,9x9,81,0,0,26,100,100,5.0,15500,18500,22000,80-100%,yes
+1213,normal,"Coconut Cabana","score 15500",score,5,9x9,74,0,0,50,100,100,16.9,15500,17500,19500,80-100%,yes
+1214,normal,"Coconut Cabana","collect 42 macaron",collect,5,9x9,69,0,0,43,100,100,15.7,5500,14500,19000,80-100%,yes
+1215,normal,"Coconut Cabana","caramel",caramel,4,9x9,57,57,0,37,100,100,9.7,8500,21000,25000,80-100%,yes
+1216,normal,"Coconut Cabana","caramel",caramel,4,9x9,65,57,0,36,100,100,10.6,10500,27000,34000,80-100%,yes
+1217,normal,"Coconut Cabana","caramel",caramel,4,9x9,61,25,0,27,100,100,7.1,5000,14500,19000,80-100%,yes
+1218,normal,"Coconut Cabana","nuts 4",nuts,4,9x9,61,0,0,35,100,100,10.3,6000,16000,21000,80-100%,yes
+1219,normal,"Coconut Cabana","crates",crates,5,9x9,77,0,11,33,98,98,15.4,3300,7500,10000,80-100%,yes
+1220,hard,"Coconut Cabana","caramel + crates + collect 32 lollipop",caramel+crates+collect,4,8x8,62,38,2,32,100,100,12.9,8000,23000,30000,55-100%,yes
+1221,relief,"Mango Mousse Mesa","crates",crates,4,9x9,75,0,6,20,100,100,5.2,1400,5500,9000,80-100%,yes
+1222,normal,"Mango Mousse Mesa","collect 39 chocolate",collect,4,9x9,67,0,0,30,100,100,7.3,4100,13500,16000,80-100%,yes
+1223,normal,"Mango Mousse Mesa","collect 41 macaron",collect,4,9x9,72,0,0,28,100,100,7.3,4300,14000,17000,80-100%,yes
+1224,normal,"Mango Mousse Mesa","nuts 3 + collect 28 chocolate",nuts+collect,4,8x8,60,0,0,49,100,100,15.3,7000,15000,19500,80-100%,yes
+1225,normal,"Mango Mousse Mesa","nuts 3 + crates",nuts+crates,4,9x9,63,0,9,49,100,100,17.7,7500,18000,21000,80-100%,yes
+1226,normal,"Mango Mousse Mesa","nuts 4",nuts,4,9x9,75,0,0,42,100,100,13.6,6000,20000,26000,80-100%,yes
+1227,normal,"Mango Mousse Mesa","crates",crates,4,9x9,61,0,6,20,100,100,6.4,1500,5000,7500,80-100%,yes
+1228,normal,"Mango Mousse Mesa","crates",crates,5,8x8,60,0,10,49,98,100,19.4,4700,11500,14000,80-100%,yes
+1229,normal,"Mango Mousse Mesa","crates",crates,5,9x9,63,0,7,32,100,100,11.8,2700,7500,10000,80-100%,yes
+1230,hard,"Mango Mousse Mesa","caramel + crates",caramel+crates,5,9x9,69,35,5,45,94,94,24.4,7500,17500,20000,55-100%,yes
+1231,relief,"Mango Mousse Mesa","collect 30 cupcake",collect,4,9x9,71,0,0,23,100,100,4.9,2900,9500,13500,80-100%,yes
+1232,normal,"Mango Mousse Mesa","collect 37 lollipop",collect,4,9x9,72,0,0,30,100,100,7.9,3200,11500,14500,80-100%,yes
+1233,normal,"Mango Mousse Mesa","caramel + crates + collect 30 chocolate",caramel+crates+collect,5,9x9,70,39,4,46,100,100,17.3,6000,15500,17500,80-100%,yes
+1234,normal,"Mango Mousse Mesa","collect 32 chocolate + collect 29 cupcake",collect,4,9x9,69,0,0,24,100,100,4.5,3800,12500,15500,80-100%,yes
+1235,normal,"Mango Mousse Mesa","caramel + crates",caramel+crates,4,9x9,72,43,2,29,100,100,8.1,5500,15000,18500,80-100%,yes
+1236,normal,"Mango Mousse Mesa","nuts 3 + caramel + collect 30 macaron",nuts+caramel+collect,4,8x8,64,38,0,43,100,100,10.8,10000,23000,27000,80-100%,yes
+1237,normal,"Mango Mousse Mesa","score 15500",score,4,9x9,61,0,0,32,100,100,6.9,15500,17500,19500,80-100%,yes
+1238,normal,"Mango Mousse Mesa","nuts 3 + caramel",nuts+caramel,4,9x9,68,26,0,47,100,100,18.0,7500,18000,22000,80-100%,yes
+1239,normal,"Mango Mousse Mesa","nuts 3 + crates + collect 26 chocolate",nuts+crates+collect,4,9x9,77,0,7,42,100,100,12.6,7500,19000,24000,80-100%,yes
+1240,hard,"Mango Mousse Mesa","crates + collect 31 lollipop",crates+collect,5,9x9,69,0,9,33,100,100,14.2,4800,11000,14000,55-100%,yes
+1241,relief,"Peach Melba Park","caramel",caramel,4,9x9,71,32,0,45,100,100,12.6,6500,21000,31000,80-100%,yes
+1242,normal,"Peach Melba Park","crates",crates,4,9x9,69,0,7,20,100,100,6.2,2100,6000,9000,80-100%,yes
+1243,normal,"Peach Melba Park","crates",crates,5,9x9,63,0,8,47,96,100,18.3,5000,11000,15000,80-100%,yes
+1244,normal,"Peach Melba Park","nuts 3 + collect 27 toffee",nuts+collect,4,8x9,66,0,0,35,100,100,10.5,5500,15000,20000,80-100%,yes
+1245,normal,"Peach Melba Park","score 15500",score,4,9x9,77,0,0,33,100,100,7.4,15500,18000,20000,80-100%,yes
+1246,normal,"Peach Melba Park","collect 29 cupcake + collect 31 macaron",collect,4,8x8,60,0,0,25,100,100,6.4,4400,11500,15000,80-100%,yes
+1247,normal,"Peach Melba Park","collect 32 toffee + collect 29 donut",collect,4,9x9,77,0,0,25,100,100,6.9,4200,11000,14000,80-100%,yes
+1248,normal,"Peach Melba Park","caramel",caramel,4,9x9,61,50,0,42,100,100,12.4,11000,26000,31000,80-100%,yes
+1249,normal,"Peach Melba Park","nuts 3 + crates",nuts+crates,4,8x9,63,0,7,35,100,100,9.6,7000,17500,23000,80-100%,yes
+1250,hard,"Peach Melba Park","nuts 3 + crates",nuts+crates,4,9x9,75,0,9,42,100,100,18.9,7500,19000,25000,55-100%,yes
+1251,relief,"Peach Melba Park","caramel",caramel,4,8x9,66,33,0,30,100,100,8.1,4400,12000,19000,80-100%,yes
+1252,normal,"Peach Melba Park","score 15500 + collect 29 donut",score+collect,4,8x9,66,0,0,32,100,100,7.1,15500,17500,20000,80-100%,yes
+1253,normal,"Peach Melba Park","caramel + crates + collect 29 donut",caramel+crates+collect,4,8x8,60,36,5,46,100,100,14.9,6000,16500,21000,80-100%,yes
+1254,normal,"Peach Melba Park","collect 39 cupcake",collect,4,9x9,63,0,0,32,100,100,9.1,4000,12500,15500,80-100%,yes
+1255,normal,"Peach Melba Park","nuts 3 + crates + collect 29 donut",nuts+crates+collect,4,9x9,55,0,6,38,100,100,12.4,4400,18500,22000,80-100%,yes
+1256,normal,"Peach Melba Park","crates + collect 26 toffee",crates+collect,4,9x9,69,0,7,28,100,100,7.7,3000,8500,10000,80-100%,yes
+1257,normal,"Peach Melba Park","nuts 3 + crates + collect 30 chocolate",nuts+crates+collect,4,9x9,57,0,9,48,96,100,16.4,8000,21000,25000,80-100%,yes
+1258,normal,"Peach Melba Park","caramel",caramel,4,8x9,47,21,0,30,100,100,8.3,3600,10500,12500,80-100%,yes
+1259,normal,"Peach Melba Park","collect 40 donut",collect,5,9x9,64,0,0,50,100,100,19.2,4900,12000,14500,80-100%,yes
+1260,hard,"Peach Melba Park","crates + collect 31 donut",crates+collect,5,9x9,75,0,10,39,100,100,19.4,4600,10500,12000,55-100%,yes
+1261,relief,"Lime Pie Lagoon","nuts 3",nuts,4,9x9,57,0,0,42,100,100,10.0,6000,17000,21000,80-100%,yes
+1262,normal,"Lime Pie Lagoon","nuts 3 + caramel",nuts+caramel,4,9x9,61,59,0,40,100,100,12.9,9000,23000,29000,80-100%,yes
+1263,normal,"Lime Pie Lagoon","collect 31 macaron + collect 34 donut",collect,4,9x9,73,0,0,25,100,100,4.7,4800,12000,15500,80-100%,yes
+1264,normal,"Lime Pie Lagoon","caramel",caramel,4,9x9,58,34,0,53,100,100,16.4,9000,30000,39000,80-100%,yes
+1265,normal,"Lime Pie Lagoon","crates",crates,4,8x9,56,0,7,24,100,100,8.1,2300,9500,14000,80-100%,yes
+1266,normal,"Lime Pie Lagoon","caramel",caramel,4,8x9,66,33,0,41,100,100,10.2,6000,21000,30000,80-100%,yes
+1267,normal,"Lime Pie Lagoon","nuts 3 + crates",nuts+crates,4,9x9,71,0,5,43,100,100,10.5,6500,16000,19000,80-100%,yes
+1268,normal,"Lime Pie Lagoon","caramel + crates + collect 28 lollipop",caramel+crates+collect,4,8x9,66,33,3,30,100,100,8.2,5000,17000,22000,80-100%,yes
+1269,normal,"Lime Pie Lagoon","caramel + collect 30 cupcake",caramel+collect,4,9x9,69,39,0,50,100,100,16.2,6500,17500,21000,80-100%,yes
+1270,hard,"Lime Pie Lagoon","crates + collect 29 cupcake",crates+collect,5,9x9,61,0,9,34,100,100,16.3,4000,9500,13500,55-100%,yes
+1271,relief,"Lime Pie Lagoon","crates",crates,4,9x9,63,0,6,30,100,100,8.1,3500,8500,13500,80-100%,yes
+1272,normal,"Lime Pie Lagoon","caramel",caramel,4,9x9,67,67,0,54,100,100,12.9,13500,38000,45000,80-100%,yes
+1273,normal,"Lime Pie Lagoon","crates",crates,4,8x9,66,0,7,24,100,100,7.3,2300,12000,17500,80-100%,yes
+1274,normal,"Lime Pie Lagoon","crates + collect 26 chocolate",crates+collect,4,8x9,56,0,8,24,100,100,6.4,3600,9000,11000,80-100%,yes
+1275,normal,"Lime Pie Lagoon","caramel + crates",caramel+crates,4,8x9,72,60,2,38,100,100,9.9,11500,31000,35000,80-100%,yes
+1276,normal,"Lime Pie Lagoon","crates",crates,5,8x8,64,0,13,25,100,100,8.3,1900,5500,8500,80-100%,yes
+1277,normal,"Lime Pie Lagoon","nuts 4",nuts,4,9x9,55,0,0,34,100,100,12.1,6000,16500,22000,80-100%,yes
+1278,normal,"Lime Pie Lagoon","crates",crates,4,9x9,60,0,10,22,100,100,6.6,1700,4900,6500,80-100%,yes
+1279,normal,"Lime Pie Lagoon","nuts 3 + crates + collect 29 toffee",nuts+crates+collect,4,9x9,77,0,9,40,100,100,11.2,9000,23000,33000,80-100%,yes
+1280,hard,"Lime Pie Lagoon","caramel + collect 31 macaron",caramel+collect,5,9x9,81,81,0,48,100,100,22.6,14500,27000,32000,55-100%,yes
+1281,relief,"Orange Glaze Oasis","score 10000",score,4,9x9,73,0,0,28,100,100,5.8,10000,12500,16500,80-100%,yes
+1282,normal,"Orange Glaze Oasis","crates",crates,4,9x9,71,0,6,22,100,100,5.9,1500,5000,7000,80-100%,yes
+1283,normal,"Orange Glaze Oasis","nuts 3 + collect 30 donut",nuts+collect,4,9x9,72,0,0,41,100,100,13.2,4400,15500,21000,80-100%,yes
+1284,normal,"Orange Glaze Oasis","score 15500 + collect 26 chocolate",score+collect,4,9x9,69,0,0,28,100,100,5.2,15500,18000,19000,80-100%,yes
+1285,normal,"Orange Glaze Oasis","nuts 4",nuts,4,9x9,77,0,0,38,100,100,10.4,7000,23000,32000,80-100%,yes
+1286,normal,"Orange Glaze Oasis","crates",crates,4,9x9,62,0,7,21,100,100,7.0,2600,7500,10000,80-100%,yes
+1287,normal,"Orange Glaze Oasis","nuts 4",nuts,4,9x9,76,0,0,37,100,100,10.5,7000,17000,24000,80-100%,yes
+1288,normal,"Orange Glaze Oasis","crates + collect 28 macaron",crates+collect,4,9x9,75,0,9,36,100,100,11.3,5500,15500,26000,80-100%,yes
+1289,normal,"Orange Glaze Oasis","collect 30 chocolate + collect 31 macaron",collect,4,8x9,54,0,0,29,100,100,6.5,4400,11000,13500,80-100%,yes
+1290,hard,"Orange Glaze Oasis","nuts 3 + caramel + crates",nuts+caramel+crates,4,9x9,75,34,4,36,100,100,12.4,10000,22000,31000,55-100%,yes
+1291,relief,"Orange Glaze Oasis","score 10000",score,4,8x8,58,0,0,38,100,100,8.1,10000,13000,14500,80-100%,yes
+1292,normal,"Orange Glaze Oasis","caramel + crates + collect 30 toffee",caramel+crates+collect,4,9x9,69,39,2,30,100,100,7.9,6500,17000,24000,80-100%,yes
+1293,normal,"Orange Glaze Oasis","nuts 3 + crates",nuts+crates,4,9x9,67,0,7,55,100,100,15.5,9000,27000,34000,80-100%,yes
+1294,normal,"Orange Glaze Oasis","nuts 3 + caramel",nuts+caramel,4,9x9,63,31,0,47,100,100,14.1,8000,24000,28000,80-100%,yes
+1295,normal,"Orange Glaze Oasis","score 15500 + collect 30 macaron",score+collect,5,9x9,65,0,0,48,100,100,17.4,15500,18000,21000,80-100%,yes
+1296,normal,"Orange Glaze Oasis","score 15500",score,4,8x8,52,0,0,33,100,100,7.2,15500,17500,20000,80-100%,yes
+1297,normal,"Orange Glaze Oasis","caramel + crates",caramel+crates,4,9x9,63,33,6,48,100,100,13.9,11000,28000,35000,80-100%,yes
+1298,normal,"Orange Glaze Oasis","collect 34 chocolate + collect 33 lollipop",collect,4,9x9,63,0,0,27,100,100,5.8,3800,11500,18000,80-100%,yes
+1299,normal,"Orange Glaze Oasis","collect 34 donut + collect 29 lollipop",collect,4,9x9,72,0,0,30,100,100,7.8,4400,11500,14500,80-100%,yes
+1300,hard,"Orange Glaze Oasis","nuts 3 + caramel + crates",nuts+caramel+crates,5,9x9,69,24,4,53,96,96,28.9,9000,21000,23000,55-100%,yes
+1301,relief,"Plum Cake Place","caramel",caramel,4,8x9,62,46,0,33,100,100,9.2,6000,16000,18500,80-100%,yes
+1302,normal,"Plum Cake Place","crates",crates,4,9x9,75,0,8,28,100,100,9.6,4100,15500,20000,80-100%,yes
+1303,normal,"Plum Cake Place","nuts 4",nuts,4,9x9,73,0,0,40,100,100,9.1,8500,25000,35000,80-100%,yes
+1304,normal,"Plum Cake Place","crates + collect 30 macaron",crates+collect,5,9x9,65,0,8,42,98,96,20.0,4400,10500,13500,80-100%,yes
+1305,normal,"Plum Cake Place","collect 30 chocolate + collect 34 donut",collect,4,8x9,66,0,0,26,100,100,5.2,2800,13000,15500,80-100%,yes
+1306,normal,"Plum Cake Place","caramel",caramel,4,8x8,56,36,0,51,100,100,16.0,7500,17500,21000,80-100%,yes
+1307,normal,"Plum Cake Place","nuts 4",nuts,4,9x9,57,0,0,42,100,100,10.7,6500,19000,24000,80-100%,yes
+1308,normal,"Plum Cake Place","caramel + crates + collect 27 lollipop",caramel+crates+collect,4,9x9,61,35,4,33,100,100,8.7,6500,18500,25000,80-100%,yes
+1309,normal,"Plum Cake Place","crates",crates,5,9x9,65,0,7,23,100,100,7.8,1600,5000,7000,80-100%,yes
+1310,hard,"Plum Cake Place","caramel + crates + collect 31 lollipop",caramel+crates+collect,5,9x9,57,33,5,53,100,98,24.9,10500,22000,24000,55-100%,yes
+1311,relief,"Plum Cake Place","nuts 3",nuts,4,9x9,77,0,0,38,100,100,8.0,6500,23000,32000,80-100%,yes
+1312,normal,"Plum Cake Place","nuts 3 + caramel + collect 30 toffee",nuts+caramel+collect,4,9x9,77,40,0,43,100,100,13.5,10000,24000,31000,80-100%,yes
+1313,normal,"Plum Cake Place","nuts 3 + crates + collect 29 macaron",nuts+crates+collect,4,9x9,64,0,7,50,100,100,14.7,8000,19000,25000,80-100%,yes
+1314,normal,"Plum Cake Place","nuts 3 + caramel + collect 30 donut",nuts+caramel+collect,4,8x8,60,13,0,50,100,100,18.3,6500,16000,20000,80-100%,yes
+1315,normal,"Plum Cake Place","collect 32 macaron + collect 32 toffee",collect,4,8x8,60,0,0,28,100,100,6.8,4000,13000,15500,80-100%,yes
+1316,normal,"Plum Cake Place","nuts 3 + crates",nuts+crates,4,8x8,60,0,9,34,100,100,10.4,6000,15000,23000,80-100%,yes
+1317,normal,"Plum Cake Place","nuts 4",nuts,4,9x9,57,0,0,45,100,100,10.8,7000,21000,25000,80-100%,yes
+1318,normal,"Plum Cake Place","collect 31 toffee + collect 33 chocolate",collect,5,9x9,75,0,0,41,100,100,16.2,4500,10500,13000,80-100%,yes
+1319,normal,"Plum Cake Place","score 15500 + collect 29 macaron",score+collect,4,9x9,77,0,0,28,100,100,5.5,15500,18500,24000,80-100%,yes
+1320,hard,"Plum Cake Place","nuts 3 + caramel",nuts+caramel,4,9x9,71,54,0,35,100,100,13.4,12000,29000,35000,55-100%,yes
+1321,relief,"Fig Roll Farm","crates",crates,4,8x8,52,0,6,20,100,100,5.1,1600,5000,8500,80-100%,yes
+1322,normal,"Fig Roll Farm","collect 34 cupcake + collect 34 toffee",collect,5,9x9,57,0,0,44,100,100,16.1,4200,14000,15500,80-100%,yes
+1323,normal,"Fig Roll Farm","nuts 3 + collect 26 lollipop",nuts+collect,4,8x8,60,0,0,36,100,100,10.6,6000,16500,23000,80-100%,yes
+1324,normal,"Fig Roll Farm","caramel + crates + collect 28 chocolate",caramel+crates+collect,4,9x9,53,27,4,34,100,100,10.5,5500,14500,19500,80-100%,yes
+1325,normal,"Fig Roll Farm","nuts 4",nuts,4,9x9,64,0,0,55,100,100,14.7,8500,21000,26000,80-100%,yes
+1326,normal,"Fig Roll Farm","nuts 3 + crates",nuts+crates,5,8x8,50,0,6,53,100,100,22.4,6500,14000,17500,80-100%,yes
+1327,normal,"Fig Roll Farm","crates",crates,4,9x9,67,0,9,36,100,100,10.8,4800,17500,24000,80-100%,yes
+1328,normal,"Fig Roll Farm","score 15500",score,4,9x9,77,0,0,33,100,100,7.2,15500,18500,21000,80-100%,yes
+1329,normal,"Fig Roll Farm","collect 29 chocolate + collect 34 cupcake",collect,4,9x9,66,0,0,34,100,100,10.0,4200,10000,11500,80-100%,yes
+1330,hard,"Fig Roll Farm","caramel + crates",caramel+crates,4,9x9,63,45,1,27,100,100,9.7,5500,15000,19000,55-100%,yes
+1331,relief,"Fig Roll Farm","collect 21 donut + collect 26 macaron",collect,4,9x9,67,0,0,26,100,100,6.4,2400,8500,12000,80-100%,yes
+1332,normal,"Fig Roll Farm","caramel + crates + collect 26 chocolate",caramel+crates+collect,4,9x9,63,22,9,38,100,100,11.4,6500,15000,19500,80-100%,yes
+1333,normal,"Fig Roll Farm","crates",crates,4,9x9,77,0,7,21,100,100,6.9,1500,5500,9500,80-100%,yes
+1334,normal,"Fig Roll Farm","crates",crates,5,8x9,66,0,8,35,100,100,14.7,3400,9000,12000,80-100%,yes
+1335,normal,"Fig Roll Farm","nuts 3 + caramel + collect 30 toffee",nuts+caramel+collect,4,9x9,67,39,0,47,100,100,11.3,9000,25000,32000,80-100%,yes
+1336,normal,"Fig Roll Farm","score 15500",score,4,9x9,71,0,0,36,100,100,8.1,15500,18000,21000,80-100%,yes
+1337,normal,"Fig Roll Farm","nuts 3 + caramel + collect 30 toffee",nuts+caramel+collect,4,9x9,75,73,0,44,100,100,14.2,13000,32000,39000,80-100%,yes
+1338,normal,"Fig Roll Farm","crates",crates,5,9x9,63,0,9,40,96,98,19.7,4000,12000,16000,80-100%,yes
+1339,normal,"Fig Roll Farm","collect 37 lollipop",collect,4,8x8,60,0,0,25,100,100,5.9,4400,12500,16500,80-100%,yes
+1340,hard,"Fig Roll Farm","crates + collect 29 macaron",crates+collect,5,9x9,71,0,9,46,96,90,29.1,3800,10500,12000,55-100%,yes
+1341,relief,"Pistachio Point","score 10000",score,4,9x9,67,0,0,27,100,100,6.5,10000,12000,13500,80-100%,yes
+1342,normal,"Pistachio Point","crates",crates,4,9x9,77,0,7,22,100,100,5.5,2500,10000,15000,80-100%,yes
+1343,normal,"Pistachio Point","score 15500 + collect 29 macaron",score+collect,4,9x9,75,0,0,28,100,100,6.0,15500,18500,23000,80-100%,yes
+1344,normal,"Pistachio Point","caramel + collect 27 macaron",caramel+collect,4,9x9,73,73,0,36,100,100,9.0,9500,25000,31000,80-100%,yes
+1345,normal,"Pistachio Point","collect 41 chocolate",collect,4,9x9,81,0,0,24,100,100,5.1,5500,14000,19000,80-100%,yes
+1346,normal,"Pistachio Point","collect 38 lollipop",collect,4,9x9,75,0,0,28,100,100,7.5,3600,12500,16500,80-100%,yes
+1347,normal,"Pistachio Point","crates + collect 26 lollipop",crates+collect,5,9x9,77,0,6,29,100,100,9.3,2800,9500,12500,80-100%,yes
+1348,normal,"Pistachio Point","collect 29 chocolate + collect 34 macaron",collect,5,8x9,56,0,0,38,100,100,15.6,4900,11500,14000,80-100%,yes
+1349,normal,"Pistachio Point","caramel",caramel,4,9x9,58,41,0,38,100,100,10.0,8000,21000,25000,80-100%,yes
+1350,hard,"Pistachio Point","crates + collect 31 macaron",crates+collect,5,9x9,55,0,7,38,100,100,19.1,4100,10500,12500,55-100%,yes
+1351,relief,"Pistachio Point","nuts 3",nuts,4,9x9,77,0,0,37,100,100,8.1,5000,18500,29000,80-100%,yes
+1352,normal,"Pistachio Point","caramel + collect 26 macaron",caramel+collect,4,9x9,71,71,0,34,100,100,9.0,9000,27000,31000,80-100%,yes
+1353,normal,"Pistachio Point","collect 40 cupcake",collect,5,9x9,77,0,0,43,100,100,17.0,5500,12500,14000,80-100%,yes
+1354,normal,"Pistachio Point","collect 36 donut",collect,4,8x8,52,0,0,28,100,100,6.7,4400,12000,15500,80-100%,yes
+1355,normal,"Pistachio Point","crates + collect 26 lollipop",crates+collect,4,9x9,69,0,8,33,100,100,9.7,4600,17000,21000,80-100%,yes
+1356,normal,"Pistachio Point","collect 32 lollipop + collect 33 macaron",collect,4,9x9,71,0,0,29,100,100,7.4,4400,11500,17000,80-100%,yes
+1357,normal,"Pistachio Point","crates",crates,5,9x9,69,0,6,44,100,100,17.9,5000,13500,16500,80-100%,yes
+1358,normal,"Pistachio Point","nuts 3 + collect 27 macaron",nuts+collect,4,9x9,69,0,0,49,100,100,14.9,8500,20000,24000,80-100%,yes
+1359,normal,"Pistachio Point","nuts 3 + caramel + collect 30 cupcake",nuts+caramel+collect,4,8x8,62,38,0,40,100,100,11.6,8000,21000,29000,80-100%,yes
+1360,hard,"Pistachio Point","caramel + collect 29 macaron",caramel+collect,4,9x9,73,41,0,41,100,100,13.7,11000,28000,33000,55-100%,yes
+1361,relief,"Hazelnut Heights","crates",crates,4,9x9,72,0,5,21,100,100,3.8,1400,3700,7500,80-100%,yes
+1362,normal,"Hazelnut Heights","caramel + collect 30 donut",caramel+collect,4,9x9,73,73,0,45,100,100,12.1,9000,22000,28000,80-100%,yes
+1363,normal,"Hazelnut Heights","caramel",caramel,4,9x9,75,41,0,53,100,100,14.9,9500,25000,32000,80-100%,yes
+1364,normal,"Hazelnut Heights","nuts 3 + crates + collect 27 donut",nuts+crates+collect,4,8x9,54,0,6,42,100,100,13.9,6000,21000,23000,80-100%,yes
+1365,normal,"Hazelnut Heights","crates",crates,5,8x8,60,0,7,26,98,100,9.8,1900,4400,6000,80-100%,yes
+1366,normal,"Hazelnut Heights","nuts 3 + collect 30 donut",nuts+collect,4,9x9,75,0,0,38,100,100,9.9,6500,25000,31000,80-100%,yes
+1367,normal,"Hazelnut Heights","caramel",caramel,4,9x9,77,77,0,38,100,100,7.9,12000,27000,35000,80-100%,yes
+1368,normal,"Hazelnut Heights","nuts 3 + crates",nuts+crates,4,9x9,57,0,8,40,100,100,11.6,6000,16000,24000,80-100%,yes
+1369,normal,"Hazelnut Heights","crates",crates,4,9x9,71,0,9,23,100,100,7.7,2500,10500,18000,80-100%,yes
+1370,hard,"Hazelnut Heights","caramel + collect 28 chocolate",caramel+collect,4,9x9,55,51,0,37,100,100,14.1,10000,22000,24000,55-100%,yes
+1371,relief,"Hazelnut Heights","collect 31 macaron",collect,4,9x9,71,0,0,26,100,100,6.9,3200,9500,12000,80-100%,yes
+1372,normal,"Hazelnut Heights","caramel + crates",caramel+crates,4,9x9,65,33,5,32,100,100,8.1,8500,19500,26000,80-100%,yes
+1373,normal,"Hazelnut Heights","caramel",caramel,4,8x8,48,48,0,40,100,100,11.9,7000,17500,21000,80-100%,yes
+1374,normal,"Hazelnut Heights","nuts 3 + crates + collect 26 cupcake",nuts+crates+collect,4,9x9,69,0,11,40,100,100,10.8,8500,22000,29000,80-100%,yes
+1375,normal,"Hazelnut Heights","crates + collect 28 chocolate",crates+collect,4,9x9,73,0,9,39,100,100,13.7,6000,17500,23000,80-100%,yes
+1376,normal,"Hazelnut Heights","nuts 4",nuts,4,9x9,67,0,0,45,100,100,11.6,8000,22000,33000,80-100%,yes
+1377,normal,"Hazelnut Heights","caramel",caramel,4,9x9,69,69,0,43,100,100,12.8,12500,29000,36000,80-100%,yes
+1378,normal,"Hazelnut Heights","caramel + crates",caramel+crates,5,9x9,76,56,2,55,100,98,26.9,10500,23000,27000,80-100%,yes
+1379,normal,"Hazelnut Heights","crates + collect 29 donut",crates+collect,5,9x9,69,0,10,43,98,98,19.3,5000,11500,13500,80-100%,yes
+1380,hard,"Hazelnut Heights","nuts 3 + caramel + crates",nuts+caramel+crates,4,8x9,66,40,4,44,100,100,14.6,8500,24000,33000,55-100%,yes
+1381,relief,"Almond Alley","collect 21 lollipop + collect 23 donut",collect,4,9x9,75,0,0,25,100,100,5.6,2700,8000,12000,80-100%,yes
+1382,normal,"Almond Alley","nuts 3 + crates + collect 30 cupcake",nuts+crates+collect,4,9x9,77,0,13,38,100,100,11.6,8500,23000,35000,80-100%,yes
+1383,normal,"Almond Alley","caramel + crates + collect 27 chocolate",caramel+crates+collect,4,9x9,67,38,6,48,100,100,18.6,7500,16000,19500,80-100%,yes
+1384,normal,"Almond Alley","nuts 4",nuts,4,9x9,72,0,0,35,100,100,9.2,5500,22000,26000,80-100%,yes
+1385,normal,"Almond Alley","crates",crates,5,8x9,66,0,8,28,98,100,11.0,2700,7500,11000,80-100%,yes
+1386,normal,"Almond Alley","nuts 3 + crates + collect 27 chocolate",nuts+crates+collect,4,9x9,73,0,10,48,98,100,13.6,11500,30000,41000,80-100%,yes
+1387,normal,"Almond Alley","crates",crates,4,9x9,69,0,7,27,100,100,6.5,3400,11500,17000,80-100%,yes
+1388,normal,"Almond Alley","score 15500 + collect 30 chocolate",score+collect,4,9x9,65,0,0,40,100,100,9.8,15500,18500,21000,80-100%,yes
+1389,normal,"Almond Alley","score 15500",score,4,9x9,63,0,0,32,100,100,6.8,15500,18000,20000,80-100%,yes
+1390,hard,"Almond Alley","crates + collect 29 lollipop",crates+collect,5,8x8,52,0,6,33,100,100,14.8,3800,10500,13000,55-100%,yes
+1391,relief,"Almond Alley","caramel",caramel,4,9x9,72,33,0,34,100,100,9.9,4400,10500,14000,80-100%,yes
+1392,normal,"Almond Alley","caramel + collect 28 toffee",caramel+collect,4,9x9,70,36,0,49,100,100,15.8,6500,15500,19000,80-100%,yes
+1393,normal,"Almond Alley","nuts 3 + caramel",nuts+caramel,4,9x9,61,30,0,44,100,100,12.5,7500,22000,31000,80-100%,yes
+1394,normal,"Almond Alley","nuts 3 + collect 30 chocolate",nuts+collect,4,9x9,57,0,0,41,100,100,11.3,6000,16000,21000,80-100%,yes
+1395,normal,"Almond Alley","score 15500",score,4,9x9,67,0,0,26,100,100,5.3,15500,17500,20000,80-100%,yes
+1396,normal,"Almond Alley","score 15500 + collect 27 macaron",score+collect,4,9x9,64,0,0,38,100,100,10.3,15500,18000,20000,80-100%,yes
+1397,normal,"Almond Alley","caramel",caramel,4,9x9,63,29,0,42,100,100,14.8,5500,13500,17000,80-100%,yes
+1398,normal,"Almond Alley","caramel",caramel,4,9x9,68,38,0,48,100,100,18.5,9000,20000,24000,80-100%,yes
+1399,normal,"Almond Alley","nuts 3 + crates",nuts+crates,4,9x9,73,0,6,39,100,100,13.1,6000,16500,23000,80-100%,yes
+1400,hard,"Almond Alley","nuts 3 + crates",nuts+crates,5,9x9,77,0,9,50,98,92,28.7,7500,21000,24000,55-100%,yes
+1401,relief,"Walnut Woods","caramel",caramel,4,9x9,73,31,0,21,98,98,7.8,5000,27000,50000,80-100%,yes
+1402,normal,"Walnut Woods","caramel + collect 27 lollipop",caramel+collect,5,9x9,81,81,0,54,100,100,18.3,9500,24000,29000,80-100%,yes
+1403,normal,"Walnut Woods","nuts 3 + caramel",nuts+caramel,4,9x9,61,59,0,40,100,100,12.3,10000,23000,28000,80-100%,yes
+1404,normal,"Walnut Woods","collect 31 toffee + collect 34 lollipop",collect,4,8x9,56,0,0,28,100,100,6.6,5000,12500,16000,80-100%,yes
+1405,normal,"Walnut Woods","collect 34 donut + collect 29 cupcake",collect,4,9x9,77,0,0,22,100,100,4.8,4900,14000,19000,80-100%,yes
+1406,normal,"Walnut Woods","nuts 3 + collect 27 macaron",nuts+collect,4,9x9,57,0,0,38,100,100,11.2,6000,18500,25000,80-100%,yes
+1407,normal,"Walnut Woods","collect 32 donut + collect 30 macaron",collect,4,8x9,47,0,0,31,100,100,7.3,4400,11500,14500,80-100%,yes
+1408,normal,"Walnut Woods","nuts 4",nuts,4,9x9,77,0,0,38,100,100,10.6,8500,27000,35000,80-100%,yes
+1409,normal,"Walnut Woods","crates",crates,5,9x9,63,0,6,43,98,100,17.3,5000,12000,15500,80-100%,yes
+1410,hard,"Walnut Woods","caramel + collect 29 donut",caramel+collect,5,9x9,75,75,0,47,100,98,24.7,11000,27000,30000,55-100%,yes
+1411,relief,"Walnut Woods","nuts 3",nuts,4,9x9,69,0,0,47,100,100,8.2,7500,21000,26000,80-100%,yes
+1412,normal,"Walnut Woods","score 15500 + collect 27 donut",score+collect,4,9x9,73,0,0,27,100,100,6.2,15500,18500,20000,80-100%,yes
+1413,normal,"Walnut Woods","collect 34 chocolate + collect 32 lollipop",collect,4,9x9,77,0,0,24,100,100,4.8,4800,13500,20000,80-100%,yes
+1414,normal,"Walnut Woods","caramel + crates",caramel+crates,4,9x9,75,42,3,39,100,100,11.9,8500,26000,36000,80-100%,yes
+1415,normal,"Walnut Woods","caramel + crates + collect 27 macaron",caramel+crates+collect,5,8x9,66,33,6,51,100,100,20.8,7500,18000,19500,80-100%,yes
+1416,normal,"Walnut Woods","crates",crates,5,9x9,73,0,9,30,100,98,11.4,2600,9500,12000,80-100%,yes
+1417,normal,"Walnut Woods","caramel + crates + collect 27 toffee",caramel+crates+collect,4,8x9,66,42,2,31,100,100,7.6,7000,18000,27000,80-100%,yes
+1418,normal,"Walnut Woods","score 15500 + collect 28 lollipop",score+collect,4,9x9,73,0,0,27,100,100,5.8,15500,18000,26000,80-100%,yes
+1419,normal,"Walnut Woods","score 15500",score,4,8x8,54,0,0,51,100,100,14.7,15500,18500,20000,80-100%,yes
+1420,hard,"Walnut Woods","caramel + collect 32 toffee",caramel+collect,5,9x9,77,77,0,45,98,100,23.7,12500,26000,29000,55-100%,yes
+1421,relief,"Pecan Pie Prairie","collect 21 toffee + collect 24 lollipop",collect,4,9x9,77,0,0,21,100,100,3.8,2200,8500,13500,80-100%,yes
+1422,normal,"Pecan Pie Prairie","nuts 3 + collect 30 cupcake",nuts+collect,4,8x9,56,0,0,32,100,100,9.6,4100,13000,15500,80-100%,yes
+1423,normal,"Pecan Pie Prairie","nuts 3 + crates",nuts+crates,4,9x9,63,0,6,39,100,100,10.6,6500,19500,28000,80-100%,yes
+1424,normal,"Pecan Pie Prairie","crates",crates,5,8x9,47,0,7,23,100,100,7.2,1500,3800,5500,80-100%,yes
+1425,normal,"Pecan Pie Prairie","crates",crates,4,9x9,69,0,6,20,100,100,6.2,1300,6500,13000,80-100%,yes
+1426,normal,"Pecan Pie Prairie","crates",crates,4,9x9,65,0,12,22,100,100,6.7,3000,10000,14000,80-100%,yes
+1427,normal,"Pecan Pie Prairie","caramel + collect 27 cupcake",caramel+collect,4,9x9,57,29,0,34,100,100,9.2,5500,15500,19500,80-100%,yes
+1428,normal,"Pecan Pie Prairie","collect 36 cupcake",collect,4,8x9,66,0,0,25,100,100,5.8,3900,12500,16000,80-100%,yes
+1429,normal,"Pecan Pie Prairie","caramel + collect 28 chocolate",caramel+collect,4,9x9,73,73,0,33,100,100,8.4,9000,22000,34000,80-100%,yes
+1430,hard,"Pecan Pie Prairie","nuts 3 + caramel",nuts+caramel,4,8x9,56,29,0,33,100,100,11.9,9000,19000,22000,55-100%,yes
+1431,relief,"Pecan Pie Prairie","score 10000",score,4,9x9,72,0,0,36,100,100,7.9,10000,13000,14500,80-100%,yes
+1432,normal,"Pecan Pie Prairie","crates",crates,4,9x9,64,0,5,23,100,100,6.8,2000,6000,11500,80-100%,yes
+1433,normal,"Pecan Pie Prairie","nuts 3 + crates",nuts+crates,4,9x9,71,0,10,55,100,100,17.2,10500,24000,32000,80-100%,yes
+1434,normal,"Pecan Pie Prairie","score 15500 + collect 29 donut",score+collect,5,9x9,55,0,0,53,100,100,21.2,15500,17500,20000,80-100%,yes
+1435,normal,"Pecan Pie Prairie","score 15500",score,4,9x9,77,0,0,28,100,100,4.8,15500,18500,22000,80-100%,yes
+1436,normal,"Pecan Pie Prairie","nuts 3 + collect 29 lollipop",nuts+collect,4,9x9,65,0,0,47,100,100,13.0,7500,22000,34000,80-100%,yes
+1437,normal,"Pecan Pie Prairie","collect 31 lollipop + collect 32 cupcake",collect,5,9x9,71,0,0,37,100,100,14.2,4400,12000,16000,80-100%,yes
+1438,normal,"Pecan Pie Prairie","crates + collect 27 macaron",crates+collect,4,9x9,75,0,8,23,100,100,5.9,2900,10500,15500,80-100%,yes
+1439,normal,"Pecan Pie Prairie","nuts 3 + crates + collect 26 chocolate",nuts+crates+collect,4,9x9,76,0,11,40,100,100,12.9,7000,21000,28000,80-100%,yes
+1440,hard,"Pecan Pie Prairie","caramel + crates",caramel+crates,5,9x9,63,51,3,49,94,96,26.3,10000,21000,23000,55-100%,yes
+1441,relief,"Chestnut Chalet","score 10000",score,4,9x9,65,0,0,24,100,100,4.4,10000,12500,15000,80-100%,yes
+1442,normal,"Chestnut Chalet","score 15500 + collect 28 donut",score+collect,4,9x9,69,0,0,31,100,100,8.2,15500,17500,20000,80-100%,yes
+1443,normal,"Chestnut Chalet","score 15500",score,4,9x9,77,0,0,26,100,100,5.1,15500,18000,21000,80-100%,yes
+1444,normal,"Chestnut Chalet","collect 32 chocolate + collect 32 macaron",collect,4,9x9,63,0,0,26,100,100,5.6,4500,12500,15000,80-100%,yes
+1445,normal,"Chestnut Chalet","score 15500",score,4,9x9,60,0,0,41,100,100,10.5,15500,18500,20000,80-100%,yes
+1446,normal,"Chestnut Chalet","crates + collect 29 macaron",crates+collect,5,9x9,69,0,7,33,100,100,10.9,3900,11000,16000,80-100%,yes
+1447,normal,"Chestnut Chalet","nuts 3 + crates + collect 26 toffee",nuts+crates+collect,4,9x9,77,0,8,42,100,100,14.0,7000,18500,23000,80-100%,yes
+1448,normal,"Chestnut Chalet","crates",crates,5,8x8,60,0,10,33,100,98,11.5,3800,8500,11500,80-100%,yes
+1449,normal,"Chestnut Chalet","nuts 3 + collect 30 toffee",nuts+collect,4,9x9,73,0,0,33,100,100,9.7,5000,18000,25000,80-100%,yes
+1450,hard,"Chestnut Chalet","caramel + crates",caramel+crates,4,9x9,73,32,4,35,96,100,13.2,5500,18500,22000,55-100%,yes
+1451,relief,"Chestnut Chalet","nuts 3",nuts,4,8x8,52,0,0,36,100,100,9.8,5500,14000,18500,80-100%,yes
+1452,normal,"Chestnut Chalet","collect 33 macaron + collect 33 donut",collect,4,9x9,72,0,0,30,100,100,7.7,4200,11000,14500,80-100%,yes
+1453,normal,"Chestnut Chalet","collect 37 macaron",collect,4,9x9,71,0,0,35,100,100,8.9,4200,11500,13500,80-100%,yes
+1454,normal,"Chestnut Chalet","crates + collect 29 toffee",crates+collect,4,9x9,63,0,9,27,100,100,7.6,3100,10000,13000,80-100%,yes
+1455,normal,"Chestnut Chalet","caramel + crates + collect 26 lollipop",caramel+crates+collect,4,9x9,72,39,4,36,100,100,12.2,5500,15500,21000,80-100%,yes
+1456,normal,"Chestnut Chalet","caramel",caramel,5,9x9,73,73,0,54,100,100,19.1,8500,22000,26000,80-100%,yes
+1457,normal,"Chestnut Chalet","nuts 3 + crates",nuts+crates,4,9x9,76,0,10,47,100,100,14.0,9500,27000,36000,80-100%,yes
+1458,normal,"Chestnut Chalet","caramel + crates + collect 30 chocolate",caramel+crates+collect,5,8x9,72,36,6,50,100,100,17.6,8500,18000,21000,80-100%,yes
+1459,normal,"Chestnut Chalet","caramel + collect 28 macaron",caramel+collect,4,9x9,75,43,0,34,100,100,10.6,7000,18500,27000,80-100%,yes
+1460,hard,"Chestnut Chalet","nuts 3 + crates",nuts+crates,4,9x9,71,0,7,40,100,100,18.9,8000,20000,23000,55-100%,yes
+1461,relief,"Sesame Shore","nuts 3",nuts,4,9x9,77,0,0,39,100,100,9.0,8000,26000,39000,80-100%,yes
+1462,normal,"Sesame Shore","crates + collect 28 lollipop",crates+collect,4,9x9,69,0,8,27,100,100,7.0,3600,11500,16000,80-100%,yes
+1463,normal,"Sesame Shore","collect 36 chocolate",collect,4,9x9,57,0,0,25,100,100,6.3,3900,11500,16000,80-100%,yes
+1464,normal,"Sesame Shore","caramel",caramel,4,8x9,56,34,0,26,100,100,6.2,3900,10500,14000,80-100%,yes
+1465,normal,"Sesame Shore","nuts 3 + collect 29 cupcake",nuts+collect,5,9x9,73,0,0,49,96,98,21.1,7000,16500,20000,80-100%,yes
+1466,normal,"Sesame Shore","caramel + crates + collect 28 chocolate",caramel+crates+collect,5,9x9,63,35,5,48,100,100,21.0,6500,16000,18000,80-100%,yes
+1467,normal,"Sesame Shore","nuts 4",nuts,4,9x9,73,0,0,35,100,100,10.1,8500,22000,32000,80-100%,yes
+1468,normal,"Sesame Shore","nuts 3 + caramel",nuts+caramel,4,8x9,66,42,0,36,100,100,10.6,7500,21000,27000,80-100%,yes
+1469,normal,"Sesame Shore","score 15500 + collect 26 macaron",score+collect,4,9x9,75,0,0,37,100,100,8.4,15500,18500,21000,80-100%,yes
+1470,hard,"Sesame Shore","crates + collect 28 toffee",crates+collect,5,9x9,63,0,8,40,100,100,20.6,5500,13000,14500,55-100%,yes
+1471,relief,"Sesame Shore","collect 21 macaron + collect 22 donut",collect,4,9x9,68,0,0,22,100,100,4.5,2500,8500,11000,80-100%,yes
+1472,normal,"Sesame Shore","caramel",caramel,4,9x9,75,75,0,45,100,100,10.4,16000,34000,42000,80-100%,yes
+1473,normal,"Sesame Shore","caramel + crates",caramel+crates,4,9x9,67,39,4,48,100,100,18.7,6000,15000,18000,80-100%,yes
+1474,normal,"Sesame Shore","crates + collect 28 lollipop",crates+collect,4,9x9,69,0,9,26,100,100,7.0,4700,14000,18500,80-100%,yes
+1475,normal,"Sesame Shore","nuts 3 + crates",nuts+crates,4,9x9,72,0,9,36,100,100,10.4,7000,21000,27000,80-100%,yes
+1476,normal,"Sesame Shore","crates",crates,4,8x9,66,0,8,28,100,100,8.8,4000,11500,15500,80-100%,yes
+1477,normal,"Sesame Shore","caramel + crates",caramel+crates,4,9x9,76,31,8,37,100,100,11.4,6000,19000,30000,80-100%,yes
+1478,normal,"Sesame Shore","score 15500",score,4,9x9,59,0,0,30,100,100,7.2,15500,18000,20000,80-100%,yes
+1479,normal,"Sesame Shore","collect 41 lollipop",collect,4,9x9,72,0,0,31,100,100,7.6,4300,11500,15000,80-100%,yes
+1480,hard,"Sesame Shore","nuts 3 + crates",nuts+crates,5,8x9,72,0,10,49,98,96,23.8,7000,17500,25000,55-100%,yes
+1481,relief,"Crepe Courtyard","collect 24 donut + collect 24 lollipop",collect,4,9x9,71,0,0,32,100,100,7.6,2500,9000,11000,80-100%,yes
+1482,normal,"Crepe Courtyard","caramel + crates + collect 28 toffee",caramel+crates+collect,4,8x9,64,33,4,36,100,100,10.9,6500,18500,24000,80-100%,yes
+1483,normal,"Crepe Courtyard","caramel + crates",caramel+crates,4,9x9,73,45,2,29,100,100,8.0,6500,19500,25000,80-100%,yes
+1484,normal,"Crepe Courtyard","nuts 3 + caramel",nuts+caramel,4,9x9,73,35,0,44,100,100,12.1,11000,28000,33000,80-100%,yes
+1485,normal,"Crepe Courtyard","nuts 3 + crates + collect 27 lollipop",nuts+crates+collect,4,9x9,63,0,8,40,100,100,11.4,7000,18000,28000,80-100%,yes
+1486,normal,"Crepe Courtyard","score 15500",score,4,8x8,60,0,0,30,100,100,6.0,15500,18000,21000,80-100%,yes
+1487,normal,"Crepe Courtyard","collect 29 cupcake + collect 34 chocolate",collect,5,8x8,64,0,0,37,100,100,13.8,5500,13500,15000,80-100%,yes
+1488,normal,"Crepe Courtyard","caramel",caramel,4,8x8,64,40,0,28,100,100,7.0,3900,13500,16000,80-100%,yes
+1489,normal,"Crepe Courtyard","score 15500 + collect 30 lollipop",score+collect,4,9x9,73,0,0,35,100,100,9.9,15500,18000,19500,80-100%,yes
+1490,hard,"Crepe Courtyard","nuts 3 + crates",nuts+crates,4,9x9,72,0,10,47,98,98,22.6,8500,20000,25000,55-100%,yes
+1491,relief,"Crepe Courtyard","score 10000",score,4,9x9,73,0,0,29,100,100,5.6,10000,12000,14000,80-100%,yes
+1492,normal,"Crepe Courtyard","nuts 3 + caramel",nuts+caramel,4,9x9,72,25,0,42,100,100,16.1,8000,22000,28000,80-100%,yes
+1493,normal,"Crepe Courtyard","nuts 3 + collect 30 chocolate",nuts+collect,4,9x9,65,0,0,37,100,100,10.1,6500,20000,26000,80-100%,yes
+1494,normal,"Crepe Courtyard","crates + collect 27 toffee",crates+collect,4,9x9,65,0,8,37,98,100,13.1,3900,9500,11000,80-100%,yes
+1495,normal,"Crepe Courtyard","collect 36 cupcake",collect,4,9x9,77,0,0,23,100,100,5.0,3900,12000,16500,80-100%,yes
+1496,normal,"Crepe Courtyard","collect 32 cupcake + collect 32 chocolate",collect,5,9x9,77,0,0,41,100,100,15.4,5000,13000,14000,80-100%,yes
+1497,normal,"Crepe Courtyard","collect 29 chocolate + collect 34 toffee",collect,5,9x9,69,0,0,39,100,100,13.1,4200,11000,13500,80-100%,yes
+1498,normal,"Crepe Courtyard","collect 40 donut",collect,5,9x9,73,0,0,37,100,100,11.9,4700,12500,15500,80-100%,yes
+1499,normal,"Crepe Courtyard","nuts 3 + collect 27 cupcake",nuts+collect,4,8x8,52,0,0,38,100,100,11.3,6000,15000,18000,80-100%,yes
+1500,hard,"Crepe Courtyard","caramel + collect 28 toffee",caramel+collect,5,9x9,57,33,0,47,96,98,23.9,6500,16500,18500,55-100%,yes
+1501,relief,"Croissant Crescent","caramel",caramel,4,9x9,61,31,0,36,96,90,18.6,4900,15500,20000,80-100%,yes
+1502,normal,"Croissant Crescent","nuts 3 + caramel",nuts+caramel,4,8x9,72,41,0,35,100,100,9.4,9000,22000,32000,80-100%,yes
+1503,normal,"Croissant Crescent","collect 33 donut + collect 31 cupcake",collect,4,8x8,60,0,0,34,100,100,8.7,4600,10500,13500,80-100%,yes
+1504,normal,"Croissant Crescent","caramel",caramel,5,9x9,57,12,0,44,100,100,15.9,4900,13000,15000,80-100%,yes
+1505,normal,"Croissant Crescent","nuts 3 + collect 27 donut",nuts+collect,4,8x8,64,0,0,34,100,100,10.6,6000,15000,21000,80-100%,yes
+1506,normal,"Croissant Crescent","caramel + crates + collect 29 toffee",caramel+crates+collect,5,8x9,66,42,2,41,100,100,16.2,6000,16500,21000,80-100%,yes
+1507,normal,"Croissant Crescent","nuts 3 + collect 28 donut",nuts+collect,4,9x9,75,0,0,44,100,100,12.5,7000,19000,25000,80-100%,yes
+1508,normal,"Croissant Crescent","caramel + crates",caramel+crates,5,8x8,50,34,2,41,100,100,15.2,5000,12000,13500,80-100%,yes
+1509,normal,"Croissant Crescent","score 15500 + collect 29 lollipop",score+collect,4,9x9,71,0,0,39,100,100,9.7,15500,18000,19500,80-100%,yes
+1510,hard,"Croissant Crescent","nuts 3 + caramel",nuts+caramel,5,9x9,77,41,0,55,98,96,30.0,10500,27000,33000,55-100%,yes
+1511,relief,"Croissant Crescent","nuts 3",nuts,4,9x9,72,0,0,48,100,100,14.4,7000,23000,27000,80-100%,yes
+1512,normal,"Croissant Crescent","crates + collect 27 lollipop",crates+collect,4,9x9,62,0,7,31,100,100,10.3,2800,10000,14000,80-100%,yes
+1513,normal,"Croissant Crescent","nuts 3 + crates + collect 27 macaron",nuts+crates+collect,4,9x9,55,0,9,51,100,100,15.5,8500,21000,26000,80-100%,yes
+1514,normal,"Croissant Crescent","caramel + crates + collect 28 chocolate",caramel+crates+collect,4,9x9,71,41,2,30,100,100,8.1,7000,18000,25000,80-100%,yes
+1515,normal,"Croissant Crescent","nuts 4",nuts,4,8x9,56,0,0,39,100,100,11.1,5500,18000,24000,80-100%,yes
+1516,normal,"Croissant Crescent","crates",crates,5,8x9,65,0,9,30,100,100,13.5,2700,7500,10500,80-100%,yes
+1517,normal,"Croissant Crescent","nuts 3 + collect 27 chocolate",nuts+collect,4,9x9,61,0,0,32,100,100,10.3,4700,14000,17000,80-100%,yes
+1518,normal,"Croissant Crescent","score 15500",score,5,9x9,75,0,0,55,100,100,22.8,15500,18000,21000,80-100%,yes
+1519,normal,"Croissant Crescent","nuts 3 + caramel",nuts+caramel,4,9x9,77,36,0,41,100,100,10.5,10000,28000,32000,80-100%,yes
+1520,hard,"Croissant Crescent","caramel + collect 29 toffee",caramel+collect,4,9x9,61,61,0,35,100,100,11.9,12000,24000,30000,55-100%,yes
+1521,relief,"Brioche Borough","collect 29 macaron",collect,4,9x9,55,0,0,24,100,100,5.3,2400,10000,13000,80-100%,yes
+1522,normal,"Brioche Borough","collect 32 chocolate + collect 32 lollipop",collect,4,9x9,60,0,0,27,100,100,5.8,4600,11500,15500,80-100%,yes
+1523,normal,"Brioche Borough","crates",crates,4,9x9,71,0,10,28,100,100,9.3,2900,12000,16000,80-100%,yes
+1524,normal,"Brioche Borough","crates",crates,4,8x8,56,0,11,26,100,100,9.0,2500,8000,10500,80-100%,yes
+1525,normal,"Brioche Borough","nuts 3 + caramel + collect 28 donut",nuts+caramel+collect,4,9x9,67,31,0,55,100,100,19.1,12500,26000,31000,80-100%,yes
+1526,normal,"Brioche Borough","score 15500",score,4,9x9,63,0,0,34,100,100,6.9,15500,18000,20000,80-100%,yes
+1527,normal,"Brioche Borough","nuts 3 + caramel",nuts+caramel,4,9x9,63,31,0,41,100,100,12.9,8000,21000,27000,80-100%,yes
+1528,normal,"Brioche Borough","caramel + crates",caramel+crates,4,9x9,71,41,2,39,100,100,10.3,6500,19000,24000,80-100%,yes
+1529,normal,"Brioche Borough","crates + collect 30 donut",crates+collect,4,9x9,77,0,8,23,100,100,5.7,3900,12500,15500,80-100%,yes
+1530,hard,"Brioche Borough","caramel + collect 32 chocolate",caramel+collect,4,9x9,69,39,0,38,100,100,12.9,9000,23000,27000,55-100%,yes
+1531,relief,"Brioche Borough","collect 29 donut",collect,4,9x9,65,0,0,39,100,100,11.4,3100,8500,11000,80-100%,yes
+1532,normal,"Brioche Borough","crates",crates,4,8x9,70,0,11,28,100,100,7.6,4100,14500,22000,80-100%,yes
+1533,normal,"Brioche Borough","score 15500 + collect 27 toffee",score+collect,4,8x9,47,0,0,40,100,100,12.5,15500,18000,20000,80-100%,yes
+1534,normal,"Brioche Borough","caramel + crates",caramel+crates,4,8x8,60,39,2,26,100,100,6.7,4400,13500,16500,80-100%,yes
+1535,normal,"Brioche Borough","nuts 3 + caramel",nuts+caramel,4,9x9,81,44,0,35,100,100,9.3,9500,27000,32000,80-100%,yes
+1536,normal,"Brioche Borough","nuts 3 + crates + collect 30 donut",nuts+crates+collect,4,8x9,45,0,2,40,100,100,14.4,4000,13000,16000,80-100%,yes
+1537,normal,"Brioche Borough","crates + collect 30 toffee",crates+collect,4,8x8,60,0,10,37,100,100,10.7,3400,11000,13000,80-100%,yes
+1538,normal,"Brioche Borough","nuts 3 + crates + collect 28 macaron",nuts+crates+collect,5,9x9,77,0,8,53,98,100,25.1,8500,20000,24000,80-100%,yes
+1539,normal,"Brioche Borough","crates",crates,5,9x9,57,0,5,50,100,100,22.1,4400,10500,13500,80-100%,yes
+1540,hard,"Brioche Borough","nuts 3 + caramel + crates",nuts+caramel+crates,5,8x8,52,25,5,46,88,98,23.3,6500,15500,17500,55-100%,yes
+1541,relief,"Danish Dock","score 10000",score,4,9x9,57,0,0,29,100,100,5.7,10000,12500,14500,80-100%,yes
+1542,normal,"Danish Dock","score 15500",score,5,9x9,69,0,0,44,100,100,14.9,15500,18000,21000,80-100%,yes
+1543,normal,"Danish Dock","nuts 3 + caramel + collect 27 macaron",nuts+caramel+collect,4,9x9,63,61,0,49,100,100,15.4,10500,28000,33000,80-100%,yes
+1544,normal,"Danish Dock","collect 34 cupcake + collect 32 chocolate",collect,4,9x9,77,0,0,27,100,100,6.6,4700,11000,13000,80-100%,yes
+1545,normal,"Danish Dock","crates + collect 29 donut",crates+collect,4,9x9,75,0,10,29,100,100,8.8,4900,13500,19000,80-100%,yes
+1546,normal,"Danish Dock","collect 34 donut + collect 33 macaron",collect,4,8x9,70,0,0,26,100,100,5.1,4400,12000,16000,80-100%,yes
+1547,normal,"Danish Dock","crates",crates,4,8x8,60,0,13,22,100,100,6.8,2800,7500,12500,80-100%,yes
+1548,normal,"Danish Dock","caramel + collect 28 macaron",caramel+collect,5,9x9,63,36,0,43,100,98,18.3,5500,13500,15500,80-100%,yes
+1549,normal,"Danish Dock","nuts 3 + caramel + collect 26 toffee",nuts+caramel+collect,4,9x9,57,28,0,39,100,100,13.6,8000,19000,23000,80-100%,yes
+1550,hard,"Danish Dock","nuts 3 + crates",nuts+crates,5,8x9,47,0,5,46,98,94,23.1,6000,11500,12500,55-100%,yes
+1551,relief,"Danish Dock","nuts 3",nuts,4,8x8,60,0,0,43,100,100,8.8,7000,18000,25000,80-100%,yes
+1552,normal,"Danish Dock","caramel + collect 27 cupcake",caramel+collect,4,8x9,66,39,0,43,100,100,13.2,8000,21000,29000,80-100%,yes
+1553,normal,"Danish Dock","crates + collect 28 macaron",crates+collect,5,9x9,70,0,6,41,100,100,15.5,3500,9000,10500,80-100%,yes
+1554,normal,"Danish Dock","caramel + crates",caramel+crates,4,8x9,72,45,2,35,100,100,8.9,11000,28000,33000,80-100%,yes
+1555,normal,"Danish Dock","caramel",caramel,4,8x8,56,38,0,54,100,100,16.4,7500,19500,24000,80-100%,yes
+1556,normal,"Danish Dock","nuts 3 + crates",nuts+crates,4,9x9,73,0,6,41,100,100,12.4,6500,18500,22000,80-100%,yes
+1557,normal,"Danish Dock","caramel",caramel,5,9x9,77,45,0,43,100,100,15.4,6500,15500,19000,80-100%,yes
+1558,normal,"Danish Dock","nuts 3 + crates",nuts+crates,4,9x9,61,0,7,34,100,100,11.6,4700,15500,19000,80-100%,yes
+1559,normal,"Danish Dock","crates",crates,5,9x9,71,0,8,36,100,100,18.6,3400,9500,12500,80-100%,yes
+1560,hard,"Danish Dock","nuts 3 + crates",nuts+crates,5,9x9,71,0,10,51,96,94,27.5,8000,18500,21000,55-100%,yes
+1561,relief,"Bonbon Boutique","nuts 3",nuts,4,9x9,73,0,0,53,100,100,10.8,8000,22000,28000,80-100%,yes
+1562,normal,"Bonbon Boutique","caramel + crates",caramel+crates,4,9x9,72,40,2,38,100,100,12.4,6500,14000,19500,80-100%,yes
+1563,normal,"Bonbon Boutique","crates + collect 26 donut",crates+collect,4,9x9,69,0,7,24,100,100,6.6,3000,10500,14000,80-100%,yes
+1564,normal,"Bonbon Boutique","nuts 3 + crates + collect 29 donut",nuts+crates+collect,4,9x9,77,0,6,46,100,100,14.0,7000,21000,26000,80-100%,yes
+1565,normal,"Bonbon Boutique","crates",crates,4,8x9,66,0,9,20,100,100,5.8,1900,7000,10500,80-100%,yes
+1566,normal,"Bonbon Boutique","nuts 3 + collect 29 toffee",nuts+collect,4,9x9,60,0,0,47,100,100,12.0,6000,23000,28000,80-100%,yes
+1567,normal,"Bonbon Boutique","nuts 3 + caramel",nuts+caramel,4,8x8,46,44,0,41,100,100,13.5,7500,16500,21000,80-100%,yes
+1568,normal,"Bonbon Boutique","nuts 4",nuts,4,9x9,69,0,0,36,100,100,9.8,6000,22000,28000,80-100%,yes
+1569,normal,"Bonbon Boutique","score 15500",score,4,8x8,60,0,0,31,100,100,6.3,15500,19000,20000,80-100%,yes
+1570,hard,"Bonbon Boutique","crates + collect 29 lollipop",crates+collect,5,8x8,60,0,13,34,100,100,18.2,4800,10500,12000,55-100%,yes
+1571,relief,"Bonbon Boutique","crates",crates,4,9x9,65,0,5,30,100,100,10.0,2200,6000,8000,80-100%,yes
+1572,normal,"Bonbon Boutique","score 15500",score,4,9x9,71,0,0,46,100,100,13.7,15500,17500,19000,80-100%,yes
+1573,normal,"Bonbon Boutique","caramel",caramel,4,9x9,75,75,0,46,100,100,13.5,10500,25000,30000,80-100%,yes
+1574,normal,"Bonbon Boutique","caramel + collect 30 donut",caramel+collect,4,8x9,64,33,0,49,100,100,11.8,8500,24000,30000,80-100%,yes
+1575,normal,"Bonbon Boutique","caramel",caramel,4,8x8,52,34,0,27,100,100,8.3,3400,11000,15500,80-100%,yes
+1576,normal,"Bonbon Boutique","score 15500 + collect 26 donut",score+collect,4,9x9,72,0,0,37,100,100,9.2,15500,18000,18500,80-100%,yes
+1577,normal,"Bonbon Boutique","crates + collect 28 lollipop",crates+collect,4,8x9,45,0,6,27,100,100,6.9,3500,9500,12000,80-100%,yes
+1578,normal,"Bonbon Boutique","collect 32 macaron + collect 31 toffee",collect,4,8x8,64,0,0,25,100,100,5.5,3900,10500,13500,80-100%,yes
+1579,normal,"Bonbon Boutique","collect 39 donut",collect,4,9x9,75,0,0,29,100,100,7.3,4300,11500,14500,80-100%,yes
+1580,hard,"Bonbon Boutique","crates + collect 31 toffee",crates+collect,4,9x9,68,0,4,30,100,100,11.5,3200,8500,11500,55-100%,yes
+1581,relief,"Ganache Garden","score 10000",score,4,8x9,66,0,0,27,100,100,5.3,10000,12000,14500,80-100%,yes
+1582,normal,"Ganache Garden","nuts 4",nuts,4,9x9,75,0,0,46,100,100,11.4,7500,19500,23000,80-100%,yes
+1583,normal,"Ganache Garden","crates",crates,4,9x9,73,0,9,32,100,100,10.5,4300,11000,15500,80-100%,yes
+1584,normal,"Ganache Garden","nuts 3 + crates + collect 29 toffee",nuts+crates+collect,4,9x9,79,0,9,45,100,100,13.4,11500,34000,47000,80-100%,yes
+1585,normal,"Ganache Garden","score 15500",score,5,9x9,71,0,0,48,100,100,16.8,15500,18000,19500,80-100%,yes
+1586,normal,"Ganache Garden","collect 39 chocolate",collect,5,9x9,67,0,0,39,100,100,14.5,4800,14000,15500,80-100%,yes
+1587,normal,"Ganache Garden","caramel",caramel,4,9x9,73,73,0,38,100,100,11.9,9000,22000,27000,80-100%,yes
+1588,normal,"Ganache Garden","caramel",caramel,4,9x9,69,69,0,52,100,100,15.6,13000,27000,32000,80-100%,yes
+1589,normal,"Ganache Garden","collect 29 toffee + collect 30 macaron",collect,4,9x9,77,0,0,26,100,100,5.6,4100,10500,14500,80-100%,yes
+1590,hard,"Ganache Garden","crates + collect 32 donut",crates+collect,5,9x9,71,0,8,34,100,100,17.2,4300,11500,12500,55-100%,yes
+1591,relief,"Ganache Garden","score 10000",score,4,9x9,71,0,0,30,100,100,5.7,10000,12000,14000,80-100%,yes
+1592,normal,"Ganache Garden","score 15500 + collect 28 lollipop",score+collect,4,9x9,77,0,0,32,100,100,8.3,15500,17500,19500,80-100%,yes
+1593,normal,"Ganache Garden","crates + collect 26 lollipop",crates+collect,5,9x9,69,0,6,35,100,100,12.1,3300,9000,12500,80-100%,yes
+1594,normal,"Ganache Garden","caramel + crates",caramel+crates,4,9x9,72,52,2,48,100,100,17.8,9000,24000,28000,80-100%,yes
+1595,normal,"Ganache Garden","collect 34 cupcake + collect 32 lollipop",collect,5,9x9,61,0,0,42,100,100,15.1,4500,12000,16000,80-100%,yes
+1596,normal,"Ganache Garden","score 15500 + collect 28 donut",score+collect,5,9x9,57,0,0,51,100,100,19.6,15500,18000,19000,80-100%,yes
+1597,normal,"Ganache Garden","caramel + crates + collect 28 lollipop",caramel+crates+collect,4,9x9,73,41,1,36,100,100,11.1,7000,17500,21000,80-100%,yes
+1598,normal,"Ganache Garden","caramel",caramel,4,9x9,69,49,0,38,100,100,11.7,10000,23000,30000,80-100%,yes
+1599,normal,"Ganache Garden","caramel + crates",caramel+crates,5,9x9,65,33,4,34,100,100,13.1,4200,10500,12500,80-100%,yes
+1600,hard,"Ganache Garden","caramel + crates",caramel+crates,5,9x9,81,45,4,37,94,100,16.7,6500,15500,24000,55-100%,yes
+1601,relief,"Souffle Skyline","caramel",caramel,4,9x9,67,35,0,33,100,100,7.8,4600,12500,19000,80-100%,yes
+1602,normal,"Souffle Skyline","score 15500 + collect 29 cupcake",score+collect,5,8x9,56,0,0,54,100,100,18.1,15500,18000,20000,80-100%,yes
+1603,normal,"Souffle Skyline","collect 41 cupcake",collect,4,9x9,75,0,0,27,100,100,8.2,4000,11500,15000,80-100%,yes
+1604,normal,"Souffle Skyline","nuts 3 + collect 30 donut",nuts+collect,4,8x9,62,0,0,37,100,100,11.9,7000,19500,24000,80-100%,yes
+1605,normal,"Souffle Skyline","nuts 3 + crates",nuts+crates,4,9x9,70,0,10,40,100,100,11.4,6000,21000,26000,80-100%,yes
+1606,normal,"Souffle Skyline","caramel",caramel,4,9x9,77,43,0,43,100,100,9.9,13000,37000,46000,80-100%,yes
+1607,normal,"Souffle Skyline","crates",crates,4,9x9,55,0,7,32,100,100,10.1,3500,11000,14500,80-100%,yes
+1608,normal,"Souffle Skyline","nuts 4",nuts,4,9x9,57,0,0,39,100,100,11.2,7000,18000,24000,80-100%,yes
+1609,normal,"Souffle Skyline","score 15500",score,4,8x8,60,0,0,28,100,100,7.4,15500,17500,20000,80-100%,yes
+1610,hard,"Souffle Skyline","caramel + crates",caramel+crates,5,9x9,61,20,3,50,94,96,24.3,5500,16000,18000,55-100%,yes
+1611,relief,"Souffle Skyline","crates",crates,4,9x9,65,0,4,33,98,96,8.1,2300,6000,7500,80-100%,yes
+1612,normal,"Souffle Skyline","caramel",caramel,5,8x9,47,25,0,50,98,100,25.1,5500,13000,15500,80-100%,yes
+1613,normal,"Souffle Skyline","nuts 3 + crates",nuts+crates,4,9x9,69,0,9,35,100,100,11.5,7000,17000,22000,80-100%,yes
+1614,normal,"Souffle Skyline","crates",crates,5,8x9,63,0,8,55,96,100,21.3,6500,17500,21000,80-100%,yes
+1615,normal,"Souffle Skyline","crates",crates,5,9x9,60,0,12,55,100,100,23.6,5500,13000,15500,80-100%,yes
+1616,normal,"Souffle Skyline","score 15500 + collect 30 macaron",score+collect,5,9x9,63,0,0,55,100,100,18.3,15500,19000,21000,80-100%,yes
+1617,normal,"Souffle Skyline","score 15500",score,5,9x9,69,0,0,43,100,100,14.9,15500,18500,20000,80-100%,yes
+1618,normal,"Souffle Skyline","collect 30 macaron + collect 29 toffee",collect,4,9x9,70,0,0,33,100,100,9.5,2900,9500,12000,80-100%,yes
+1619,normal,"Souffle Skyline","score 15500",score,4,9x9,77,0,0,24,100,100,4.5,15500,18000,20000,80-100%,yes
+1620,hard,"Souffle Skyline","caramel + collect 29 cupcake",caramel+collect,5,8x8,52,34,0,46,100,100,24.3,8500,18500,19500,55-100%,yes
+1621,relief,"Panna Cotta Piazza","crates",crates,4,9x9,72,0,2,26,100,100,5.1,2200,6000,9500,80-100%,yes
+1622,normal,"Panna Cotta Piazza","nuts 4",nuts,4,9x9,69,0,0,43,100,100,13.8,8000,24000,30000,80-100%,yes
+1623,normal,"Panna Cotta Piazza","caramel + crates",caramel+crates,5,9x9,72,39,2,52,100,100,23.4,6500,14000,16000,80-100%,yes
+1624,normal,"Panna Cotta Piazza","nuts 4",nuts,4,9x9,75,0,0,46,100,100,10.4,10000,26000,34000,80-100%,yes
+1625,normal,"Panna Cotta Piazza","caramel + collect 30 donut",caramel+collect,4,9x9,70,70,0,54,100,100,14.5,12500,28000,32000,80-100%,yes
+1626,normal,"Panna Cotta Piazza","nuts 3 + caramel",nuts+caramel,4,9x9,57,14,0,40,100,100,13.8,7500,19500,24000,80-100%,yes
+1627,normal,"Panna Cotta Piazza","nuts 3 + crates + collect 26 lollipop",nuts+crates+collect,4,9x9,74,0,8,37,100,100,10.3,7000,18500,26000,80-100%,yes
+1628,normal,"Panna Cotta Piazza","caramel",caramel,4,9x9,75,59,0,46,100,100,10.1,14000,34000,38000,80-100%,yes
+1629,normal,"Panna Cotta Piazza","nuts 3 + crates",nuts+crates,4,9x9,69,0,9,42,100,100,12.1,8000,24000,32000,80-100%,yes
+1630,hard,"Panna Cotta Piazza","caramel + crates + collect 31 macaron",caramel+crates+collect,4,9x9,69,39,3,36,100,100,14.6,8000,23000,27000,55-100%,yes
+1631,relief,"Panna Cotta Piazza","score 10000",score,4,9x9,57,0,0,25,100,100,5.1,10000,12000,15000,80-100%,yes
+1632,normal,"Panna Cotta Piazza","crates",crates,5,9x9,77,0,7,30,100,100,9.7,2700,6000,8500,80-100%,yes
+1633,normal,"Panna Cotta Piazza","caramel + crates",caramel+crates,4,8x8,54,27,2,33,100,100,9.7,5500,14500,21000,80-100%,yes
+1634,normal,"Panna Cotta Piazza","nuts 3 + caramel",nuts+caramel,4,8x9,45,25,0,40,100,100,13.9,6500,15000,19500,80-100%,yes
+1635,normal,"Panna Cotta Piazza","caramel + collect 30 donut",caramel+collect,5,8x9,72,45,0,49,100,100,16.6,8500,18500,23000,80-100%,yes
+1636,normal,"Panna Cotta Piazza","crates + collect 27 lollipop",crates+collect,4,9x9,76,0,6,23,100,100,5.9,2900,10000,13000,80-100%,yes
+1637,normal,"Panna Cotta Piazza","caramel + crates",caramel+crates,4,9x9,61,25,1,35,100,100,8.6,8500,22000,28000,80-100%,yes
+1638,normal,"Panna Cotta Piazza","crates + collect 27 macaron",crates+collect,4,9x9,71,0,9,24,100,100,6.9,3300,9500,12500,80-100%,yes
+1639,normal,"Panna Cotta Piazza","collect 31 lollipop + collect 31 donut",collect,4,8x9,72,0,0,24,100,100,5.0,4100,12000,17000,80-100%,yes
+1640,hard,"Panna Cotta Piazza","nuts 3 + crates",nuts+crates,4,9x9,53,0,8,42,98,100,17.4,6500,18000,25000,55-100%,yes
+1641,relief,"Mochi Moon Hill","caramel",caramel,4,9x9,75,22,0,20,100,100,7.9,4100,14500,21000,80-100%,yes
+1642,normal,"Mochi Moon Hill","nuts 3 + caramel",nuts+caramel,4,9x9,57,44,0,40,100,100,13.9,7500,21000,24000,80-100%,yes
+1643,normal,"Mochi Moon Hill","nuts 3 + crates + collect 27 chocolate",nuts+crates+collect,4,9x9,69,0,8,52,100,100,17.4,7000,22000,28000,80-100%,yes
+1644,normal,"Mochi Moon Hill","caramel",caramel,4,8x9,47,47,0,48,100,100,14.9,9500,23000,28000,80-100%,yes
+1645,normal,"Mochi Moon Hill","collect 40 macaron",collect,4,9x9,74,0,0,27,100,100,6.1,3900,12500,14000,80-100%,yes
+1646,normal,"Mochi Moon Hill","caramel",caramel,4,9x9,61,51,0,38,100,100,11.2,10500,25000,31000,80-100%,yes
+1647,normal,"Mochi Moon Hill","caramel + crates",caramel+crates,5,9x9,61,35,4,46,100,98,19.0,6500,15000,19500,80-100%,yes
+1648,normal,"Mochi Moon Hill","caramel + crates + collect 26 macaron",caramel+crates+collect,4,9x9,81,32,7,34,100,100,8.3,8500,24000,31000,80-100%,yes
+1649,normal,"Mochi Moon Hill","caramel + collect 27 lollipop",caramel+collect,4,9x9,75,75,0,45,100,100,12.9,9000,22000,30000,80-100%,yes
+1650,hard,"Mochi Moon Hill","nuts 3 + crates",nuts+crates,4,8x9,62,0,6,36,100,100,14.1,7500,17000,24000,55-100%,yes
+1651,relief,"Mochi Moon Hill","nuts 3",nuts,4,8x8,60,0,0,54,100,100,13.2,8000,17500,22000,80-100%,yes
+1652,normal,"Mochi Moon Hill","caramel",caramel,4,9x9,62,54,0,54,100,100,17.4,11000,27000,32000,80-100%,yes
+1653,normal,"Mochi Moon Hill","nuts 3 + crates + collect 27 cupcake",nuts+crates+collect,4,9x9,57,0,9,39,100,100,15.2,7500,17000,21000,80-100%,yes
+1654,normal,"Mochi Moon Hill","crates",crates,4,9x9,61,0,7,21,100,100,5.9,1900,7000,12000,80-100%,yes
+1655,normal,"Mochi Moon Hill","caramel + crates",caramel+crates,5,9x9,77,43,2,50,98,98,21.1,8000,21000,30000,80-100%,yes
+1656,normal,"Mochi Moon Hill","nuts 3 + caramel + collect 30 chocolate",nuts+caramel+collect,4,9x9,77,41,0,38,100,100,11.8,10000,27000,34000,80-100%,yes
+1657,normal,"Mochi Moon Hill","nuts 3 + collect 30 chocolate",nuts+collect,4,8x9,66,0,0,37,100,100,11.2,6000,16500,24000,80-100%,yes
+1658,normal,"Mochi Moon Hill","caramel",caramel,5,9x9,61,33,0,51,100,100,20.4,7500,16500,20000,80-100%,yes
+1659,normal,"Mochi Moon Hill","score 15500 + collect 26 toffee",score+collect,4,9x9,73,0,0,28,100,100,5.8,15500,18000,20000,80-100%,yes
+1660,hard,"Mochi Moon Hill","nuts 3 + crates",nuts+crates,4,9x9,60,0,6,34,100,100,14.6,5000,15500,23000,55-100%,yes
+1661,relief,"Halva Harbor","crates",crates,4,9x9,62,0,4,21,100,100,4.4,1500,5500,8500,80-100%,yes
+1662,normal,"Halva Harbor","caramel",caramel,4,9x9,71,71,0,40,100,100,11.4,7000,22000,29000,80-100%,yes
+1663,normal,"Halva Harbor","caramel + crates",caramel+crates,4,9x9,62,54,2,48,100,100,16.6,11500,24000,30000,80-100%,yes
+1664,normal,"Halva Harbor","crates",crates,5,9x9,65,0,10,30,100,100,9.4,2300,7000,10000,80-100%,yes
+1665,normal,"Halva Harbor","caramel + collect 30 macaron",caramel+collect,5,9x9,67,31,0,51,100,100,22.6,5500,14500,18000,80-100%,yes
+1666,normal,"Halva Harbor","nuts 3 + caramel + collect 27 macaron",nuts+caramel+collect,4,9x9,57,55,0,44,100,100,14.8,11000,23000,29000,80-100%,yes
+1667,normal,"Halva Harbor","caramel + crates",caramel+crates,4,9x9,75,41,3,30,100,100,9.0,6000,18500,24000,80-100%,yes
+1668,normal,"Halva Harbor","score 15500",score,4,9x9,62,0,0,39,100,100,9.5,15500,18500,20000,80-100%,yes
+1669,normal,"Halva Harbor","nuts 4",nuts,4,9x9,75,0,0,50,100,98,16.0,9500,23000,29000,80-100%,yes
+1670,hard,"Halva Harbor","crates + collect 32 cupcake",crates+collect,5,8x9,66,0,6,35,100,96,16.2,4300,11500,13000,55-100%,yes
+1671,relief,"Halva Harbor","crates",crates,4,9x9,63,0,4,22,100,100,5.2,1600,6000,9000,80-100%,yes
+1672,normal,"Halva Harbor","crates + collect 30 toffee",crates+collect,4,9x9,71,0,10,42,100,100,16.3,6500,17500,25000,80-100%,yes
+1673,normal,"Halva Harbor","caramel + crates",caramel+crates,4,9x9,61,45,2,44,100,100,11.8,10000,26000,35000,80-100%,yes
+1674,normal,"Halva Harbor","caramel + crates + collect 30 macaron",caramel+crates+collect,4,9x9,69,45,4,31,100,100,8.3,7000,18000,24000,80-100%,yes
+1675,normal,"Halva Harbor","caramel + collect 27 toffee",caramel+collect,4,9x9,77,32,0,38,100,100,10.7,6500,21000,29000,80-100%,yes
+1676,normal,"Halva Harbor","score 15500",score,5,9x9,61,0,0,54,100,100,19.3,15500,18000,21000,80-100%,yes
+1677,normal,"Halva Harbor","collect 32 cupcake + collect 31 donut",collect,4,9x9,77,0,0,24,100,100,5.0,4600,11500,16500,80-100%,yes
+1678,normal,"Halva Harbor","collect 32 toffee + collect 31 macaron",collect,4,9x9,77,0,0,23,100,100,4.7,4400,11500,17000,80-100%,yes
+1679,normal,"Halva Harbor","nuts 3 + collect 30 chocolate",nuts+collect,4,9x9,73,0,0,55,100,100,16.9,8000,21000,28000,80-100%,yes
+1680,hard,"Halva Harbor","caramel + crates",caramel+crates,4,9x9,69,35,3,26,100,98,11.5,6500,16000,19500,55-100%,yes
+1681,relief,"Turnover Town","score 10000",score,4,8x9,66,0,0,24,100,100,4.5,10000,12000,15500,80-100%,yes
+1682,normal,"Turnover Town","nuts 3 + caramel + collect 26 lollipop",nuts+caramel+collect,4,9x9,77,30,0,44,100,100,14.6,8500,21000,28000,80-100%,yes
+1683,normal,"Turnover Town","score 15500 + collect 27 macaron",score+collect,5,8x9,72,0,0,44,100,100,15.9,15500,18000,19500,80-100%,yes
+1684,normal,"Turnover Town","score 15500",score,4,9x9,76,0,0,29,100,100,6.2,15500,18500,20000,80-100%,yes
+1685,normal,"Turnover Town","collect 30 macaron + collect 34 lollipop",collect,5,8x9,66,0,0,41,100,100,14.6,4000,13000,16000,80-100%,yes
+1686,normal,"Turnover Town","caramel",caramel,4,9x9,63,29,0,34,100,100,9.3,5500,18000,22000,80-100%,yes
+1687,normal,"Turnover Town","nuts 3 + collect 26 toffee",nuts+collect,4,9x9,81,0,0,36,100,100,10.5,8000,24000,33000,80-100%,yes
+1688,normal,"Turnover Town","nuts 3 + crates",nuts+crates,4,9x9,65,0,9,42,94,100,17.3,5000,14000,20000,80-100%,yes
+1689,normal,"Turnover Town","nuts 4",nuts,4,9x9,75,0,0,46,100,100,11.6,8000,28000,36000,80-100%,yes
+1690,hard,"Turnover Town","caramel + crates",caramel+crates,5,9x9,77,42,4,53,94,92,25.1,7500,16500,19000,55-100%,yes
+1691,relief,"Turnover Town","score 10000",score,4,9x9,65,0,0,23,100,100,4.7,10000,12500,14500,80-100%,yes
+1692,normal,"Turnover Town","crates + collect 28 macaron",crates+collect,5,8x9,47,0,9,42,100,100,16.9,3900,9500,11000,80-100%,yes
+1693,normal,"Turnover Town","collect 39 macaron",collect,5,9x9,60,0,0,43,100,100,14.7,5000,14000,16000,80-100%,yes
+1694,normal,"Turnover Town","caramel",caramel,4,8x9,66,39,0,39,100,100,11.0,5500,18500,28000,80-100%,yes
+1695,normal,"Turnover Town","nuts 3 + collect 27 macaron",nuts+collect,4,9x9,55,0,0,36,100,100,10.5,5500,13500,20000,80-100%,yes
+1696,normal,"Turnover Town","collect 31 chocolate + collect 32 donut",collect,4,9x9,72,0,0,27,100,100,6.9,4400,12000,15000,80-100%,yes
+1697,normal,"Turnover Town","nuts 4",nuts,4,9x9,61,0,0,36,100,100,10.9,6000,16500,22000,80-100%,yes
+1698,normal,"Turnover Town","crates",crates,4,9x9,72,0,4,21,100,100,5.9,1400,4200,7500,80-100%,yes
+1699,normal,"Turnover Town","score 15500 + collect 26 chocolate",score+collect,5,9x9,59,0,0,54,100,100,23.4,15500,18000,19000,80-100%,yes
+1700,hard,"Turnover Town","nuts 3 + crates",nuts+crates,4,9x9,63,0,3,29,100,100,11.6,6500,15500,21000,55-100%,yes
+1701,relief,"Trifle Theater","nuts 3",nuts,4,9x9,71,0,0,37,100,100,10.5,5000,18000,24000,80-100%,yes
+1702,normal,"Trifle Theater","caramel",caramel,4,9x9,61,61,0,36,100,100,9.4,6500,19500,24000,80-100%,yes
+1703,normal,"Trifle Theater","collect 42 cupcake",collect,4,9x9,74,0,0,26,100,100,5.4,6000,15000,20000,80-100%,yes
+1704,normal,"Trifle Theater","crates + collect 29 toffee",crates+collect,5,8x9,47,0,8,41,100,100,18.4,4300,10000,12500,80-100%,yes
+1705,normal,"Trifle Theater","nuts 4",nuts,4,9x9,69,0,0,53,100,100,13.7,9000,27000,36000,80-100%,yes
+1706,normal,"Trifle Theater","nuts 3 + crates",nuts+crates,4,8x8,64,0,10,35,100,100,9.5,5500,15000,21000,80-100%,yes
+1707,normal,"Trifle Theater","nuts 3 + caramel + collect 30 donut",nuts+caramel+collect,4,9x9,57,29,0,47,100,100,13.8,9500,23000,31000,80-100%,yes
+1708,normal,"Trifle Theater","nuts 3 + crates",nuts+crates,4,9x9,77,0,11,34,100,100,10.5,5500,22000,28000,80-100%,yes
+1709,normal,"Trifle Theater","score 15500 + collect 30 lollipop",score+collect,4,9x9,55,0,0,35,100,100,9.5,15500,17000,18500,80-100%,yes
+1710,hard,"Trifle Theater","caramel + collect 29 donut",caramel+collect,4,9x9,61,45,0,33,100,100,11.6,10500,26000,28000,55-100%,yes
+1711,relief,"Trifle Theater","nuts 3",nuts,4,9x9,75,0,0,45,100,100,10.7,8000,20000,24000,80-100%,yes
+1712,normal,"Trifle Theater","nuts 3 + crates",nuts+crates,4,8x8,50,0,5,35,100,100,11.8,4900,15000,21000,80-100%,yes
+1713,normal,"Trifle Theater","caramel",caramel,4,9x9,72,72,0,50,100,100,15.2,11000,27000,32000,80-100%,yes
+1714,normal,"Trifle Theater","caramel + crates + collect 30 donut",caramel+crates+collect,4,9x9,77,28,8,32,100,100,8.6,6500,22000,38000,80-100%,yes
+1715,normal,"Trifle Theater","score 15500 + collect 30 donut",score+collect,4,8x9,45,0,0,42,100,100,11.5,15500,18000,21000,80-100%,yes
+1716,normal,"Trifle Theater","score 15500",score,5,9x9,71,0,0,46,100,100,16.1,15500,18500,19500,80-100%,yes
+1717,normal,"Trifle Theater","score 15500 + collect 27 cupcake",score+collect,4,9x9,65,0,0,30,100,100,6.2,15500,18500,21000,80-100%,yes
+1718,normal,"Trifle Theater","crates + collect 27 toffee",crates+collect,4,9x9,61,0,9,24,100,100,6.3,3500,10500,15000,80-100%,yes
+1719,normal,"Trifle Theater","crates + collect 30 cupcake",crates+collect,5,9x9,67,0,9,39,100,100,14.3,3300,10500,12500,80-100%,yes
+1720,hard,"Trifle Theater","caramel + collect 29 toffee",caramel+collect,4,9x9,76,45,0,33,100,100,11.1,9000,25000,30000,55-100%,yes
+1721,relief,"Sundae Stadium","collect 22 lollipop + collect 22 toffee",collect,4,9x9,69,0,0,26,100,100,6.5,3300,7500,11000,80-100%,yes
+1722,normal,"Sundae Stadium","caramel + crates + collect 29 chocolate",caramel+crates+collect,4,8x8,60,36,1,36,100,100,10.9,5500,13500,16000,80-100%,yes
+1723,normal,"Sundae Stadium","score 15500 + collect 30 chocolate",score+collect,4,9x9,81,0,0,26,100,100,5.6,15500,18000,21000,80-100%,yes
+1724,normal,"Sundae Stadium","score 15500",score,5,9x9,71,0,0,48,100,100,15.5,15500,18500,21000,80-100%,yes
+1725,normal,"Sundae Stadium","collect 38 lollipop",collect,5,9x9,81,0,0,34,100,100,12.5,4900,12000,15500,80-100%,yes
+1726,normal,"Sundae Stadium","collect 31 macaron + collect 34 lollipop",collect,5,9x9,69,0,0,36,100,100,13.0,4500,11500,14500,80-100%,yes
+1727,normal,"Sundae Stadium","collect 32 cupcake + collect 32 donut",collect,5,9x9,64,0,0,45,100,100,18.0,4300,11000,13500,80-100%,yes
+1728,normal,"Sundae Stadium","nuts 3 + crates + collect 27 cupcake",nuts+crates+collect,4,8x9,45,0,10,41,100,100,15.9,5500,13000,16500,80-100%,yes
+1729,normal,"Sundae Stadium","crates + collect 28 chocolate",crates+collect,5,9x9,77,0,9,31,100,100,10.8,3800,12000,15000,80-100%,yes
+1730,hard,"Sundae Stadium","caramel + collect 32 donut",caramel+collect,5,9x9,73,43,0,50,100,100,25.4,10000,21000,27000,55-100%,yes
+1731,relief,"Sundae Stadium","score 10000",score,4,9x9,63,0,0,35,100,100,7.3,10000,12500,14500,80-100%,yes
+1732,normal,"Sundae Stadium","score 15500",score,4,8x9,66,0,0,32,100,100,7.8,15500,17500,18500,80-100%,yes
+1733,normal,"Sundae Stadium","nuts 3 + caramel",nuts+caramel,4,9x9,77,36,0,35,100,100,9.7,9000,26000,34000,80-100%,yes
+1734,normal,"Sundae Stadium","collect 42 cupcake",collect,4,9x9,61,0,0,27,100,100,7.3,5000,13000,17500,80-100%,yes
+1735,normal,"Sundae Stadium","score 15500 + collect 27 toffee",score+collect,5,8x9,64,0,0,53,100,100,20.5,15500,17000,19500,80-100%,yes
+1736,normal,"Sundae Stadium","caramel + crates",caramel+crates,4,8x9,66,57,2,39,100,100,10.0,12000,28000,35000,80-100%,yes
+1737,normal,"Sundae Stadium","crates",crates,4,8x9,66,0,9,22,100,100,6.1,1900,8000,12500,80-100%,yes
+1738,normal,"Sundae Stadium","caramel + crates",caramel+crates,4,9x9,57,33,4,41,100,100,13.2,7500,19000,23000,80-100%,yes
+1739,normal,"Sundae Stadium","nuts 3 + caramel + collect 30 chocolate",nuts+caramel+collect,4,8x9,56,28,0,40,100,100,12.8,6500,17500,22000,80-100%,yes
+1740,hard,"Sundae Stadium","crates + collect 29 chocolate",crates+collect,5,8x9,47,0,5,40,100,98,20.1,4400,10500,11500,55-100%,yes
+1741,relief,"Frosting Fjord","caramel",caramel,4,9x9,57,41,0,21,100,100,7.7,5500,17000,25000,80-100%,yes
+1742,normal,"Frosting Fjord","nuts 3 + crates + collect 30 cupcake",nuts+crates+collect,4,9x9,75,0,10,36,100,100,11.9,6500,25000,34000,80-100%,yes
+1743,normal,"Frosting Fjord","crates + collect 30 macaron",crates+collect,4,9x9,66,0,9,35,100,100,12.0,3800,11500,13500,80-100%,yes
+1744,normal,"Frosting Fjord","nuts 3 + crates",nuts+crates,4,9x9,61,0,9,52,100,100,16.2,7500,19500,24000,80-100%,yes
+1745,normal,"Frosting Fjord","crates",crates,5,9x9,63,0,9,29,100,100,10.6,2700,7000,9000,80-100%,yes
+1746,normal,"Frosting Fjord","caramel + collect 29 donut",caramel+collect,5,8x8,60,15,0,51,98,98,22.3,4600,11500,13500,80-100%,yes
+1747,normal,"Frosting Fjord","crates + collect 27 cupcake",crates+collect,4,8x9,66,0,8,23,100,100,5.8,3200,10000,12500,80-100%,yes
+1748,normal,"Frosting Fjord","nuts 4",nuts,4,9x9,53,0,0,38,100,100,13.0,5000,13500,18500,80-100%,yes
+1749,normal,"Frosting Fjord","crates",crates,4,9x9,77,0,6,55,100,100,14.5,10500,42000,60000,80-100%,yes
+1750,hard,"Frosting Fjord","crates + collect 28 cupcake",crates+collect,5,9x9,77,0,8,29,100,100,12.4,3300,9500,12500,55-100%,yes
+1751,relief,"Frosting Fjord","nuts 3",nuts,4,9x9,57,0,0,42,100,100,9.1,6500,19000,25000,80-100%,yes
+1752,normal,"Frosting Fjord","collect 40 cupcake",collect,4,9x9,67,0,0,35,100,100,10.0,5000,11000,13500,80-100%,yes
+1753,normal,"Frosting Fjord","crates",crates,5,8x8,60,0,10,46,96,98,22.9,4200,9500,11500,80-100%,yes
+1754,normal,"Frosting Fjord","caramel + crates",caramel+crates,4,9x9,69,49,2,38,100,100,10.5,9500,27000,30000,80-100%,yes
+1755,normal,"Frosting Fjord","caramel + crates + collect 27 donut",caramel+crates+collect,4,9x9,65,37,6,37,100,100,12.1,6500,15500,19500,80-100%,yes
+1756,normal,"Frosting Fjord","caramel + collect 27 macaron",caramel+collect,4,9x9,76,76,0,37,100,100,9.6,9000,23000,29000,80-100%,yes
+1757,normal,"Frosting Fjord","caramel",caramel,4,9x9,72,36,0,41,100,98,14.9,6000,14500,21000,80-100%,yes
+1758,normal,"Frosting Fjord","score 15500 + collect 26 lollipop",score+collect,4,9x9,77,0,0,26,100,100,5.4,15500,18500,23000,80-100%,yes
+1759,normal,"Frosting Fjord","score 15500",score,4,9x9,77,0,0,33,100,100,7.8,15500,18000,20000,80-100%,yes
+1760,hard,"Frosting Fjord","caramel + crates",caramel+crates,4,8x9,66,39,4,47,100,100,18.4,10000,28000,36000,55-100%,yes
+1761,relief,"Icing Island","nuts 3",nuts,4,9x9,69,0,0,35,100,100,9.4,5500,17000,24000,80-100%,yes
+1762,normal,"Icing Island","caramel + crates",caramel+crates,4,9x9,57,29,3,28,100,100,8.6,5000,13500,21000,80-100%,yes
+1763,normal,"Icing Island","nuts 3 + caramel + collect 30 cupcake",nuts+caramel+collect,4,9x9,75,73,0,54,100,100,16.8,13000,31000,36000,80-100%,yes
+1764,normal,"Icing Island","caramel + collect 29 lollipop",caramel+collect,4,9x9,77,43,0,34,100,100,7.6,8500,21000,28000,80-100%,yes
+1765,normal,"Icing Island","crates",crates,4,9x9,63,0,8,31,100,100,8.9,4600,11000,15500,80-100%,yes
+1766,normal,"Icing Island","score 15500 + collect 28 toffee",score+collect,4,9x9,73,0,0,33,100,100,9.6,15500,18000,20000,80-100%,yes
+1767,normal,"Icing Island","crates + collect 29 lollipop",crates+collect,4,9x9,57,0,9,27,100,100,8.9,4500,10000,13000,80-100%,yes
+1768,normal,"Icing Island","caramel + crates",caramel+crates,4,9x9,76,56,4,39,100,100,10.7,13500,30000,39000,80-100%,yes
+1769,normal,"Icing Island","caramel",caramel,5,9x9,65,65,0,48,100,100,22.1,7500,18500,22000,80-100%,yes
+1770,hard,"Icing Island","nuts 3 + crates",nuts+crates,5,9x9,69,0,8,50,96,92,28.6,6500,15500,19000,55-100%,yes
+1771,relief,"Icing Island","collect 21 cupcake + collect 22 macaron",collect,4,9x9,77,0,0,23,100,100,4.2,2600,9500,12500,80-100%,yes
+1772,normal,"Icing Island","nuts 3 + crates",nuts+crates,4,9x9,77,0,8,39,100,100,12.9,6000,18500,24000,80-100%,yes
+1773,normal,"Icing Island","crates",crates,4,9x9,69,0,9,27,100,100,10.0,3200,9500,14500,80-100%,yes
+1774,normal,"Icing Island","nuts 3 + collect 30 toffee",nuts+collect,4,9x9,61,0,0,35,100,100,11.6,5000,15000,19500,80-100%,yes
+1775,normal,"Icing Island","score 15500",score,4,9x9,73,0,0,26,100,100,4.9,15500,18000,21000,80-100%,yes
+1776,normal,"Icing Island","score 15500 + collect 30 macaron",score+collect,4,9x9,69,0,0,39,100,100,10.1,15500,18000,20000,80-100%,yes
+1777,normal,"Icing Island","collect 38 toffee",collect,5,9x9,61,0,0,41,100,100,14.3,5000,13500,16000,80-100%,yes
+1778,normal,"Icing Island","collect 38 toffee",collect,4,9x9,72,0,0,31,100,100,9.6,4400,10500,13500,80-100%,yes
+1779,normal,"Icing Island","nuts 3 + crates",nuts+crates,4,9x9,75,0,7,35,100,100,9.6,8500,20000,30000,80-100%,yes
+1780,hard,"Icing Island","caramel + collect 28 donut",caramel+collect,4,9x9,72,52,0,38,100,100,18.4,10500,22000,30000,55-100%,yes
+1781,relief,"Caramel Corn Carnival","collect 22 toffee + collect 22 donut",collect,4,9x9,71,0,0,28,100,100,6.2,2300,8000,11000,80-100%,yes
+1782,normal,"Caramel Corn Carnival","nuts 3 + crates + collect 27 macaron",nuts+crates+collect,4,8x9,56,0,7,41,100,100,12.4,6500,15500,23000,80-100%,yes
+1783,normal,"Caramel Corn Carnival","crates + collect 27 lollipop",crates+collect,4,9x9,73,0,6,27,100,100,9.0,3300,10500,13500,80-100%,yes
+1784,normal,"Caramel Corn Carnival","score 15500 + collect 30 donut",score+collect,4,9x9,60,0,0,33,100,100,7.9,15500,18000,21000,80-100%,yes
+1785,normal,"Caramel Corn Carnival","caramel",caramel,4,9x9,65,43,0,30,100,100,6.7,6000,19000,26000,80-100%,yes
+1786,normal,"Caramel Corn Carnival","caramel + crates",caramel+crates,4,8x8,60,51,2,53,100,100,18.7,11000,23000,26000,80-100%,yes
+1787,normal,"Caramel Corn Carnival","collect 32 lollipop + collect 29 macaron",collect,4,9x9,73,0,0,24,100,100,4.9,4700,11000,15000,80-100%,yes
+1788,normal,"Caramel Corn Carnival","caramel",caramel,4,8x8,60,60,0,37,100,100,10.5,12000,26000,32000,80-100%,yes
+1789,normal,"Caramel Corn Carnival","caramel + crates",caramel+crates,5,9x9,65,33,5,52,100,100,20.4,8500,17500,21000,80-100%,yes
+1790,hard,"Caramel Corn Carnival","crates + collect 32 donut",crates+collect,5,8x9,70,0,8,32,100,100,15.1,4600,10500,14000,55-100%,yes
+1791,relief,"Caramel Corn Carnival","caramel",caramel,4,9x9,71,41,0,38,100,100,10.1,6000,15500,20000,80-100%,yes
+1792,normal,"Caramel Corn Carnival","collect 37 macaron",collect,5,9x9,73,0,0,43,100,100,16.4,5500,12000,15000,80-100%,yes
+1793,normal,"Caramel Corn Carnival","caramel",caramel,5,9x9,73,45,0,44,100,100,20.6,6000,13000,16000,80-100%,yes
+1794,normal,"Caramel Corn Carnival","caramel",caramel,4,8x8,50,48,0,46,100,100,13.3,12000,27000,32000,80-100%,yes
+1795,normal,"Caramel Corn Carnival","caramel",caramel,4,9x9,63,22,0,49,100,100,14.5,5500,18000,22000,80-100%,yes
+1796,normal,"Caramel Corn Carnival","caramel",caramel,4,9x9,69,49,0,33,100,100,10.2,9500,27000,32000,80-100%,yes
+1797,normal,"Caramel Corn Carnival","crates",crates,4,9x9,81,0,11,33,100,100,9.5,6500,23000,32000,80-100%,yes
+1798,normal,"Caramel Corn Carnival","nuts 4",nuts,4,9x9,79,0,0,41,100,100,10.4,9500,25000,36000,80-100%,yes
+1799,normal,"Caramel Corn Carnival","caramel + collect 26 toffee",caramel+collect,4,8x8,60,38,0,32,100,100,11.5,3800,12000,17000,80-100%,yes
+1800,hard,"Caramel Corn Carnival","nuts 3 + crates",nuts+crates,5,8x8,60,0,8,53,90,86,33.0,5000,12000,16000,55-100%,yes
+1801,relief,"Sugar Cloud City","nuts 3",nuts,4,8x8,64,0,0,22,98,98,8.6,6000,24000,41000,80-100%,yes
+1802,normal,"Sugar Cloud City","caramel",caramel,4,9x9,73,57,0,43,100,100,12.6,10500,25000,31000,80-100%,yes
+1803,normal,"Sugar Cloud City","score 15500",score,4,9x9,67,0,0,34,100,100,7.1,15500,17500,19000,80-100%,yes
+1804,normal,"Sugar Cloud City","caramel + crates",caramel+crates,4,9x9,69,49,2,40,100,100,12.0,10500,24000,29000,80-100%,yes
+1805,normal,"Sugar Cloud City","caramel + crates",caramel+crates,4,9x9,76,31,4,38,100,100,10.6,7500,20000,25000,80-100%,yes
+1806,normal,"Sugar Cloud City","score 15500 + collect 27 toffee",score+collect,4,8x8,62,0,0,33,100,100,7.5,15500,18500,21000,80-100%,yes
+1807,normal,"Sugar Cloud City","caramel + collect 30 donut",caramel+collect,4,9x9,77,41,0,39,100,100,11.8,8500,22000,25000,80-100%,yes
+1808,normal,"Sugar Cloud City","collect 34 donut + collect 30 lollipop",collect,4,8x9,64,0,0,26,100,100,6.1,3300,12000,16000,80-100%,yes
+1809,normal,"Sugar Cloud City","collect 39 lollipop",collect,5,9x9,67,0,0,45,100,100,16.4,4600,13000,15000,80-100%,yes
+1810,hard,"Sugar Cloud City","nuts 3 + crates",nuts+crates,4,9x9,55,0,6,32,100,100,11.9,6000,14000,16000,55-100%,yes
+1811,relief,"Sugar Cloud City","crates",crates,4,9x9,69,0,5,27,100,100,6.9,2300,9000,17000,80-100%,yes
+1812,normal,"Sugar Cloud City","nuts 4",nuts,5,9x9,67,0,0,53,92,98,24.6,6500,15000,17000,80-100%,yes
+1813,normal,"Sugar Cloud City","crates",crates,4,8x8,52,0,10,28,100,100,9.4,3300,9500,15500,80-100%,yes
+1814,normal,"Sugar Cloud City","nuts 3 + caramel + collect 27 lollipop",nuts+caramel+collect,4,9x9,63,20,0,43,100,100,15.1,8000,21000,28000,80-100%,yes
+1815,normal,"Sugar Cloud City","caramel",caramel,4,9x9,63,22,0,33,100,100,10.3,5000,14000,20000,80-100%,yes
+1816,normal,"Sugar Cloud City","nuts 3 + caramel",nuts+caramel,4,9x9,73,45,0,38,100,100,10.0,10000,27000,34000,80-100%,yes
+1817,normal,"Sugar Cloud City","nuts 3 + crates + collect 26 toffee",nuts+crates+collect,5,9x9,69,0,9,54,98,96,25.0,8000,18000,22000,80-100%,yes
+1818,normal,"Sugar Cloud City","crates + collect 30 lollipop",crates+collect,4,9x9,69,0,9,33,100,100,13.1,4100,11000,13000,80-100%,yes
+1819,normal,"Sugar Cloud City","collect 30 cupcake + collect 31 donut",collect,4,9x9,69,0,0,27,100,100,6.3,3500,11000,14000,80-100%,yes
+1820,hard,"Sugar Cloud City","caramel + crates",caramel+crates,4,9x9,67,49,2,40,100,100,12.5,10500,26000,30000,55-100%,yes
+1821,relief,"Rock Sugar Ravine","crates",crates,4,9x9,73,0,9,23,100,100,5.9,1700,6000,9000,80-100%,yes
+1822,normal,"Rock Sugar Ravine","nuts 4",nuts,4,9x9,69,0,0,36,100,100,10.4,6000,22000,28000,80-100%,yes
+1823,normal,"Rock Sugar Ravine","score 15500",score,4,9x9,71,0,0,47,100,100,12.4,15500,18000,20000,80-100%,yes
+1824,normal,"Rock Sugar Ravine","collect 39 cupcake",collect,4,9x9,75,0,0,28,100,100,6.9,4800,11500,16000,80-100%,yes
+1825,normal,"Rock Sugar Ravine","collect 37 chocolate",collect,5,8x9,66,0,0,41,100,100,14.1,4400,12500,15500,80-100%,yes
+1826,normal,"Rock Sugar Ravine","crates + collect 26 toffee",crates+collect,4,9x9,57,0,3,23,100,100,5.7,2300,8000,10000,80-100%,yes
+1827,normal,"Rock Sugar Ravine","nuts 3 + crates",nuts+crates,4,9x9,72,0,8,48,100,100,16.0,7500,20000,26000,80-100%,yes
+1828,normal,"Rock Sugar Ravine","crates",crates,5,9x9,59,0,11,29,100,100,11.9,2600,6500,8500,80-100%,yes
+1829,normal,"Rock Sugar Ravine","caramel + crates",caramel+crates,4,9x9,67,26,3,40,100,100,11.7,7500,19500,24000,80-100%,yes
+1830,hard,"Rock Sugar Ravine","caramel + crates",caramel+crates,5,9x9,71,43,4,43,100,100,22.6,6500,17500,19500,55-100%,yes
+1831,relief,"Rock Sugar Ravine","collect 23 lollipop + collect 23 chocolate",collect,4,8x9,72,0,0,23,100,100,4.5,2900,9500,13000,80-100%,yes
+1832,normal,"Rock Sugar Ravine","score 15500 + collect 26 lollipop",score+collect,4,9x9,64,0,0,38,100,100,10.2,15500,17000,19000,80-100%,yes
+1833,normal,"Rock Sugar Ravine","nuts 3 + crates + collect 30 chocolate",nuts+crates+collect,4,9x9,75,0,5,37,100,100,9.7,7000,21000,28000,80-100%,yes
+1834,normal,"Rock Sugar Ravine","caramel",caramel,4,9x9,75,75,0,39,100,100,9.7,14500,34000,41000,80-100%,yes
+1835,normal,"Rock Sugar Ravine","nuts 3 + crates",nuts+crates,4,8x9,47,0,6,35,100,100,12.3,3800,11500,15000,80-100%,yes
+1836,normal,"Rock Sugar Ravine","crates",crates,4,9x9,71,0,8,27,100,100,8.6,2600,7000,10000,80-100%,yes
+1837,normal,"Rock Sugar Ravine","nuts 3 + crates + collect 30 toffee",nuts+crates+collect,4,9x9,77,0,8,40,100,100,10.9,10500,28000,39000,80-100%,yes
+1838,normal,"Rock Sugar Ravine","caramel + crates + collect 28 donut",caramel+crates+collect,4,8x9,62,16,5,36,100,100,11.5,6500,17500,22000,80-100%,yes
+1839,normal,"Rock Sugar Ravine","nuts 4",nuts,4,9x9,65,0,0,35,100,100,10.5,7500,20000,27000,80-100%,yes
+1840,hard,"Rock Sugar Ravine","crates + collect 31 cupcake",crates+collect,5,9x9,69,0,6,33,100,100,13.6,4400,10000,14000,55-100%,yes
+1841,relief,"Syrup Stream","caramel",caramel,4,9x9,75,22,0,27,100,100,7.3,3300,12500,19000,80-100%,yes
+1842,normal,"Syrup Stream","caramel",caramel,4,9x9,73,73,0,36,100,100,9.7,14000,29000,34000,80-100%,yes
+1843,normal,"Syrup Stream","collect 33 lollipop + collect 31 cupcake",collect,5,9x9,69,0,0,41,100,100,16.6,4100,11000,12500,80-100%,yes
+1844,normal,"Syrup Stream","crates",crates,5,9x9,65,0,8,24,100,100,8.2,1700,4100,6000,80-100%,yes
+1845,normal,"Syrup Stream","nuts 3 + crates",nuts+crates,4,9x9,69,0,8,43,100,100,12.4,7000,17000,23000,80-100%,yes
+1846,normal,"Syrup Stream","caramel + crates + collect 26 donut",caramel+crates+collect,4,8x8,50,7,8,31,100,100,10.0,4500,12500,17000,80-100%,yes
+1847,normal,"Syrup Stream","caramel + collect 27 chocolate",caramel+collect,5,8x9,47,21,0,47,100,98,19.6,5000,11000,12500,80-100%,yes
+1848,normal,"Syrup Stream","nuts 3 + caramel + collect 27 macaron",nuts+caramel+collect,4,9x9,61,33,0,42,100,100,13.2,7500,20000,26000,80-100%,yes
+1849,normal,"Syrup Stream","caramel + crates",caramel+crates,5,8x8,56,28,4,53,98,100,22.4,6500,15500,18000,80-100%,yes
+1850,hard,"Syrup Stream","crates + collect 29 toffee",crates+collect,4,9x9,75,0,8,25,100,98,9.5,3500,10500,13000,55-100%,yes
+1851,relief,"Syrup Stream","caramel",caramel,4,9x9,77,24,0,24,100,100,7.5,3600,11500,18000,80-100%,yes
+1852,normal,"Syrup Stream","crates",crates,5,9x9,57,0,7,25,100,100,6.7,2100,5500,8000,80-100%,yes
+1853,normal,"Syrup Stream","collect 42 chocolate",collect,5,9x9,77,0,0,38,100,100,13.5,6000,15500,19000,80-100%,yes
+1854,normal,"Syrup Stream","nuts 3 + caramel + collect 26 cupcake",nuts+caramel+collect,4,8x9,66,41,0,44,100,100,12.4,8500,25000,32000,80-100%,yes
+1855,normal,"Syrup Stream","nuts 3 + collect 27 cupcake",nuts+collect,4,8x9,64,0,0,41,100,100,11.0,7500,21000,28000,80-100%,yes
+1856,normal,"Syrup Stream","crates",crates,5,9x9,69,0,7,26,100,100,11.2,2100,6000,8000,80-100%,yes
+1857,normal,"Syrup Stream","caramel + collect 28 lollipop",caramel+collect,4,9x9,75,75,0,46,100,100,13.1,9500,23000,31000,80-100%,yes
+1858,normal,"Syrup Stream","score 15500",score,4,9x9,63,0,0,33,100,100,7.3,15500,18000,19000,80-100%,yes
+1859,normal,"Syrup Stream","collect 33 toffee + collect 34 chocolate",collect,5,9x9,77,0,0,34,100,100,11.9,4900,12000,15000,80-100%,yes
+1860,hard,"Syrup Stream","nuts 3 + caramel",nuts+caramel,4,9x9,71,69,0,43,100,100,14.4,16500,38000,39000,55-100%,yes
+1861,relief,"Treacle Trail","nuts 3",nuts,4,9x9,77,0,0,37,100,100,7.1,6000,20000,28000,80-100%,yes
+1862,normal,"Treacle Trail","crates + collect 30 macaron",crates+collect,4,9x9,61,0,7,33,100,100,11.3,4800,14500,20000,80-100%,yes
+1863,normal,"Treacle Trail","caramel + collect 30 toffee",caramel+collect,4,9x9,64,35,0,37,100,100,12.5,6500,16000,19500,80-100%,yes
+1864,normal,"Treacle Trail","crates",crates,5,8x9,47,0,6,31,100,98,10.6,2800,6000,8500,80-100%,yes
+1865,normal,"Treacle Trail","score 15500 + collect 29 macaron",score+collect,4,9x9,58,0,0,34,100,100,8.3,15500,17500,18500,80-100%,yes
+1866,normal,"Treacle Trail","crates + collect 28 lollipop",crates+collect,4,9x9,69,0,7,24,100,100,5.6,4000,10000,14000,80-100%,yes
+1867,normal,"Treacle Trail","collect 32 chocolate + collect 32 lollipop",collect,5,9x9,73,0,0,45,100,100,17.3,4700,11500,13500,80-100%,yes
+1868,normal,"Treacle Trail","nuts 3 + caramel + collect 26 toffee",nuts+caramel+collect,4,9x9,69,36,0,40,100,100,11.0,9500,25000,33000,80-100%,yes
+1869,normal,"Treacle Trail","nuts 3 + collect 28 macaron",nuts+collect,4,8x8,52,0,0,38,100,100,10.2,6000,15000,20000,80-100%,yes
+1870,hard,"Treacle Trail","caramel + crates",caramel+crates,5,9x9,73,41,7,38,92,100,18.2,6500,14500,19000,55-100%,yes
+1871,relief,"Treacle Trail","crates",crates,4,9x9,65,0,6,53,100,98,17.1,4800,12000,14000,80-100%,yes
+1872,normal,"Treacle Trail","nuts 3 + caramel",nuts+caramel,4,9x9,77,40,0,49,100,100,16.0,10500,26000,30000,80-100%,yes
+1873,normal,"Treacle Trail","score 15500 + collect 27 cupcake",score+collect,4,9x9,57,0,0,32,100,100,7.9,15500,18000,20000,80-100%,yes
+1874,normal,"Treacle Trail","nuts 3 + caramel",nuts+caramel,4,8x8,60,38,0,38,100,100,12.1,8000,21000,28000,80-100%,yes
+1875,normal,"Treacle Trail","collect 29 toffee + collect 32 cupcake",collect,4,9x9,56,0,0,28,100,100,7.0,4100,11000,13000,80-100%,yes
+1876,normal,"Treacle Trail","caramel",caramel,4,9x9,73,41,0,27,100,100,7.8,5000,13500,18500,80-100%,yes
+1877,normal,"Treacle Trail","caramel + collect 30 macaron",caramel+collect,4,9x9,63,29,0,37,100,100,9.9,7000,17500,23000,80-100%,yes
+1878,normal,"Treacle Trail","caramel + crates + collect 26 macaron",caramel+crates+collect,4,9x9,77,45,4,35,100,100,9.6,7500,25000,34000,80-100%,yes
+1879,normal,"Treacle Trail","crates",crates,4,9x9,57,0,9,20,100,100,5.8,1300,6000,9000,80-100%,yes
+1880,hard,"Treacle Trail","nuts 3 + crates",nuts+crates,5,9x9,69,0,7,54,92,98,31.9,9000,17500,20000,55-100%,yes
+1881,relief,"Shortbread Shack","score 10000",score,4,9x9,73,0,0,24,100,100,4.6,10000,12500,14500,80-100%,yes
+1882,normal,"Shortbread Shack","crates + collect 27 chocolate",crates+collect,4,8x9,56,0,3,23,100,100,5.9,2900,10000,14000,80-100%,yes
+1883,normal,"Shortbread Shack","nuts 3 + crates + collect 30 donut",nuts+crates+collect,4,9x9,77,0,8,39,100,100,14.3,6000,18000,24000,80-100%,yes
+1884,normal,"Shortbread Shack","collect 29 donut + collect 32 macaron",collect,4,9x9,58,0,0,27,100,100,6.4,4100,12000,14000,80-100%,yes
+1885,normal,"Shortbread Shack","collect 42 chocolate",collect,5,9x9,58,0,0,48,100,100,18.2,5500,13500,16500,80-100%,yes
+1886,normal,"Shortbread Shack","nuts 3 + crates",nuts+crates,5,9x9,69,0,9,52,98,100,23.0,7500,18000,24000,80-100%,yes
+1887,normal,"Shortbread Shack","nuts 4",nuts,4,9x9,73,0,0,38,100,100,11.2,6500,21000,29000,80-100%,yes
+1888,normal,"Shortbread Shack","crates",crates,5,9x9,63,0,3,20,100,100,6.2,1100,3200,4200,80-100%,yes
+1889,normal,"Shortbread Shack","nuts 3 + collect 27 lollipop",nuts+collect,4,9x9,77,0,0,33,100,100,10.4,7500,21000,29000,80-100%,yes
+1890,hard,"Shortbread Shack","nuts 3 + caramel",nuts+caramel,4,9x9,76,60,0,38,100,100,13.0,13000,34000,38000,55-100%,yes
+1891,relief,"Shortbread Shack","score 10000",score,4,8x9,56,0,0,26,100,100,5.4,10000,12000,14000,80-100%,yes
+1892,normal,"Shortbread Shack","caramel",caramel,5,8x9,72,72,0,48,100,100,20.9,8500,20000,26000,80-100%,yes
+1893,normal,"Shortbread Shack","nuts 3 + collect 27 chocolate",nuts+collect,4,9x9,74,0,0,38,100,100,10.5,6500,18500,22000,80-100%,yes
+1894,normal,"Shortbread Shack","caramel",caramel,4,9x9,64,40,0,35,100,100,10.7,5500,14000,17500,80-100%,yes
+1895,normal,"Shortbread Shack","crates",crates,5,8x9,66,0,6,23,100,100,7.9,1800,4300,6500,80-100%,yes
+1896,normal,"Shortbread Shack","crates",crates,5,9x9,71,0,8,30,100,100,13.1,2700,7500,11500,80-100%,yes
+1897,normal,"Shortbread Shack","nuts 3 + caramel + collect 30 donut",nuts+caramel+collect,4,8x8,52,39,0,43,100,100,12.3,9000,21000,27000,80-100%,yes
+1898,normal,"Shortbread Shack","caramel + collect 28 chocolate",caramel+collect,4,9x9,69,69,0,38,100,100,10.2,8500,24000,37000,80-100%,yes
+1899,normal,"Shortbread Shack","collect 41 macaron",collect,5,9x9,77,0,0,35,100,100,12.0,5500,14500,17000,80-100%,yes
+1900,hard,"Shortbread Shack","caramel + collect 32 macaron",caramel+collect,4,9x9,70,70,0,42,100,100,20.9,11500,23000,25000,55-100%,yes
+1901,relief,"Wafer Way","nuts 3",nuts,4,9x9,65,0,0,42,100,100,9.2,6500,19500,27000,80-100%,yes
+1902,normal,"Wafer Way","caramel + crates + collect 27 macaron",caramel+crates+collect,4,9x9,69,39,3,35,100,100,9.5,7500,19000,24000,80-100%,yes
+1903,normal,"Wafer Way","nuts 3 + collect 29 macaron",nuts+collect,4,8x8,60,0,0,52,100,100,15.2,6500,17500,20000,80-100%,yes
+1904,normal,"Wafer Way","caramel + crates",caramel+crates,4,9x9,71,37,4,41,100,100,12.8,7500,18000,21000,80-100%,yes
+1905,normal,"Wafer Way","nuts 3 + caramel + collect 30 toffee",nuts+caramel+collect,4,9x9,61,59,0,42,100,100,14.4,10500,24000,30000,80-100%,yes
+1906,normal,"Wafer Way","score 15500",score,4,9x9,77,0,0,31,100,100,7.1,15500,18000,20000,80-100%,yes
+1907,normal,"Wafer Way","collect 34 toffee + collect 29 chocolate",collect,4,9x9,57,0,0,26,100,100,6.1,4700,12500,17000,80-100%,yes
+1908,normal,"Wafer Way","collect 36 chocolate",collect,4,9x9,65,0,0,24,100,100,5.7,4100,11500,15000,80-100%,yes
+1909,normal,"Wafer Way","caramel",caramel,4,9x9,72,56,0,53,100,100,16.1,11500,25000,28000,80-100%,yes
+1910,hard,"Wafer Way","crates + collect 30 chocolate",crates+collect,5,9x9,81,0,12,36,100,96,17.6,4900,13000,15000,55-100%,yes
+1911,relief,"Wafer Way","crates",crates,4,9x9,67,0,5,24,100,100,6.0,1900,6500,10000,80-100%,yes
+1912,normal,"Wafer Way","caramel + crates",caramel+crates,4,9x9,75,26,8,39,100,100,9.8,10000,24000,32000,80-100%,yes
+1913,normal,"Wafer Way","nuts 3 + caramel + collect 29 chocolate",nuts+caramel+collect,4,9x9,72,38,0,41,100,100,12.3,10000,26000,37000,80-100%,yes
+1914,normal,"Wafer Way","nuts 2 + caramel + collect 25 toffee",nuts+caramel+collect,4,9x9,67,34,0,47,100,100,13.2,9000,27000,37000,80-100%,yes
+1915,normal,"Wafer Way","score 15500 + collect 30 toffee",score+collect,4,9x9,69,0,0,29,100,100,6.1,15500,17500,21000,80-100%,yes
+1916,normal,"Wafer Way","nuts 3 + crates + collect 29 chocolate",nuts+crates+collect,5,9x9,63,0,5,54,98,100,24.2,8500,17000,21000,80-100%,yes
+1917,normal,"Wafer Way","crates + collect 28 lollipop",crates+collect,5,9x9,77,0,10,40,100,98,15.7,3900,11500,14000,80-100%,yes
+1918,normal,"Wafer Way","collect 39 toffee",collect,4,9x9,61,0,0,29,100,100,7.7,4200,12500,16500,80-100%,yes
+1919,normal,"Wafer Way","caramel",caramel,4,9x9,63,31,0,25,100,100,6.2,3100,12000,14500,80-100%,yes
+1920,hard,"Wafer Way","caramel + collect 31 chocolate",caramel+collect,4,9x9,71,39,0,41,98,100,14.9,12000,29000,41000,55-100%,yes
+1921,relief,"Oat Cookie Orchard","crates",crates,4,8x9,56,0,7,21,100,100,5.4,1400,4300,8000,80-100%,yes
+1922,normal,"Oat Cookie Orchard","score 15500",score,4,8x9,47,0,0,41,100,100,9.8,15500,18000,20000,80-100%,yes
+1923,normal,"Oat Cookie Orchard","score 15500 + collect 27 chocolate",score+collect,4,9x9,72,0,0,28,100,100,5.6,15500,18000,19500,80-100%,yes
+1924,normal,"Oat Cookie Orchard","caramel + collect 29 chocolate",caramel+collect,4,9x9,65,45,0,29,100,100,7.2,6500,16000,20000,80-100%,yes
+1925,normal,"Oat Cookie Orchard","crates + collect 27 donut",crates+collect,4,9x9,67,0,7,25,100,100,6.4,3600,10000,14000,80-100%,yes
+1926,normal,"Oat Cookie Orchard","nuts 3 + crates",nuts+crates,5,9x9,73,0,8,54,100,100,27.2,7500,19500,22000,80-100%,yes
+1927,normal,"Oat Cookie Orchard","crates",crates,4,9x9,69,0,10,21,100,100,4.8,1500,5500,8500,80-100%,yes
+1928,normal,"Oat Cookie Orchard","caramel + crates",caramel+crates,4,9x9,71,40,2,47,100,100,18.0,8500,19000,24000,80-100%,yes
+1929,normal,"Oat Cookie Orchard","nuts 3 + caramel + collect 29 donut",nuts+caramel+collect,4,8x8,52,25,0,35,100,100,13.6,7500,15500,22000,80-100%,yes
+1930,hard,"Oat Cookie Orchard","nuts 3 + caramel + crates",nuts+caramel+crates,5,8x8,60,29,5,48,96,96,25.7,9000,17500,22000,55-100%,yes
+1931,relief,"Oat Cookie Orchard","collect 22 lollipop + collect 23 macaron",collect,4,8x8,60,0,0,20,100,100,7.5,2200,9000,14500,80-100%,yes
+1932,normal,"Oat Cookie Orchard","nuts 3 + crates + collect 29 donut",nuts+crates+collect,4,9x9,55,0,10,40,100,100,12.7,6000,16500,23000,80-100%,yes
+1933,normal,"Oat Cookie Orchard","crates + collect 27 lollipop",crates+collect,4,9x9,69,0,8,24,100,100,5.9,3700,12000,15000,80-100%,yes
+1934,normal,"Oat Cookie Orchard","collect 29 toffee + collect 32 cupcake",collect,5,8x8,52,0,0,39,100,100,15.2,5500,11500,13500,80-100%,yes
+1935,normal,"Oat Cookie Orchard","crates + collect 30 cupcake",crates+collect,4,9x9,55,0,8,26,100,100,7.9,3200,11000,14500,80-100%,yes
+1936,normal,"Oat Cookie Orchard","caramel + crates",caramel+crates,5,9x9,73,45,6,42,100,100,16.0,6500,15500,19500,80-100%,yes
+1937,normal,"Oat Cookie Orchard","caramel",caramel,4,8x9,72,72,0,33,100,100,8.0,7500,23000,28000,80-100%,yes
+1938,normal,"Oat Cookie Orchard","nuts 3 + crates",nuts+crates,4,9x9,69,0,4,55,100,100,19.3,7500,19000,24000,80-100%,yes
+1939,normal,"Oat Cookie Orchard","crates",crates,5,9x9,69,0,8,43,96,100,17.7,4000,9500,10500,80-100%,yes
+1940,hard,"Oat Cookie Orchard","caramel + crates + collect 29 toffee",caramel+crates+collect,4,8x8,60,38,6,34,100,100,9.8,11500,24000,30000,55-100%,yes
+1941,relief,"Rice Pudding Retreat","score 10000",score,4,8x9,47,0,0,29,100,100,6.9,10000,12000,14500,80-100%,yes
+1942,normal,"Rice Pudding Retreat","caramel + crates",caramel+crates,4,9x9,73,53,2,45,100,100,13.4,14500,31000,37000,80-100%,yes
+1943,normal,"Rice Pudding Retreat","caramel",caramel,4,8x9,47,38,0,46,100,100,16.1,9500,21000,25000,80-100%,yes
+1944,normal,"Rice Pudding Retreat","caramel + crates",caramel+crates,4,8x8,64,40,6,30,100,100,7.7,7000,17500,23000,80-100%,yes
+1945,normal,"Rice Pudding Retreat","crates",crates,4,9x9,77,0,6,21,100,100,5.3,1600,6000,8000,80-100%,yes
+1946,normal,"Rice Pudding Retreat","collect 33 cupcake + collect 29 toffee",collect,4,9x9,65,0,0,25,100,100,5.7,4600,13000,15500,80-100%,yes
+1947,normal,"Rice Pudding Retreat","crates",crates,4,9x9,72,0,8,33,100,100,11.1,3300,10000,12000,80-100%,yes
+1948,normal,"Rice Pudding Retreat","nuts 3 + crates + collect 29 toffee",nuts+crates+collect,4,9x9,63,0,12,54,100,100,16.6,7500,18000,26000,80-100%,yes
+1949,normal,"Rice Pudding Retreat","crates + collect 28 macaron",crates+collect,5,9x9,69,0,9,35,100,100,12.5,4400,10500,13500,80-100%,yes
+1950,hard,"Rice Pudding Retreat","caramel + collect 28 chocolate",caramel+collect,5,8x9,52,42,0,55,92,88,29.7,9500,22000,25000,55-100%,yes
+1951,relief,"Rice Pudding Retreat","caramel",caramel,4,8x8,64,64,0,35,100,100,9.4,7500,20000,27000,80-100%,yes
+1952,normal,"Rice Pudding Retreat","nuts 3 + collect 27 chocolate",nuts+collect,4,9x9,75,0,0,47,100,100,14.1,7500,22000,26000,80-100%,yes
+1953,normal,"Rice Pudding Retreat","crates + collect 28 cupcake",crates+collect,4,8x9,56,0,3,23,100,100,5.6,2400,9000,13500,80-100%,yes
+1954,normal,"Rice Pudding Retreat","nuts 4",nuts,4,8x9,62,0,0,35,100,100,11.3,6500,19000,28000,80-100%,yes
+1955,normal,"Rice Pudding Retreat","crates",crates,4,9x9,75,0,10,27,100,100,8.7,2900,9000,14500,80-100%,yes
+1956,normal,"Rice Pudding Retreat","nuts 4",nuts,4,9x9,61,0,0,39,100,100,11.6,5500,20000,24000,80-100%,yes
+1957,normal,"Rice Pudding Retreat","score 15500",score,4,9x9,63,0,0,33,100,100,6.9,15500,18500,20000,80-100%,yes
+1958,normal,"Rice Pudding Retreat","collect 38 chocolate",collect,4,8x8,60,0,0,26,100,100,5.7,5000,13500,17500,80-100%,yes
+1959,normal,"Rice Pudding Retreat","collect 33 chocolate + collect 29 macaron",collect,4,9x9,77,0,0,26,100,100,5.7,3900,11500,15000,80-100%,yes
+1960,hard,"Rice Pudding Retreat","nuts 3 + crates",nuts+crates,5,9x9,69,0,6,49,96,96,21.6,7000,16500,18500,55-100%,yes
+1961,relief,"Hot Cocoa Cabin","nuts 3",nuts,4,8x9,54,0,0,23,100,100,9.6,3600,16000,24000,80-100%,yes
+1962,normal,"Hot Cocoa Cabin","nuts 3 + collect 30 donut",nuts+collect,4,9x9,69,0,0,31,100,100,8.7,6000,17500,22000,80-100%,yes
+1963,normal,"Hot Cocoa Cabin","caramel + crates + collect 30 macaron",caramel+crates+collect,4,9x9,81,45,4,27,100,100,6.9,8000,21000,29000,80-100%,yes
+1964,normal,"Hot Cocoa Cabin","score 15500 + collect 30 toffee",score+collect,5,9x9,67,0,0,48,100,100,17.1,15500,17500,20000,80-100%,yes
+1965,normal,"Hot Cocoa Cabin","crates + collect 28 cupcake",crates+collect,4,9x9,65,0,11,27,100,100,8.8,4600,12000,19500,80-100%,yes
+1966,normal,"Hot Cocoa Cabin","score 15500 + collect 29 donut",score+collect,5,8x8,60,0,0,53,100,100,20.7,15500,18000,21000,80-100%,yes
+1967,normal,"Hot Cocoa Cabin","collect 41 cupcake",collect,4,8x9,56,0,0,29,100,100,7.7,4200,14000,16500,80-100%,yes
+1968,normal,"Hot Cocoa Cabin","caramel",caramel,4,9x9,77,77,0,35,100,100,8.6,13000,33000,39000,80-100%,yes
+1969,normal,"Hot Cocoa Cabin","caramel",caramel,4,8x8,60,30,0,28,100,100,7.3,3800,14000,20000,80-100%,yes
+1970,hard,"Hot Cocoa Cabin","caramel + collect 28 lollipop",caramel+collect,4,9x9,72,72,0,47,100,100,19.5,10000,24000,28000,55-100%,yes
+1971,relief,"Hot Cocoa Cabin","crates",crates,4,9x9,63,0,7,40,100,100,9.9,3000,8000,9000,80-100%,yes
+1972,normal,"Hot Cocoa Cabin","nuts 3 + crates + collect 28 cupcake",nuts+crates+collect,5,9x9,69,0,10,52,98,98,23.0,7000,18000,21000,80-100%,yes
+1973,normal,"Hot Cocoa Cabin","crates + collect 26 donut",crates+collect,4,9x9,77,0,9,23,100,100,6.2,4600,12500,19500,80-100%,yes
+1974,normal,"Hot Cocoa Cabin","collect 37 cupcake",collect,4,9x9,69,0,0,33,100,100,9.0,4200,11500,14500,80-100%,yes
+1975,normal,"Hot Cocoa Cabin","collect 34 cupcake + collect 33 macaron",collect,5,9x9,73,0,0,37,100,100,12.9,5500,12000,16000,80-100%,yes
+1976,normal,"Hot Cocoa Cabin","caramel + collect 30 chocolate",caramel+collect,4,9x9,61,18,0,31,100,100,9.7,5000,14000,20000,80-100%,yes
+1977,normal,"Hot Cocoa Cabin","caramel",caramel,4,9x9,65,37,0,46,100,100,15.7,5000,12000,15000,80-100%,yes
+1978,normal,"Hot Cocoa Cabin","nuts 4",nuts,4,9x9,76,0,0,51,100,100,13.4,8000,30000,40000,80-100%,yes
+1979,normal,"Hot Cocoa Cabin","caramel + crates + collect 28 donut",caramel+crates+collect,4,8x9,56,38,2,29,100,100,8.3,5500,14000,18500,80-100%,yes
+1980,hard,"Hot Cocoa Cabin","caramel + collect 28 lollipop",caramel+collect,4,9x9,75,49,0,25,100,100,8.9,9500,22000,24000,55-100%,yes
+1981,relief,"Fondue Fort","collect 32 donut",collect,4,9x9,69,0,0,25,100,100,4.9,4400,11500,15000,80-100%,yes
+1982,normal,"Fondue Fort","caramel + crates",caramel+crates,4,9x9,75,59,2,33,100,100,8.2,11500,31000,37000,80-100%,yes
+1983,normal,"Fondue Fort","caramel",caramel,4,9x9,77,41,0,42,100,100,10.2,8000,23000,28000,80-100%,yes
+1984,normal,"Fondue Fort","score 15500 + collect 30 toffee",score+collect,5,9x9,76,0,0,48,100,100,17.0,15500,17500,20000,80-100%,yes
+1985,normal,"Fondue Fort","caramel",caramel,4,9x9,67,67,0,52,100,100,12.9,11000,26000,33000,80-100%,yes
+1986,normal,"Fondue Fort","nuts 4",nuts,4,9x9,63,0,0,55,100,100,14.8,8000,19000,24000,80-100%,yes
+1987,normal,"Fondue Fort","nuts 3 + crates",nuts+crates,4,9x9,65,0,9,41,100,100,11.2,7500,22000,27000,80-100%,yes
+1988,normal,"Fondue Fort","score 15500 + collect 30 toffee",score+collect,4,9x9,69,0,0,30,100,100,6.3,15500,18000,19000,80-100%,yes
+1989,normal,"Fondue Fort","score 15500",score,4,9x9,65,0,0,27,100,100,5.7,15500,18000,21000,80-100%,yes
+1990,hard,"Fondue Fort","nuts 3 + caramel",nuts+caramel,4,9x9,73,71,0,36,100,100,13.3,14500,36000,43000,55-100%,yes
+1991,relief,"Fondue Fort","caramel",caramel,4,9x9,75,39,0,40,100,100,10.3,6000,18500,22000,80-100%,yes
+1992,normal,"Fondue Fort","nuts 3 + collect 27 cupcake",nuts+collect,4,8x9,56,0,0,33,100,100,10.8,5500,13500,15500,80-100%,yes
+1993,normal,"Fondue Fort","caramel + crates + collect 27 chocolate",caramel+crates+collect,5,9x9,75,43,2,44,100,100,18.6,6000,16000,20000,80-100%,yes
+1994,normal,"Fondue Fort","caramel",caramel,5,8x9,68,56,0,55,100,100,25.9,10500,25000,29000,80-100%,yes
+1995,normal,"Fondue Fort","caramel + crates",caramel+crates,4,8x8,56,28,5,39,100,100,11.7,7000,19000,24000,80-100%,yes
+1996,normal,"Fondue Fort","score 15500 + collect 30 lollipop",score+collect,4,9x9,71,0,0,47,100,100,13.3,15500,18500,20000,80-100%,yes
+1997,normal,"Fondue Fort","collect 36 cupcake",collect,5,9x9,76,0,0,38,100,100,14.4,5000,11500,14500,80-100%,yes
+1998,normal,"Fondue Fort","nuts 3 + caramel",nuts+caramel,4,8x9,56,33,0,39,100,100,12.9,9000,19500,25000,80-100%,yes
+1999,normal,"Fondue Fort","nuts 3 + crates + collect 30 toffee",nuts+crates+collect,4,9x9,77,0,4,41,100,100,12.3,8000,18500,22000,80-100%,yes
+2000,hard,"Fondue Fort","caramel + crates",caramel+crates,5,9x9,65,37,5,37,96,100,17.8,5500,13000,14500,55-100%,yes
+2001,relief,"Nutmeg Nest","caramel",caramel,4,9x9,71,31,0,38,100,100,12.0,3800,12000,16000,80-100%,yes
+2002,normal,"Nutmeg Nest","nuts 4",nuts,4,9x9,69,0,0,43,100,100,11.6,6000,26000,31000,80-100%,yes
+2003,normal,"Nutmeg Nest","caramel + crates",caramel+crates,4,9x9,73,37,4,46,100,100,12.9,8000,23000,28000,80-100%,yes
+2004,normal,"Nutmeg Nest","score 15500 + collect 29 toffee",score+collect,4,9x9,69,0,0,45,100,100,12.9,15500,18500,22000,80-100%,yes
+2005,normal,"Nutmeg Nest","caramel + crates + collect 28 donut",caramel+crates+collect,4,9x9,75,41,2,31,100,100,7.9,5500,17500,21000,80-100%,yes
+2006,normal,"Nutmeg Nest","nuts 3 + caramel",nuts+caramel,4,9x9,67,43,0,41,100,100,10.7,9000,24000,30000,80-100%,yes
+2007,normal,"Nutmeg Nest","collect 32 cupcake + collect 32 donut",collect,4,9x9,63,0,0,28,100,100,5.8,3900,11000,13500,80-100%,yes
+2008,normal,"Nutmeg Nest","crates + collect 30 donut",crates+collect,4,8x8,60,0,13,26,100,100,7.2,3700,11000,14500,80-100%,yes
+2009,normal,"Nutmeg Nest","nuts 3 + crates",nuts+crates,5,8x9,66,0,8,54,98,96,22.1,8500,18000,24000,80-100%,yes
+2010,hard,"Nutmeg Nest","nuts 3 + crates",nuts+crates,5,8x9,68,0,9,46,94,96,22.3,6000,16500,18500,55-100%,yes
+2011,relief,"Nutmeg Nest","crates",crates,4,9x9,61,0,4,27,100,100,6.2,2300,8500,11500,80-100%,yes
+2012,normal,"Nutmeg Nest","score 15500 + collect 27 lollipop",score+collect,5,9x9,59,0,0,55,100,100,23.5,15500,18000,20000,80-100%,yes
+2013,normal,"Nutmeg Nest","score 15500",score,4,9x9,73,0,0,35,100,100,7.9,15500,18000,20000,80-100%,yes
+2014,normal,"Nutmeg Nest","nuts 3 + caramel",nuts+caramel,4,9x9,68,66,0,54,100,100,12.4,14500,32000,40000,80-100%,yes
+2015,normal,"Nutmeg Nest","nuts 3 + crates + collect 29 donut",nuts+crates+collect,4,8x8,50,0,6,42,100,100,12.2,6500,17500,23000,80-100%,yes
+2016,normal,"Nutmeg Nest","collect 33 lollipop + collect 32 chocolate",collect,4,8x8,64,0,0,26,100,100,5.8,3500,13000,15500,80-100%,yes
+2017,normal,"Nutmeg Nest","collect 31 macaron + collect 31 cupcake",collect,4,9x9,76,0,0,25,100,100,5.1,4000,11500,14500,80-100%,yes
+2018,normal,"Nutmeg Nest","score 15500 + collect 27 macaron",score+collect,4,8x8,58,0,0,30,100,100,7.7,15500,18000,20000,80-100%,yes
+2019,normal,"Nutmeg Nest","nuts 3 + collect 30 toffee",nuts+collect,5,8x8,52,0,0,50,98,100,24.0,7000,15000,18000,80-100%,yes
+2020,hard,"Nutmeg Nest","caramel + collect 28 macaron",caramel+collect,5,9x9,69,39,0,54,98,100,31.1,8500,20000,23000,55-100%,yes
+2021,relief,"Ginger Snap Gallery","collect 22 toffee + collect 22 lollipop",collect,4,9x9,61,0,0,23,100,100,5.0,2100,8500,10500,80-100%,yes
+2022,normal,"Ginger Snap Gallery","collect 36 macaron",collect,4,9x9,73,0,0,25,100,100,5.1,3600,13000,17000,80-100%,yes
+2023,normal,"Ginger Snap Gallery","collect 32 lollipop + collect 33 macaron",collect,4,9x9,57,0,0,26,100,100,6.6,4000,12500,16500,80-100%,yes
+2024,normal,"Ginger Snap Gallery","crates + collect 28 lollipop",crates+collect,4,9x9,61,0,9,29,100,100,9.4,3800,11000,15000,80-100%,yes
+2025,normal,"Ginger Snap Gallery","collect 40 toffee",collect,4,9x9,55,0,0,30,100,100,8.1,5500,13000,18500,80-100%,yes
+2026,normal,"Ginger Snap Gallery","crates",crates,5,9x9,57,0,4,31,100,98,10.8,2400,7500,11000,80-100%,yes
+2027,normal,"Ginger Snap Gallery","nuts 3 + collect 26 donut",nuts+collect,4,9x9,57,0,0,36,100,100,10.2,4200,14500,19500,80-100%,yes
+2028,normal,"Ginger Snap Gallery","nuts 3 + caramel + collect 28 toffee",nuts+caramel+collect,4,9x9,67,34,0,51,100,100,16.6,11000,25000,30000,80-100%,yes
+2029,normal,"Ginger Snap Gallery","nuts 4",nuts,4,9x9,75,0,0,38,100,100,13.5,7000,18000,22000,80-100%,yes
+2030,hard,"Ginger Snap Gallery","caramel + crates",caramel+crates,5,9x9,62,38,4,49,98,98,26.1,6500,13500,15500,55-100%,yes
+2031,relief,"Ginger Snap Gallery","collect 25 chocolate + collect 21 lollipop",collect,4,9x9,69,0,0,26,100,100,5.3,2900,9000,11000,80-100%,yes
+2032,normal,"Ginger Snap Gallery","nuts 3 + caramel",nuts+caramel,4,8x8,60,38,0,37,100,100,10.4,8500,23000,28000,80-100%,yes
+2033,normal,"Ginger Snap Gallery","nuts 3 + crates + collect 30 toffee",nuts+crates+collect,4,9x9,57,0,10,46,98,100,14.5,6500,19500,25000,80-100%,yes
+2034,normal,"Ginger Snap Gallery","caramel",caramel,4,9x9,63,33,0,45,100,100,14.5,7500,24000,34000,80-100%,yes
+2035,normal,"Ginger Snap Gallery","collect 39 donut",collect,5,9x9,61,0,0,41,100,100,14.8,5500,12500,16500,80-100%,yes
+2036,normal,"Ginger Snap Gallery","nuts 3 + caramel + collect 26 chocolate",nuts+caramel+collect,4,9x9,69,67,0,46,100,100,12.7,12500,29000,38000,80-100%,yes
+2037,normal,"Ginger Snap Gallery","caramel + collect 29 cupcake",caramel+collect,4,9x9,75,32,0,40,100,100,13.0,5000,19000,25000,80-100%,yes
+2038,normal,"Ginger Snap Gallery","crates",crates,4,8x8,60,0,10,25,100,100,9.0,3300,8500,14000,80-100%,yes
+2039,normal,"Ginger Snap Gallery","nuts 4",nuts,4,9x9,75,0,0,44,100,100,13.4,7500,21000,26000,80-100%,yes
+2040,hard,"Ginger Snap Gallery","nuts 3 + caramel",nuts+caramel,4,9x9,71,69,0,45,100,100,16.6,18000,36000,46000,55-100%,yes
+2041,relief,"Rainbow Cake Road","score 10000",score,4,9x9,72,0,0,32,100,100,7.5,10000,13000,14500,80-100%,yes
+2042,normal,"Rainbow Cake Road","caramel",caramel,5,9x9,73,41,0,44,100,100,15.4,7500,16500,20000,80-100%,yes
+2043,normal,"Rainbow Cake Road","nuts 3 + collect 30 donut",nuts+collect,4,8x8,52,0,0,38,100,100,12.0,6000,15000,22000,80-100%,yes
+2044,normal,"Rainbow Cake Road","crates + collect 27 donut",crates+collect,4,8x8,60,0,13,23,100,100,6.3,3400,10000,15500,80-100%,yes
+2045,normal,"Rainbow Cake Road","nuts 4",nuts,4,8x9,66,0,0,38,100,100,10.0,7000,19000,27000,80-100%,yes
+2046,normal,"Rainbow Cake Road","crates",crates,5,9x9,75,0,8,30,100,98,14.2,3500,9000,12000,80-100%,yes
+2047,normal,"Rainbow Cake Road","nuts 4",nuts,4,9x9,69,0,0,36,100,100,11.9,7000,18000,26000,80-100%,yes
+2048,normal,"Rainbow Cake Road","crates + collect 30 macaron",crates+collect,4,9x9,61,0,6,25,100,100,6.2,3100,10000,14000,80-100%,yes
+2049,normal,"Rainbow Cake Road","collect 33 lollipop + collect 31 macaron",collect,4,8x9,66,0,0,26,100,100,5.5,4700,12000,14500,80-100%,yes
+2050,hard,"Rainbow Cake Road","caramel + collect 31 donut",caramel+collect,5,9x9,77,65,0,48,98,98,25.6,12500,27000,31000,55-100%,yes
+2051,relief,"Rainbow Cake Road","caramel",caramel,4,9x9,71,49,0,27,100,100,7.6,4900,14500,20000,80-100%,yes
+2052,normal,"Rainbow Cake Road","caramel + crates + collect 28 lollipop",caramel+crates+collect,4,9x9,65,35,2,31,100,100,8.4,5500,12500,17000,80-100%,yes
+2053,normal,"Rainbow Cake Road","caramel + collect 27 lollipop",caramel+collect,4,9x9,79,79,0,34,100,100,8.2,9500,29000,39000,80-100%,yes
+2054,normal,"Rainbow Cake Road","crates",crates,4,9x9,81,0,8,29,100,100,8.6,6000,20000,26000,80-100%,yes
+2055,normal,"Rainbow Cake Road","caramel + collect 28 toffee",caramel+collect,4,8x8,58,36,0,42,100,100,12.8,4700,14000,16500,80-100%,yes
+2056,normal,"Rainbow Cake Road","crates + collect 30 chocolate",crates+collect,4,9x9,75,0,12,24,100,100,6.4,3800,13000,18500,80-100%,yes
+2057,normal,"Rainbow Cake Road","caramel + crates",caramel+crates,4,9x9,65,49,4,41,100,100,12.6,9000,24000,33000,80-100%,yes
+2058,normal,"Rainbow Cake Road","collect 36 cupcake",collect,5,9x9,66,0,0,46,100,100,20.1,4800,11000,12500,80-100%,yes
+2059,normal,"Rainbow Cake Road","caramel + collect 26 toffee",caramel+collect,4,9x9,57,57,0,35,100,100,9.6,8000,20000,28000,80-100%,yes
+2060,hard,"Rainbow Cake Road","crates + collect 29 donut",crates+collect,5,9x9,61,0,8,34,98,100,17.7,3800,10000,12500,55-100%,yes
+2061,relief,"Birthday Cake Hall","nuts 3",nuts,4,9x9,67,0,0,38,100,100,8.6,6000,19000,26000,80-100%,yes
+2062,normal,"Birthday Cake Hall","crates",crates,4,9x9,61,0,6,23,100,100,7.1,2100,8000,12000,80-100%,yes
+2063,normal,"Birthday Cake Hall","caramel + collect 30 macaron",caramel+collect,5,9x9,61,61,0,52,98,98,24.4,8000,19000,22000,80-100%,yes
+2064,normal,"Birthday Cake Hall","score 15500",score,4,9x9,65,0,0,43,100,100,12.7,15500,17500,19500,80-100%,yes
+2065,normal,"Birthday Cake Hall","nuts 3 + crates + collect 27 macaron",nuts+crates+collect,4,8x9,65,0,7,40,100,100,10.7,7000,19500,29000,80-100%,yes
+2066,normal,"Birthday Cake Hall","collect 38 donut",collect,4,9x9,75,0,0,27,100,100,7.0,4000,11500,14500,80-100%,yes
+2067,normal,"Birthday Cake Hall","nuts 2 + crates + collect 26 toffee",nuts+crates+collect,4,9x9,67,0,9,36,98,100,11.8,4500,13500,17000,80-100%,yes
+2068,normal,"Birthday Cake Hall","caramel + crates + collect 30 lollipop",caramel+crates+collect,4,8x9,47,10,7,39,100,100,13.9,4600,12500,20000,80-100%,yes
+2069,normal,"Birthday Cake Hall","crates",crates,5,8x9,72,0,10,20,100,100,7.1,1300,5000,7000,80-100%,yes
+2070,hard,"Birthday Cake Hall","nuts 3 + crates",nuts+crates,5,8x9,47,0,9,52,94,94,26.6,5500,12500,15000,55-100%,yes
+2071,relief,"Birthday Cake Hall","collect 31 cupcake",collect,4,9x9,64,0,0,30,100,100,6.3,3500,10500,13500,80-100%,yes
+2072,normal,"Birthday Cake Hall","crates + collect 26 macaron",crates+collect,5,9x9,72,0,10,46,100,98,20.1,5000,12500,14500,80-100%,yes
+2073,normal,"Birthday Cake Hall","collect 36 donut",collect,4,8x9,66,0,0,24,100,100,5.7,3900,12000,15500,80-100%,yes
+2074,normal,"Birthday Cake Hall","score 15500",score,4,9x9,69,0,0,42,100,100,11.1,15500,18500,20000,80-100%,yes
+2075,normal,"Birthday Cake Hall","caramel",caramel,4,9x9,75,59,0,35,100,100,9.5,10000,28000,37000,80-100%,yes
+2076,normal,"Birthday Cake Hall","caramel + crates + collect 26 donut",caramel+crates+collect,4,9x9,67,27,5,51,100,100,13.5,7500,21000,26000,80-100%,yes
+2077,normal,"Birthday Cake Hall","nuts 3 + collect 26 macaron",nuts+collect,4,9x9,73,0,0,37,100,100,9.7,6000,21000,28000,80-100%,yes
+2078,normal,"Birthday Cake Hall","crates",crates,4,9x9,76,0,6,22,100,100,6.5,2300,8000,11000,80-100%,yes
+2079,normal,"Birthday Cake Hall","score 15500 + collect 27 macaron",score+collect,4,9x9,71,0,0,30,100,100,6.3,15500,18500,20000,80-100%,yes
+2080,hard,"Birthday Cake Hall","nuts 3 + caramel",nuts+caramel,4,9x9,63,61,0,40,100,100,13.8,12000,31000,39000,55-100%,yes
+2081,relief,"Golden Twist Palace","collect 23 macaron + collect 22 lollipop",collect,4,9x9,66,0,0,28,100,100,6.9,3400,8000,10500,80-100%,yes
+2082,normal,"Golden Twist Palace","collect 29 donut + collect 31 lollipop",collect,4,9x9,69,0,0,37,100,100,10.5,3700,9500,11500,80-100%,yes
+2083,normal,"Golden Twist Palace","caramel",caramel,4,8x9,72,60,0,37,100,100,10.0,12500,30000,39000,80-100%,yes
+2084,normal,"Golden Twist Palace","score 15500",score,4,8x9,66,0,0,30,100,100,5.3,15500,19000,21000,80-100%,yes
+2085,normal,"Golden Twist Palace","collect 40 macaron",collect,4,8x8,58,0,0,28,100,100,6.9,5000,14000,18500,80-100%,yes
+2086,normal,"Golden Twist Palace","caramel",caramel,4,9x9,69,69,0,39,100,98,10.2,8500,23000,31000,80-100%,yes
+2087,normal,"Golden Twist Palace","score 15500 + collect 29 toffee",score+collect,4,9x9,69,0,0,34,100,100,7.9,15500,18000,19000,80-100%,yes
+2088,normal,"Golden Twist Palace","score 15500",score,4,9x9,69,0,0,39,100,100,9.5,15500,18500,19500,80-100%,yes
+2089,normal,"Golden Twist Palace","collect 33 donut + collect 30 cupcake",collect,4,9x9,71,0,0,25,100,100,6.0,4500,12000,15000,80-100%,yes
+2090,hard,"Golden Twist Palace","caramel + collect 32 cupcake",caramel+collect,5,9x9,55,31,0,49,100,98,23.7,8500,19000,22000,55-100%,yes
+2091,relief,"Golden Twist Palace","score 10000",score,4,9x9,76,0,0,26,100,100,4.7,10000,12500,14000,80-100%,yes
+2092,normal,"Golden Twist Palace","collect 32 donut + collect 29 lollipop",collect,5,9x9,65,0,0,35,100,100,12.3,4700,11000,12500,80-100%,yes
+2093,normal,"Golden Twist Palace","nuts 4",nuts,4,8x9,56,0,0,39,100,100,10.1,6500,18000,23000,80-100%,yes
+2094,normal,"Golden Twist Palace","crates",crates,4,8x9,70,0,8,24,100,100,6.8,3000,10500,14500,80-100%,yes
+2095,normal,"Golden Twist Palace","score 15500 + collect 27 macaron",score+collect,4,9x9,71,0,0,32,100,100,6.9,15500,18000,20000,80-100%,yes
+2096,normal,"Golden Twist Palace","score 15500",score,4,9x9,71,0,0,47,100,100,11.5,15500,18500,20000,80-100%,yes
+2097,normal,"Golden Twist Palace","collect 32 toffee + collect 33 macaron",collect,5,9x9,67,0,0,44,100,100,16.2,5500,12000,14500,80-100%,yes
+2098,normal,"Golden Twist Palace","collect 30 lollipop + collect 33 cupcake",collect,5,9x9,65,0,0,37,100,100,13.5,4500,12500,15500,80-100%,yes
+2099,normal,"Golden Twist Palace","crates + collect 26 toffee",crates+collect,5,9x9,75,0,12,41,100,100,15.4,4000,10000,12000,80-100%,yes
+2100,hard,"Golden Twist Palace","nuts 3 + crates",nuts+crates,5,8x9,56,0,5,52,100,98,26.3,7500,17000,20000,55-100%,yes

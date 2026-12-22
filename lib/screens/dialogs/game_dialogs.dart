@@ -209,6 +209,46 @@ class OutOfMovesDialog extends StatelessWidget {
   }
 }
 
+/// Asks before the optional mid-level video starts, so a stray tap near the
+/// board never opens an ad. Pops true to watch.
+class MidLevelVideoDialog extends StatelessWidget {
+  const MidLevelVideoDialog({super.key, required this.moves});
+  final int moves;
+
+  @override
+  Widget build(BuildContext context) {
+    return SizedBox(
+      width: 320,
+      child: ChocoPanel(
+        title: 'Extra moves',
+        padding: const EdgeInsets.fromLTRB(18, 30, 18, 16),
+        child: Column(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            Text('Watch a short video ad to get $moves more moves in this level?',
+                textAlign: TextAlign.center, style: AppText.label(17)),
+            const SizedBox(height: 16),
+            GoldButton(
+              label: '+$moves Moves',
+              subtitle: 'Watch a short video',
+              icon: const Icon(Icons.play_circle_fill_rounded, color: Colors.white, size: 30),
+              color: GoldButtonColor.pink,
+              fontSize: 22,
+              height: 60,
+              onPressed: () => Navigator.of(context).pop(true),
+            ),
+            const SizedBox(height: 8),
+            TextButton(
+              onPressed: () => Navigator.of(context).pop(false),
+              child: Text('No thanks', style: AppText.label(15, color: AppColors.chocolateLight)),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+}
+
 /// Goal chip for light backgrounds.
 class GoalChipDark extends StatelessWidget {
   const GoalChipDark({super.key, required this.goal, required this.remaining});

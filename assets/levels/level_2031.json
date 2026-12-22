@@ -1,0 +1,36 @@
+{
+  "id": 2031,
+  "kind": "relief",
+  "moves": 26,
+  "sweets": [
+    "toffee",
+    "cupcake",
+    "lollipop",
+    "chocolate"
+  ],
+  "goals": [
+    {
+      "type": "collect",
+      "sweet": "chocolate",
+      "count": 25
+    },
+    {
+      "type": "collect",
+      "sweet": "lollipop",
+      "count": 21
+    }
+  ],
+  "stars": [2900, 9000, 11000],
+  "board": [
+    ".........",
+    ".........",
+    ".........",
+    "###...###",
+    "###...###",
+    ".........",
+    ".........",
+    ".........",
+    "........."
+  ],
+  "seed": 1315217161
+}

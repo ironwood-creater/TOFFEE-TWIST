@@ -8,6 +8,17 @@ import 'package:toffeetwist/services/iap_service.dart';
 import 'package:toffeetwist/services/progress_service.dart';
 
 void main() {
+  test('the mid-level video: from level 5, after half the moves, once', () {
+    bool offer({int level = 5, int used = 10, bool already = false, bool ready = true}) =>
+        MidLevelVideoPolicy.shouldOffer(
+            level: level, levelMoves: 20, movesUsed: used, alreadyUsed: already, videoReady: ready);
+    expect(offer(), isTrue);
+    expect(offer(level: 4), isFalse);
+    expect(offer(used: 9), isFalse);
+    expect(offer(already: true), isFalse);
+    expect(offer(ready: false), isFalse);
+  });
+
   group('interstitial rules', () {
     bool show(int level, int since, {bool removeAds = false}) =>
         InterstitialPolicy.shouldShow(levelJustPlayed: level, levelsSinceLast: since, removeAds: removeAds);

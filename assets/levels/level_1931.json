@@ -1,0 +1,35 @@
+{
+  "id": 1931,
+  "kind": "relief",
+  "moves": 20,
+  "sweets": [
+    "cupcake",
+    "donut",
+    "macaron",
+    "lollipop"
+  ],
+  "goals": [
+    {
+      "type": "collect",
+      "sweet": "lollipop",
+      "count": 22
+    },
+    {
+      "type": "collect",
+      "sweet": "macaron",
+      "count": 23
+    }
+  ],
+  "stars": [2200, 9000, 14500],
+  "board": [
+    "........",
+    "........",
+    "..#..#..",
+    "........",
+    "........",
+    "..#..#..",
+    "........",
+    "........"
+  ],
+  "seed": 2129412515
+}
