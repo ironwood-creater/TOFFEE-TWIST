@@ -1,0 +1,37 @@
+{
+  "id": 800,
+  "kind": "hard",
+  "moves": 42,
+  "sweets": [
+    "toffee",
+    "cupcake",
+    "macaron",
+    "lollipop"
+  ],
+  "goals": [
+    {
+      "type": "caramel"
+    },
+    {
+      "type": "crates"
+    },
+    {
+      "type": "collect",
+      "sweet": "macaron",
+      "count": 31
+    }
+  ],
+  "stars": [10500, 25000, 31000],
+  "board": [
+    "c.c.#.c.c",
+    ".CCC#CCC.",
+    "cCCC#CCCc",
+    ".CCC#CCC.",
+    "cCCC#CCCc",
+    "2CCC#CCC2",
+    "cCCC#CCCc",
+    ".CCC#CCC.",
+    "c.c.#.c.c"
+  ],
+  "seed": 456116427
+}

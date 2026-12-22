@@ -3,14 +3,18 @@ import 'dart:math' as math;
 import '../game/logic/level.dart';
 import '../game/logic/rng.dart';
 
-/// Deterministic level generator for levels 31-600.
+/// Deterministic level generator for levels 31-1100.
 ///
 /// The same (level id, attempt) always produces the same level, on every
 /// platform. Moves and star scores are placeholders here; the build tool sets
 /// them from bot simulations (see `tool/build_levels.dart`).
 class LevelGenerator {
   static const int firstGenerated = 31;
-  static const int lastLevel = 600;
+  static const int lastLevel = 1100;
+
+  /// Levels after this one also use the extra board shapes and goal mixes
+  /// below. Earlier levels never change.
+  static const int lastClassicLevel = 600;
 
   /// Difficulty grows until this level and then stays at its maximum.
   static const int fullDifficultyLevel = 500;
@@ -55,7 +59,7 @@ class LevelGenerator {
             soften)
         .clamp(0.0, 1.0);
 
-    var board = _shape(rng, effort);
+    var board = _shape(id, rng, effort);
     final colors = _colors(rng, kind, d, soften);
     final theme = _theme(id, attempt, rng, kind);
     final goals = <GoalDef>[];
@@ -139,13 +143,25 @@ class LevelGenerator {
   ];
   static const _reliefThemes = ['collect', 'score', 'caramel', 'nuts', 'crates'];
 
+  // Three goals at once, only after [lastClassicLevel].
+  static const _moreNormalThemes = [
+    'caramel+crates+collect',
+    'nuts+caramel+collect',
+    'score+collect',
+    'nuts+crates+collect',
+  ];
+  static const _moreHardThemes = ['caramel2+crates+collect', 'nuts+caramel+crates'];
+
   String _theme(int id, int attempt, Rng rng, LevelKind kind) {
+    final more = id > lastClassicLevel;
     final list = switch (kind) {
-      LevelKind.hard => _hardThemes,
+      LevelKind.hard => [..._hardThemes, if (more) ..._moreHardThemes],
       LevelKind.relief => _reliefThemes,
-      _ => _normalThemes,
+      _ => [..._normalThemes, if (more) ..._moreNormalThemes],
     };
-    final index = (id * 7 + attempt * 5 + rng.nextInt(2)) % list.length;
+    // The extra step per ten levels keeps hard and relief levels varied.
+    final step = more ? id ~/ 10 : 0;
+    final index = (id * 7 + step + attempt * 5 + rng.nextInt(2)) % list.length;
     // Early generated levels avoid the toughest combinations.
     final theme = list[index];
     if (attempt >= 10 && theme.contains('+')) return theme.split('+').first;
@@ -186,8 +202,26 @@ class LevelGenerator {
     ['.........', '.........', '.........', '.........', '.........', '.........', '.........', '.........'],
   ];
 
-  List<String> _shape(Rng rng, double effort) {
-    var rows = [for (final r in rng.pick(_shapes)) r.split('')];
+  /// More shapes, only after [lastClassicLevel].
+  static const _moreShapes = <List<String>>[
+    ['###...###', '###...###', '.........', '.........', '.........', '.........', '.........', '###...###', '###...###'],
+    ['.........', '.#.....#.', '.........', '.........', '.........', '.........', '.........', '.#.....#.', '.........'],
+    ['....#....', '....#....', '....#....', '.........', '.........', '.........', '....#....', '....#....', '....#....'],
+    ['.....####', '......###', '.......##', '........#', '.........', '#........', '##.......', '###......', '####.....'],
+    ['..#####..', '...###...', '....#....', '.........', '.........', '.........', '....#....', '...###...', '..#####..'],
+    ['####.####', '###...###', '##.....##', '#.......#', '.........', '.........', '.........', '.........', '.........'],
+    ['.........', '.........', '.#..#..#.', '.........', '.........', '.#..#..#.', '.........', '.........', '.........'],
+    ['.........', '.........', '..##.##..', '..##.##..', '.........', '..##.##..', '..##.##..', '.........', '.........'],
+    ['##.......', '#........', '.........', '.........', '.........', '.........', '........#', '.......##'],
+    ['.........', '.........', '.........', '.........', '##.....##', '##.....##', '##.....##', '##.....##'],
+    ['.#..#..#.', '.#..#..#.', '.........', '.........', '.........', '.........', '.........', '.........'],
+    ['##.....##', '#.......#', '.........', '....#....', '...###...', '....#....', '.........', '#.......#', '##.....##'],
+    ['..#...#..', '..#...#..', '..#...#..', '.........', '.........', '.........', '..#...#..', '..#...#..', '..#...#..'],
+  ];
+
+  List<String> _shape(int id, Rng rng, double effort) {
+    final shapes = id > lastClassicLevel ? [..._shapes, ..._moreShapes] : _shapes;
+    var rows = [for (final r in rng.pick(shapes)) r.split('')];
     if (rng.chance(0.3)) rows = rows.reversed.toList();
     // Optional symmetric notches at the edges.
     if (rng.chance(0.35)) {

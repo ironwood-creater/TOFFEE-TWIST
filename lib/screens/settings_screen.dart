@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart' show PlatformException;
 import 'package:url_launcher/url_launcher.dart';
 
 import '../config/app_config.dart';
@@ -21,12 +22,21 @@ class _SettingsScreenState extends State<SettingsScreen> {
       'Fonts: Baloo 2 and Nunito, SIL Open Font License 1.1.\n'
       'Built with Flutter and the Flame engine.';
 
-  Future<void> _openPrivacy() async {
-    final ok = await launchUrl(Uri.parse(AppConfig.privacyPolicyUrl), mode: LaunchMode.externalApplication);
+  Future<void> _open(String url, String error) async {
+    var ok = false;
+    try {
+      ok = await launchUrl(Uri.parse(url), mode: LaunchMode.externalApplication);
+    } on PlatformException {
+      // No app on this phone can open the link.
+    }
     if (!ok && mounted) {
-      ScaffoldMessenger.of(context).showSnackBar(const SnackBar(content: Text('Could not open the privacy policy.')));
+      ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(error)));
     }
   }
+
+  void _openPrivacy() => _open(AppConfig.privacyPolicyUrl, 'Could not open the privacy policy.');
+
+  void _openStore() => _open(AppConfig.storeUrl, 'Could not open Google Play.');
 
   Future<void> _reset() async {
     final sure = await showPopup<bool>(
@@ -82,6 +92,9 @@ class _SettingsScreenState extends State<SettingsScreen> {
           trailing: const Icon(Icons.chevron_right_rounded, color: AppColors.chocolate),
           onTap: onTap,
         );
+    // Material: shows the tap effect on top of the panel's background.
+    Widget rows(List<Widget> children) =>
+        Material(type: MaterialType.transparency, child: Column(children: children));
     return Scaffold(
       body: ShopBackground(
         child: SafeArea(
@@ -104,8 +117,8 @@ class _SettingsScreenState extends State<SettingsScreen> {
                   children: [
                     ChocoPanel(
                       padding: const EdgeInsets.symmetric(vertical: 6),
-                      child: Column(
-                        children: [
+                      child: rows(
+                        [
                           toggle('Music', Icons.music_note_rounded, p.music, (v) {
                             p.setSetting(music: v);
                             Services.audio.applySettings();
@@ -118,8 +131,8 @@ class _SettingsScreenState extends State<SettingsScreen> {
                     const SizedBox(height: 14),
                     ChocoPanel(
                       padding: const EdgeInsets.symmetric(vertical: 6),
-                      child: Column(
-                        children: [
+                      child: rows(
+                        [
                           action('Privacy policy', Icons.privacy_tip_rounded, _openPrivacy),
                           if (Services.ads.privacyOptionsRequired)
                             action('Privacy & ad choices', Icons.tune_rounded, Services.ads.showPrivacyOptions),
@@ -131,7 +144,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
                             showLicensePage(
                               context: context,
                               applicationName: AppConfig.appName,
-                              applicationVersion: '1.0.0',
+                              applicationVersion: AppConfig.version,
                             );
                           }),
                           action('Reset progress', Icons.delete_forever_rounded, _reset),
@@ -140,8 +153,16 @@ class _SettingsScreenState extends State<SettingsScreen> {
                     ),
                     const SizedBox(height: 14),
                     Center(
-                      child: Text('${AppConfig.appName} 1.0.0\nContact: ${AppConfig.supportEmail}',
+                      child: Text('${AppConfig.appName} ${AppConfig.version}',
                           textAlign: TextAlign.center, style: AppText.label(13, color: AppColors.chocolateLight)),
+                    ),
+                    Center(
+                      child: TextButton.icon(
+                        onPressed: _openStore,
+                        icon: const Icon(Icons.mail_rounded, color: AppColors.chocolate, size: 20),
+                        label: Text('Contact us on Google Play',
+                            style: AppText.label(15, color: AppColors.chocolate, weight: FontWeight.w800)),
+                      ),
                     ),
                   ],
                 ),

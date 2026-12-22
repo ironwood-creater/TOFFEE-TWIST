@@ -15,8 +15,8 @@ void main() {
       LevelDef.parse(File('assets/levels/${LevelDef.fileName(id)}').readAsStringSync()),
   ];
 
-  test('all 600 level files load and have the right ids', () {
-    expect(levels, hasLength(600));
+  test('all 1100 level files load and have the right ids', () {
+    expect(levels, hasLength(1100));
     for (var i = 0; i < levels.length; i++) {
       expect(levels[i].id, i + 1);
     }
@@ -50,7 +50,7 @@ void main() {
 
   test('the generator is deterministic', () {
     final g = LevelGenerator();
-    for (final id in [31, 77, 250, 500, 555]) {
+    for (final id in [31, 77, 250, 500, 555, 601, 1100]) {
       expect(g.generate(id, 0).toPrettyJson(), g.generate(id, 0).toPrettyJson());
       expect(g.generate(id, 0).toPrettyJson(), isNot(g.generate(id, 1).toPrettyJson()));
     }
@@ -63,14 +63,15 @@ void main() {
     expect(stars[0] < stars[1] && stars[1] < stars[2], isTrue);
   });
 
-  test('there are 30 shops of 20 levels', () {
-    expect(shopNames, hasLength(30));
-    expect(shops, hasLength(30));
+  test('there are 55 shops of 20 levels', () {
+    expect(shopNames, hasLength(55));
+    expect(shops, hasLength(55));
     for (var i = 0; i < shops.length; i++) {
       expect(shops[i].name, shopNames[i]);
     }
     expect(shopNameForLevel(1), 'Toffee Kitchen');
     expect(shopNameForLevel(21), 'Cupcake Café');
-    expect(shopNameForLevel(600), 'Golden Twist Palace');
+    expect(shopNameForLevel(600), 'Pancake Parlor');
+    expect(shopNameForLevel(1100), 'Golden Twist Palace');
   });
 }

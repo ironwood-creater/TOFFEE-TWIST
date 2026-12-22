@@ -1,0 +1,39 @@
+{
+  "id": 1038,
+  "kind": "normal",
+  "moves": 53,
+  "sweets": [
+    "toffee",
+    "cupcake",
+    "donut",
+    "macaron"
+  ],
+  "goals": [
+    {
+      "type": "nuts",
+      "count": 3,
+      "maxOnBoard": 2
+    },
+    {
+      "type": "caramel"
+    },
+    {
+      "type": "collect",
+      "sweet": "toffee",
+      "count": 27
+    }
+  ],
+  "stars": [12500, 29000, 34000],
+  "board": [
+    "cccc#cnnc",
+    "cccc#cccc",
+    "cccc#cccc",
+    "ccccccccc",
+    "ccccccccc",
+    "ccccccccc",
+    "cccc#cccc",
+    "cccc#cccc",
+    "cccc#cccc"
+  ],
+  "seed": 268792842
+}

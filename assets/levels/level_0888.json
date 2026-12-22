@@ -1,0 +1,39 @@
+{
+  "id": 888,
+  "kind": "normal",
+  "moves": 44,
+  "sweets": [
+    "toffee",
+    "donut",
+    "macaron",
+    "lollipop"
+  ],
+  "goals": [
+    {
+      "type": "nuts",
+      "count": 3,
+      "maxOnBoard": 2
+    },
+    {
+      "type": "caramel"
+    },
+    {
+      "type": "collect",
+      "sweet": "donut",
+      "count": 28
+    }
+  ],
+  "stars": [7000, 22000, 26000],
+  "board": [
+    "cccnccncc",
+    "ccccccccc",
+    "#ccccccc#",
+    "##ccccc##",
+    "###ccc###",
+    "##.....##",
+    "#.......#",
+    ".........",
+    "........."
+  ],
+  "seed": 624720767
+}

@@ -1,0 +1,34 @@
+{
+  "id": 807,
+  "kind": "normal",
+  "moves": 47,
+  "sweets": [
+    "toffee",
+    "cupcake",
+    "donut",
+    "macaron"
+  ],
+  "goals": [
+    {
+      "type": "nuts",
+      "count": 3,
+      "maxOnBoard": 2
+    },
+    {
+      "type": "caramel"
+    }
+  ],
+  "stars": [10000, 26000, 32000],
+  "board": [
+    "cncccnccc",
+    "ccccccccc",
+    "ccccccccc",
+    "ccccccccc",
+    "ccccccccc",
+    "#ccccccc#",
+    "##ccccc##",
+    "###ccc###",
+    "####c####"
+  ],
+  "seed": 1800431621
+}

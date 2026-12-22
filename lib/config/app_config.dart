@@ -7,6 +7,11 @@ abstract final class AppConfig {
   /// on Vercel). Use the same address in Google Play Console.
   static const privacyPolicyUrl = 'https://toffee-twist.vercel.app/privacy';
 
-  /// Contact e-mail shown in Settings (replace [YOUR EMAIL]).
-  static const supportEmail = '[YOUR EMAIL]';
+  /// The game's Google Play page. Settings links here as the way to contact
+  /// us: the page shows the support e-mail set in Play Console.
+  static const storeUrl = 'https://play.google.com/store/apps/details?id=com.toffeetwist';
+
+  /// Shown in Settings. Must match "version:" in pubspec.yaml (a test checks
+  /// this).
+  static const version = '1.0.5';
 }

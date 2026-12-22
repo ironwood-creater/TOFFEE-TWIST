@@ -1,7 +1,7 @@
 // Level building tool for Toffee Twist.
 //
 //   dart run tool/build_levels.dart tune-hand        # levels 1-30: set moves + stars
-//   dart run tool/build_levels.dart generate [a] [b]  # make levels 31-600 (or a..b)
+//   dart run tool/build_levels.dart generate [a] [b]  # make levels 31-1100 (or a..b)
 //   dart run tool/build_levels.dart easier [a] [b]    # ONE TIME per level: +10 moves, 1 sweet fewer
 //   dart run tool/build_levels.dart report           # bot-test all levels -> levels_report.csv
 //   dart run tool/build_levels.dart all              # tune-hand + generate + easier + report
@@ -108,7 +108,7 @@ Future<void> tuneHand() async {
 }
 
 // -----------------------------------------------------------------------------
-// Generated levels 31-600
+// Generated levels 31-1100
 // -----------------------------------------------------------------------------
 
 class GenResult {
@@ -165,7 +165,7 @@ Future<void> generate(int from, int to) async {
 }
 
 // -----------------------------------------------------------------------------
-// Easier levels (already applied to all shipped levels 1-600 - run it only for
+// Easier levels (already applied to all shipped levels 1-1100 - run it only for
 // newly generated levels, or levels would get +10 moves again)
 // -----------------------------------------------------------------------------
 

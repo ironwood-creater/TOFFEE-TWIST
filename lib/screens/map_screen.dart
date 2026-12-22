@@ -371,7 +371,7 @@ class _LevelNode extends StatelessWidget {
       ),
       alignment: Alignment.center,
       child: unlocked
-          ? Text('$level', style: AppText.title(level >= 100 ? 22 : 26))
+          ? Text('$level', style: AppText.title(level >= 1000 ? 18 : (level >= 100 ? 22 : 26)))
           : const Icon(Icons.lock_rounded, color: Colors.white, size: 28),
     );
     if (current) {

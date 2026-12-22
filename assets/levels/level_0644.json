@@ -1,0 +1,34 @@
+{
+  "id": 644,
+  "kind": "normal",
+  "moves": 33,
+  "sweets": [
+    "toffee",
+    "cupcake",
+    "donut",
+    "chocolate"
+  ],
+  "goals": [
+    {
+      "type": "caramel"
+    },
+    {
+      "type": "collect",
+      "sweet": "chocolate",
+      "count": 26
+    }
+  ],
+  "stars": [7000, 23000, 33000],
+  "board": [
+    "ccccccccc",
+    "c.......c",
+    "c.......c",
+    "c.......c",
+    "c.......c",
+    "c.......c",
+    "c.......c",
+    "c.......c",
+    "ccccccccc"
+  ],
+  "seed": 1108343193
+}

@@ -4,7 +4,7 @@ _Last updated: October 29, 2026_
 
 This privacy policy explains what information the mobile game
 **Toffee Twist: Sweet Match 3** ("the game", "we", "us") handles, and how.
-If you have any questions, contact us at **[YOUR EMAIL]**.
+If you have any questions, contact us using the support email shown on the game's Google Play page.
 
 ## 1. Summary
 
@@ -73,7 +73,7 @@ https://policies.google.com/privacy
 The game is intended for players aged 13 and older and is not directed at
 children under 13. We do not knowingly collect personal information from
 children. If you believe a child has provided information through the game,
-contact us at [YOUR EMAIL] and we will help.
+contact us using the support email shown on the game's Google Play page and we will help.
 
 ## 7. Security
 
@@ -88,7 +88,7 @@ CCPA in California) you may have rights to access, correct, delete or object
 to the processing of personal data. As we hold no personal data, requests about
 advertising data should be made to Google via the links above, and you can
 always delete the game's local data as described in section 2. You can also
-contact us at [YOUR EMAIL].
+contact us using the support email shown on the game's Google Play page.
 
 ## 9. Changes to this policy
 
@@ -97,4 +97,4 @@ published at the same address with a new "Last updated" date.
 
 ## 10. Contact
 
-Email: **[YOUR EMAIL]**
+Email: the support email shown on the game's Google Play page

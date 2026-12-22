@@ -1,0 +1,35 @@
+{
+  "id": 952,
+  "kind": "normal",
+  "moves": 26,
+  "sweets": [
+    "toffee",
+    "cupcake",
+    "macaron",
+    "lollipop"
+  ],
+  "goals": [
+    {
+      "type": "collect",
+      "sweet": "toffee",
+      "count": 32
+    },
+    {
+      "type": "collect",
+      "sweet": "macaron",
+      "count": 34
+    }
+  ],
+  "stars": [4300, 12500, 17000],
+  "board": [
+    ".........",
+    ".#.....#.",
+    ".........",
+    ".#.....#.",
+    ".........",
+    ".........",
+    ".........",
+    "........."
+  ],
+  "seed": 1120233691
+}

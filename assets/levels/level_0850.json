@@ -1,0 +1,34 @@
+{
+  "id": 850,
+  "kind": "hard",
+  "moves": 52,
+  "sweets": [
+    "toffee",
+    "cupcake",
+    "donut",
+    "macaron",
+    "lollipop"
+  ],
+  "goals": [
+    {
+      "type": "caramel"
+    },
+    {
+      "type": "collect",
+      "sweet": "donut",
+      "count": 29
+    }
+  ],
+  "stars": [11500, 24000, 27000],
+  "board": [
+    "#..ccc.#",
+    ".CCCCCCC",
+    ".CCCCCCC",
+    "cCCCCCCC",
+    "cCCCCCCC",
+    "cCCCCCCC",
+    ".CCCCCCC",
+    "#CCCCCC#"
+  ],
+  "seed": 1112480417
+}

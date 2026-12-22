@@ -1,0 +1,36 @@
+{
+  "id": 753,
+  "kind": "normal",
+  "moves": 40,
+  "sweets": [
+    "cupcake",
+    "donut",
+    "macaron",
+    "chocolate"
+  ],
+  "goals": [
+    {
+      "type": "collect",
+      "sweet": "macaron",
+      "count": 33
+    },
+    {
+      "type": "collect",
+      "sweet": "chocolate",
+      "count": 32
+    }
+  ],
+  "stars": [3500, 10000, 13000],
+  "board": [
+    ".........",
+    ".........",
+    "..##.##..",
+    "..##.##..",
+    ".........",
+    "..##.##..",
+    "..##.##..",
+    ".........",
+    "........."
+  ],
+  "seed": 790910475
+}
